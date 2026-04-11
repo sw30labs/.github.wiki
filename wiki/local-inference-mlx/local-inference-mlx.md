@@ -1,0 +1,42 @@
+---
+id: local-inference-mlx
+title: Local Inference & MLX
+tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
+created: 2026-04-11
+updated: 2026-04-11
+freshness: fresh
+---
+
+# Local Inference & MLX
+
+## Summary
+Eight repositories forming a comprehensive local AI toolkit for Apple Silicon. The collection spans inference serving (MLX Local Server), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), speech synthesis (TARS-AI, Audiobook Generator), speech recognition (MLX-YouTubeScribe), and a conversational AI agent (TARS-AI). All run entirely on-device using Apple's MLX framework with zero cloud dependencies.
+
+## Key claims
+- MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
+- TARS-AI runs a complete conversational AI (LLM + TTS) locally using mlx-lm (Llama 3.1 8B 4-bit, ~4.5GB) and mlx-audio Kokoro-82M (~164MB) with configurable personality sliders. [^src:tars-ai]
+- ScreenLens uses hybrid keyframe detection (SSIM + pHash + HSV) to only capture distinct frames, then captions via Qwen3.5-VL 122B and stores in ChromaDB for semantic video search. [^src:screenlens]
+- QwenBench MLX benchmarks 6 Qwen 3.5 model sizes (0.8B → 35B) with auto-judge scoring, cost-efficiency ranking, and crash-resilient incremental saves. [^src:qwenbench-mlx]
+- MLX Distillation Explained demonstrates a 5-step educational distillation pipeline from Claude Sonnet (teacher) to Llama 3.1 8B (student) via LoRA, orchestrated by LangGraph with verification gates. [^src:mlx-distillation-explained]
+- Audiobook Generator converts books to audiobooks using Qwen3-TTS with parallel generation, LangGraph workflow, QA verification via faster-whisper STT, and checkpoint-based resumption. [^src:audiobook-generator]
+- Qwen3 VL OCR Script batch-captions images using a local 30B vision-language model with auto-download. [^src:qwen3-vl-python-ocr-script-mlx]
+- MLX-YouTubeScribe transcribes YouTube videos/playlists offline using Whisper via MLX with optional Voxtral backend and speaker diarization. [^src:mlx-youtubescribe]
+
+## Open questions
+- Could the MLX Local Inference Server be unified as the shared backend for TARS-AI, ScreenLens, and other MLX-based tools?
+- What is the quality gap between QwenBench-measured model scores and real-world task performance in ScreenLens and TARS-AI?
+
+## Related
+- [[agentic-frameworks]] (DeepAgent Azure CLI uses MLX server as backend, SST-AutoResearch uses MLX)
+- [[ai-security-pentesting]] (TSLIT uses llama.cpp for local inference)
+- [[developer-tools]] (GitNexus Fleet complements local tooling)
+
+## Sources
+[^src:tars-ai]: raw/tars-ai.stub.md
+[^src:screenlens]: raw/screenlens.stub.md
+[^src:qwenbench-mlx]: raw/qwenbench-mlx.stub.md
+[^src:mlx-distillation-explained]: raw/mlx-distillation-explained.stub.md
+[^src:local-mlx-responsesAPI-server]: raw/local-mlx-responsesAPI-server.stub.md
+[^src:audiobook-generator]: raw/audiobook-generator.stub.md
+[^src:qwen3-vl-python-ocr-script-mlx]: raw/qwen3-vl-python-ocr-script-mlx.stub.md
+[^src:mlx-youtubescribe]: raw/mlx-youtubescribe.stub.md
