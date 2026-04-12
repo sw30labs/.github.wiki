@@ -28,9 +28,15 @@ Five repositories exploring NIST OSCAL (Open Security Controls Assessment Langua
 - [[ai-security-pentesting]] (OSCAL frameworks provide compliance context for pentesting)
 - [[agentic-frameworks]] (shared LangGraph patterns)
 
+## Articles
+- [The AI Supply Chain Is the Real Enterprise Bottleneck](../articles/timeline.md) — 2026-01-11. [^src:ai-supply-chain-governance]
+- [Phantom Controls in Agent-Generated Compliance](../articles/timeline.md) — 2026-02-11. [^src:oscal-phantom-compliance]
+
 ## Sources
 [^src:oscal-agent-guardrails]: raw/oscal-agent-guardrails.stub.md
 [^src:oscal-digital-twin-playground]: raw/oscal-digital-twin-playground.stub.md
 [^src:oscal-zero-trust-lens]: raw/oscal-zero-trust-lens.stub.md
 [^src:oscal-agent-lab]: raw/oscal-agent-lab.stub.md
 [^src:oscal-cac-playgd]: raw/oscal-cac-playgd.stub.md
+[^src:ai-supply-chain-governance]: raw/ai-supply-chain-governance.stub.md
+[^src:oscal-phantom-compliance]: raw/oscal-phantom-compliance.stub.md

@@ -31,6 +31,12 @@ Eight repositories forming a comprehensive local AI toolkit for Apple Silicon. T
 - [[ai-security-pentesting]] (TSLIT uses llama.cpp for local inference)
 - [[developer-tools]] (GitNexus Fleet complements local tooling)
 
+## Articles
+- [Will ASICs Dethrone GPUs for LLM Inference?](../articles/timeline.md) — 2024-07-12. [^src:asics-dethrone-gpus-llm]
+- [ASICs vs. GPUs: The Grid Is the Boss](../articles/timeline.md) — 2025-12-15. [^src:asics-vs-gpus-grid]
+- [Custom Silicon Is Coming for GPUs](../articles/timeline.md) — 2026-01-28. [^src:custom-silicon-gpt-story]
+- [Transforming Obsolete Crypto Mining Hardware](../articles/timeline.md) — 2023-05-09. [^src:transforming-crypto-mining-hardware]
+
 ## Sources
 [^src:tars-ai]: raw/tars-ai.stub.md
 [^src:screenlens]: raw/screenlens.stub.md
@@ -40,3 +46,7 @@ Eight repositories forming a comprehensive local AI toolkit for Apple Silicon. T
 [^src:audiobook-generator]: raw/audiobook-generator.stub.md
 [^src:qwen3-vl-python-ocr-script-mlx]: raw/qwen3-vl-python-ocr-script-mlx.stub.md
 [^src:mlx-youtubescribe]: raw/mlx-youtubescribe.stub.md
+[^src:asics-dethrone-gpus-llm]: raw/asics-dethrone-gpus-llm.stub.md
+[^src:asics-vs-gpus-grid]: raw/asics-vs-gpus-grid.stub.md
+[^src:custom-silicon-gpt-story]: raw/custom-silicon-gpt-story.stub.md
+[^src:transforming-crypto-mining-hardware]: raw/transforming-crypto-mining-hardware.stub.md

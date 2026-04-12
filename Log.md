@@ -29,3 +29,13 @@ All significant additions and updates to the knowledge base.
 - Most active repos: projectpulse (Apr 10), sst-autoresearch (Apr 9), screenlens (Apr 8)
 - Tag `qwen` appears in 4+ stubs but is not in SCHEMA whitelist — consider adding
 - MLX-YouTubeScribe uses both `chromadb` and `langgraph` but isn't cross-referenced with pentest-regulatory-intel (also uses both)
+
+## 2026-04-11 — Articles Timeline Integration
+
+**Articles Ingest (22 published articles)**: Cloned github.com/sw30labs/articles-published and created article stubs + timeline page. Articles span 2023-04-23 to 2026-03-08 across all 5 wiki categories.
+
+- **Stubs created (22):** revolutionizing-cyber-risk-advisory-ai, safeguarding-datasets-llm-era, transforming-crypto-mining-hardware, ai-generated-code-zero-trust, digital-twins-incident-response, asics-dethrone-gpus-llm, osi-model-natural-language-layer, ai-supply-chain-governance, asics-vs-gpus-grid, custom-silicon-gpt-story, rise-agentic-security, agentic-pentesting-layer7, 72-hour-civilization-agents, oscal-phantom-compliance, agentic-pipeline-code-optional, automated-ai-news-workflow, intelligence-event-horizon, understanding-agent-security-analogies, ai-agent-security-governance, one-person-conglomerate-reality, best-ai-unrestricted-access, zero-trust-ai-coding-boom
+- **Wiki pages created (1):** articles-timeline (wiki/articles/timeline.md)
+- **Category pages updated (5):** ai-security-pentesting (+11 articles), oscal-compliance (+2), agentic-frameworks (+4), local-inference-mlx (+4), developer-tools (+1)
+- **Index.md updated:** yes — added Published Articles section
+- **Contradictions surfaced:** 0

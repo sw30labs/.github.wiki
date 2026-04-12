@@ -30,9 +30,19 @@ Five repositories demonstrating diverse agentic AI patterns — from a mental mo
 - [[local-inference-mlx]] (SST-AutoResearch and DeepAgent use MLX backends)
 - [[oscal-compliance]] (shared LangGraph patterns)
 
+## Articles
+- [Why Your Agentic AI Pipeline Might Not Need Code](../articles/timeline.md) — 2026-02-11. [^src:agentic-pipeline-code-optional]
+- [How I Automated My AI News Workflow](../articles/timeline.md) — 2025-06-21. [^src:automated-ai-news-workflow]
+- [The One-Person Conglomerate Is Real](../articles/timeline.md) — 2026-03-08. [^src:one-person-conglomerate-reality]
+- [The Best AI You'll Ever Have Unrestricted Access To](../articles/timeline.md) — 2026-02-24. [^src:best-ai-unrestricted-access]
+
 ## Sources
 [^src:agent-stack]: raw/agent-stack.stub.md
 [^src:deepagent-azure-cli]: raw/deepagent-azure-cli.stub.md
 [^src:n8n2langraph]: raw/n8n2langraph.stub.md
 [^src:sst-autoresearch]: raw/sst-autoresearch.stub.md
 [^src:projectpulse]: raw/projectpulse.stub.md
+[^src:agentic-pipeline-code-optional]: raw/agentic-pipeline-code-optional.stub.md
+[^src:automated-ai-news-workflow]: raw/automated-ai-news-workflow.stub.md
+[^src:one-person-conglomerate-reality]: raw/one-person-conglomerate-reality.stub.md
+[^src:best-ai-unrestricted-access]: raw/best-ai-unrestricted-access.stub.md

@@ -26,5 +26,9 @@ GitNexus Fleet is a developer productivity tool that automates the process of cl
 - [[local-inference-mlx]] (complementary local AI tooling)
 - [[agentic-frameworks]] (potential integration with DeepAgent Azure CLI)
 
+## Articles
+- [Navigating the AI Coding Boom: Why Zero Trust Still Rules](../articles/timeline.md) — 2025-03-25. [^src:zero-trust-ai-coding-boom]
+
 ## Sources
 [^src:gitnexus-fleet]: raw/gitnexus-fleet.stub.md
+[^src:zero-trust-ai-coding-boom]: raw/zero-trust-ai-coding-boom.stub.md
