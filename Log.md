@@ -58,3 +58,27 @@ All significant additions and updates to the knowledge base.
 - 2 repos remain inactive >90 days: TSLIT (last commit 2025-12-05), N8n2langraph (2025-11-29)
 - Tag `qwen` still not in SCHEMA whitelist despite appearing in 4+ stubs
 - All article stubs present but no individual article detail pages exist yet (only timeline + stubs)
+
+## 2026-04-11 — Article Sync + Sitemap Generation
+
+**Operator:** wiki-curator (automated)
+
+### Changes
+- **Articles synced:** Created 22 article detail pages in `wiki/articles/` from `articles-published` repo
+  - AI Security: 16 articles
+  - Local Inference & MLX: 4 articles
+  - OSCAL & Compliance: 1 article
+  - Agentic Frameworks: 1 article
+- **Timeline regenerated:** `wiki/articles/timeline.md` now lists all 22 articles chronologically
+- **Index updated:** Published Articles section now includes all article wiki pages (not just raw stubs)
+- **Sitemap generated:** `Sitemap.md` created with Mermaid flowchart showing full wiki structure
+
+### Repo status
+- 24 repos on GitHub, 24 cloned, all up to date (no new commits)
+- No new repos to ingest
+- No updated repos to refresh
+- No stale pages detected
+
+### Notes
+- `articles-published` stub flagged as orphan (expected — it's a meta-stub not cited by wiki pages)
+- Many slug-based article filenames lack embedded dates; used git commit dates as fallback

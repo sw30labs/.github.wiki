@@ -17,7 +17,7 @@ Wiki content is organized into these subdirectories under `wiki/`:
 
 All content must be tagged with one or more of these controlled tags:
 
-`python`, `langgraph`, `langchain`, `mlx`, `apple-silicon`, `oscal`, `nist`, `security`, `compliance`, `pentesting`, `llm`, `local-inference`, `azure`, `openai`, `tts`, `stt`, `chromadb`, `faiss`, `pydantic`, `fastapi`, `streamlit`, `cli`, `docker`, `mcp`, `zero-trust`, `digital-twin`, `rag`, `lora`, `distillation`, `audio`, `video`, `ocr`, `benchmark`
+`python`, `langgraph`, `langchain`, `mlx`, `apple-silicon`, `oscal`, `nist`, `security`, `compliance`, `pentesting`, `llm`, `local-inference`, `azure`, `openai`, `tts`, `stt`, `chromadb`, `faiss`, `pydantic`, `fastapi`, `streamlit`, `cli`, `docker`, `mcp`, `zero-trust`, `digital-twin`, `rag`, `lora`, `distillation`, `audio`, `video`, `ocr`, `benchmark`, `qwen`
 
 ## Quality Standards
 
