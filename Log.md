@@ -39,3 +39,22 @@ All significant additions and updates to the knowledge base.
 - **Category pages updated (5):** ai-security-pentesting (+11 articles), oscal-compliance (+2), agentic-frameworks (+4), local-inference-mlx (+4), developer-tools (+1)
 - **Index.md updated:** yes — added Published Articles section
 - **Contradictions surfaced:** 0
+
+## 2026-04-11 — Wiki Curator Update (merged skill)
+
+**Operation:** Full update using merged wiki-curator skill (articles integration built-in).
+
+**Repo sync:** All 24 repos pulled (including articles-published). 0 new repos, 0 updated repos.
+
+**Articles sync:** 22/22 articles already ingested. No new articles found.
+
+**New content:**
+- Created `raw/articles-published.stub.md` (repo-level stub for the articles collection — was previously missing)
+- Updated `Index.md` to include the articles-published stub
+
+**Issues:** None. Wiki fully current.
+
+**Observations:**
+- 2 repos remain inactive >90 days: TSLIT (last commit 2025-12-05), N8n2langraph (2025-11-29)
+- Tag `qwen` still not in SCHEMA whitelist despite appearing in 4+ stubs
+- All article stubs present but no individual article detail pages exist yet (only timeline + stubs)

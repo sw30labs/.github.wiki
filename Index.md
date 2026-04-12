@@ -60,6 +60,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | Page | Path | Type |
 |------|------|------|
 | [[articles-timeline]] | wiki/articles/timeline.md | wiki |
+| articles-published | raw/articles-published.stub.md | stub |
 | revolutionizing-cyber-risk-advisory-ai | raw/revolutionizing-cyber-risk-advisory-ai.stub.md | stub |
 | safeguarding-datasets-llm-era | raw/safeguarding-datasets-llm-era.stub.md | stub |
 | transforming-crypto-mining-hardware | raw/transforming-crypto-mining-hardware.stub.md | stub |
