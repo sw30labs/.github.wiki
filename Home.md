@@ -1,4 +1,4 @@
-# sw30labs — Organization Wiki
+# SW3.0 Labs — Organization Wiki
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
