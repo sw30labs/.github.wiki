@@ -1,7 +1,7 @@
 ---
 id: qwen3-vl-python-ocr-script-mlx
 name: Qwen3 VL OCR Script (MLX)
-repo_path: /sessions/charming-sleepy-ritchie/repos/QWEN3-VL-Python-OCR-Script-MLX
+repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/qwen-ocr-mlx
 remote_url: https://github.com/sw30labs/QWEN3-VL-Python-OCR-Script-MLX.git
 primary_language: Python
 framework: mlx-vlm

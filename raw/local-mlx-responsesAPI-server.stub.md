@@ -1,7 +1,7 @@
 ---
 id: local-mlx-responsesAPI-server
 name: MLX Local Inference Server
-repo_path: /sessions/charming-sleepy-ritchie/repos/local-mlx-responsesAPI-server
+repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/mlx-responses-api-server
 remote_url: https://github.com/sw30labs/local-mlx-responsesAPI-server.git
 primary_language: Python
 framework: FastAPI + MLX

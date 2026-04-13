@@ -2,6 +2,38 @@
 
 All significant additions and updates to the knowledge base.
 
+## 2026-04-13
+
+### Incremental update — 9 new repos ingested
+
+**New stubs created (9):**
+- `autogen-doc-generator` → Developer Tools (AutoGen-based code documentation generator)
+- `autogen-mermaid-generator` → Developer Tools (AutoGen GroupChat Mermaid diagram generator)
+- `autogen-requirements-agent` → Agentic Frameworks (experimental strict JSON inter-agent messaging)
+- `nvd-extractor` → AI Security (NVD API vulnerability extraction with network attack vector filtering)
+- `ollama-pdf2markdown` → Developer Tools (PDF→Markdown via Ollama multimodal, Mistral Small 3.1)
+- `repobundle` → Developer Tools (Git repo export/import as single text files, stdlib only)
+- `word-to-markdown-converter` → Developer Tools (.docx→Markdown converter)
+- `animated-gif-creator` → Developer Tools (image folder / MOV → animated GIF)
+- `deepseekvl2-pdf-ocr` → Local Inference & MLX (local PDF OCR via DeepSeek-VL2 on NVIDIA CUDA)
+
+**Path fixes:**
+- Updated 7 stubs with stale session paths (`n8n2langraph`, `local-mlx-responsesAPI-server`,
+  `projectpulse`, `screenlens`, `strixresearch`, `mlx-youtubescribe`, `qwen3-vl-python-ocr-script-mlx`)
+  to point to current `~/Documents/sw30labs/repos/` locations.
+
+**Category pages updated:**
+- Developer Tools: expanded from 1 repo to 7, rewrote summary
+- AI Security: added NVD-Extractor claim
+- Agentic Frameworks: added AutoRequirementsAgent claim, updated summary (5→6 repos)
+- Local Inference & MLX: added DeepSeek-VL2 OCR claim, updated summary (8→9 repos)
+
+**Articles:** All 22 articles already synced — no new articles since last run.
+
+**Home.md:** Updated repo count (23→32), added all new repo rows to category tables.
+
+---
+
 ## 2026-04-11
 
 **Bootstrap**: Created wiki schema and directory structure for sw30labs organization. Initialized with taxonomy covering AI security, OSCAL compliance, agentic frameworks, local inference (MLX), and developer tools. Established tag whitelist, freshness thresholds (90 days), and voice guidelines (concise, technical, present tense, practitioner-oriented).

@@ -1,7 +1,7 @@
 ---
 id: n8n2langraph
 name: N8n2LangGraph Converter
-repo_path: /sessions/charming-sleepy-ritchie/repos/n8n2langraph
+repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/n8n-to-langraph
 remote_url: https://github.com/sw30labs/N8n2langraph.git
 primary_language: Python
 framework: LangGraph + LangChain

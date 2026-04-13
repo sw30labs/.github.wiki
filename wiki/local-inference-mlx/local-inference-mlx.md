@@ -3,14 +3,14 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-04-11
+updated: 2026-04-13
 freshness: fresh
 ---
 
 # Local Inference & MLX
 
 ## Summary
-Eight repositories forming a comprehensive local AI toolkit for Apple Silicon. The collection spans inference serving (MLX Local Server), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), speech synthesis (TARS-AI, Audiobook Generator), speech recognition (MLX-YouTubeScribe), and a conversational AI agent (TARS-AI). All run entirely on-device using Apple's MLX framework with zero cloud dependencies.
+Nine repositories forming a comprehensive local AI toolkit. Eight target Apple Silicon via MLX — inference serving (MLX Local Server), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), speech synthesis (TARS-AI, Audiobook Generator), and speech recognition (MLX-YouTubeScribe). The ninth (DeepSeek-VL2 PDF OCR) provides GPU-based local inference on NVIDIA CUDA for PDF text extraction using the DeepSeek-VL2 MoE model.
 
 ## Key claims
 - MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
@@ -21,6 +21,7 @@ Eight repositories forming a comprehensive local AI toolkit for Apple Silicon. T
 - Audiobook Generator converts books to audiobooks using Qwen3-TTS with parallel generation, LangGraph workflow, QA verification via faster-whisper STT, and checkpoint-based resumption. [^src:audiobook-generator]
 - Qwen3 VL OCR Script batch-captions images using a local 30B vision-language model with auto-download. [^src:qwen3-vl-python-ocr-script-mlx]
 - MLX-YouTubeScribe transcribes YouTube videos/playlists offline using Whisper via MLX with optional Voxtral backend and speaker diarization. [^src:mlx-youtubescribe]
+- DeepSeek-VL2 PDF OCR extracts text from PDFs using the DeepSeek-VL2 Mixture-of-Experts vision-language model on NVIDIA CUDA, supporting both single-file and batch processing with multi-GPU pipeline parallelism. [^src:deepseekvl2-pdf-ocr]
 
 ## Open questions
 - Could the MLX Local Inference Server be unified as the shared backend for TARS-AI, ScreenLens, and other MLX-based tools?
@@ -46,6 +47,7 @@ Eight repositories forming a comprehensive local AI toolkit for Apple Silicon. T
 [^src:audiobook-generator]: raw/audiobook-generator.stub.md
 [^src:qwen3-vl-python-ocr-script-mlx]: raw/qwen3-vl-python-ocr-script-mlx.stub.md
 [^src:mlx-youtubescribe]: raw/mlx-youtubescribe.stub.md
+[^src:deepseekvl2-pdf-ocr]: raw/deepseekvl2-pdf-ocr.stub.md
 [^src:asics-dethrone-gpus-llm]: raw/asics-dethrone-gpus-llm.stub.md
 [^src:asics-vs-gpus-grid]: raw/asics-vs-gpus-grid.stub.md
 [^src:custom-silicon-gpt-story]: raw/custom-silicon-gpt-story.stub.md

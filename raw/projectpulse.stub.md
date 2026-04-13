@@ -1,7 +1,7 @@
 ---
 id: projectpulse
 name: ProjectPulse
-repo_path: /sessions/charming-sleepy-ritchie/repos/projectpulse
+repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/project-pulse-sap
 remote_url: https://github.com/sw30labs/projectpulse.git
 primary_language: Python
 framework: LangGraph + faster-whisper + pyannote + edge-tts

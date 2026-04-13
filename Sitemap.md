@@ -2,8 +2,8 @@
 id: sitemap
 title: Wiki Sitemap
 tags: [meta]
-created: 2026-04-11
-updated: 2026-04-11
+created: 2026-04-13
+updated: 2026-04-13
 freshness: fresh
 ---
 
@@ -25,6 +25,8 @@ graph TD
         page_agentic_frameworks --> stub_agent_stack
         stub_agentic_pipeline_code_optional("agentic-pipeline-code-optional")
         page_agentic_frameworks --> stub_agentic_pipeline_code_optional
+        stub_autogen_requirements_agent("AutogenRequirementsAgent")
+        page_agentic_frameworks --> stub_autogen_requirements_agent
         stub_automated_ai_news_workflow("automated-ai-news-workflow")
         page_agentic_frameworks --> stub_automated_ai_news_workflow
         stub_best_ai_unrestricted_access("best-ai-unrestricted-access")
@@ -60,6 +62,8 @@ graph TD
         page_ai_security_pentesting --> stub_digital_twins_incident_response
         stub_intelligence_event_horizon("intelligence-event-horizon")
         page_ai_security_pentesting --> stub_intelligence_event_horizon
+        stub_nvd_extractor("NVD-Extractor")
+        page_ai_security_pentesting --> stub_nvd_extractor
         stub_osi_model_natural_language_layer("osi-model-natural-language-la…")
         page_ai_security_pentesting --> stub_osi_model_natural_language_layer
         stub_pentest_regulatory_intel("RegIntel (Penetration Testing…")
@@ -113,8 +117,20 @@ graph TD
 
     subgraph cat_developer_tools["Developer Tools"]
         page_developer_tools["Developer Tools"]
+        stub_animated_gif_creator("animated-GIF-Creator")
+        page_developer_tools --> stub_animated_gif_creator
+        stub_autogen_doc_generator("AutogenDocGenerator")
+        page_developer_tools --> stub_autogen_doc_generator
+        stub_autogen_mermaid_generator("AutogenMermaidGenerator")
+        page_developer_tools --> stub_autogen_mermaid_generator
         stub_gitnexus_fleet("GitNexus Fleet")
         page_developer_tools --> stub_gitnexus_fleet
+        stub_ollama_pdf2markdown("OllamaPDF2Markdown")
+        page_developer_tools --> stub_ollama_pdf2markdown
+        stub_repobundle("RepoBundle")
+        page_developer_tools --> stub_repobundle
+        stub_word_to_markdown_converter("Word-to-Markdown-Converter")
+        page_developer_tools --> stub_word_to_markdown_converter
         stub_zero_trust_ai_coding_boom("zero-trust-ai-coding-boom")
         page_developer_tools --> stub_zero_trust_ai_coding_boom
     end
@@ -130,6 +146,8 @@ graph TD
         page_local_inference_mlx --> stub_audiobook_generator
         stub_custom_silicon_gpt_story("custom-silicon-gpt-story")
         page_local_inference_mlx --> stub_custom_silicon_gpt_story
+        stub_deepseekvl2_pdf_ocr("deepseekvl2-PDF-OCR-private")
+        page_local_inference_mlx --> stub_deepseekvl2_pdf_ocr
         stub_local_mlx_responsesAPI_server("MLX Local Inference Server")
         page_local_inference_mlx --> stub_local_mlx_responsesAPI_server
         stub_mlx_distillation_explained("MLX Distillation Explained")

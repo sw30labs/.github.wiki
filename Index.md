@@ -11,6 +11,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | pentest-regulatory-intel | raw/pentest-regulatory-intel.stub.md | stub |
 | strixresearch | raw/strixresearch.stub.md | stub |
 | agentic-ai-pentesting | raw/agentic-ai-pentesting.stub.md | stub |
+| nvd-extractor | raw/nvd-extractor.stub.md | stub |
 
 ## OSCAL & Compliance
 
@@ -33,6 +34,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | n8n2langraph | raw/n8n2langraph.stub.md | stub |
 | sst-autoresearch | raw/sst-autoresearch.stub.md | stub |
 | projectpulse | raw/projectpulse.stub.md | stub |
+| autogen-requirements-agent | raw/autogen-requirements-agent.stub.md | stub |
 
 ## Local Inference & MLX
 
@@ -47,6 +49,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | audiobook-generator | raw/audiobook-generator.stub.md | stub |
 | qwen3-vl-python-ocr-script-mlx | raw/qwen3-vl-python-ocr-script-mlx.stub.md | stub |
 | mlx-youtubescribe | raw/mlx-youtubescribe.stub.md | stub |
+| deepseekvl2-pdf-ocr | raw/deepseekvl2-pdf-ocr.stub.md | stub |
 
 ## Developer Tools
 
@@ -54,6 +57,12 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 |------|------|------|
 | [[developer-tools]] | wiki/developer-tools/developer-tools.md | wiki |
 | gitnexus-fleet | raw/gitnexus-fleet.stub.md | stub |
+| autogen-doc-generator | raw/autogen-doc-generator.stub.md | stub |
+| autogen-mermaid-generator | raw/autogen-mermaid-generator.stub.md | stub |
+| ollama-pdf2markdown | raw/ollama-pdf2markdown.stub.md | stub |
+| repobundle | raw/repobundle.stub.md | stub |
+| word-to-markdown-converter | raw/word-to-markdown-converter.stub.md | stub |
+| animated-gif-creator | raw/animated-gif-creator.stub.md | stub |
 
 ## Published Articles
 

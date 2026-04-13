@@ -1,7 +1,7 @@
 ---
 id: strixresearch
 name: Strix Research
-repo_path: /sessions/charming-sleepy-ritchie/repos/strixresearch
+repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/strix-research
 remote_url: https://github.com/sw30labs/strixresearch.git
 primary_language: Markdown
 framework: N/A (documentation repo)

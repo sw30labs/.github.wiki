@@ -3,14 +3,14 @@ id: agentic-frameworks
 title: Agentic Frameworks
 tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts]
 created: 2026-04-11
-updated: 2026-04-11
+updated: 2026-04-13
 freshness: fresh
 ---
 
 # Agentic Frameworks
 
 ## Summary
-Five repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through workflow conversion (N8n2LangGraph), coding assistants (DeepAgent Azure CLI), voice analysis research loops (SST-AutoResearch), to full SAP implementation onboarding automation (ProjectPulse). LangGraph is the common orchestration layer across all Python-based repos.
+Six repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through workflow conversion (N8n2LangGraph), coding assistants (DeepAgent Azure CLI), voice analysis research loops (SST-AutoResearch), SAP implementation onboarding automation (ProjectPulse), and experimental multi-agent requirements generation (AutoRequirementsAgent). LangGraph and AutoGen are the two orchestration frameworks represented.
 
 ## Key claims
 - Agent Stack decomposes agentic systems into 10 layers, reframing the LLM as a fallible component within a larger deterministic system. [^src:agent-stack]
@@ -20,6 +20,7 @@ Five repositories demonstrating diverse agentic AI patterns — from a mental mo
 - SST-AutoResearch implements a Karpathy-style autoresearch loop where the LLM drives hypothesis → design → execute → evaluate → reflect cycles over speaker voice dynamics (Takens' embedding, Lyapunov exponents, recurrence analysis). [^src:sst-autoresearch]
 - ProjectPulse processes meeting recordings through a 6-phase pipeline (ingest → transcribe → analyze → wiki → podcast) with 79 integration tests, checkpoint/resume, and token budget enforcement. [^src:projectpulse]
 - ProjectPulse generates a full Karpathy-style interlinked wiki with per-meeting summaries, SAP Activate phase roll-ups, cross-cutting themes, stakeholder profiles, decision log, and onboarding Q&A. [^src:projectpulse]
+- AutoRequirementsAgent experiments with strict JSON-format inter-agent messaging and state-transition functions, using nested GroupChat with local Ollama LLMs (Nemotron 70B, Hermes 70B) for deterministic multi-agent coordination. [^src:autogen-requirements-agent]
 
 ## Open questions
 - Could N8n2LangGraph be used to convert workflows into DeepAgent Azure CLI custom tools?
@@ -42,6 +43,7 @@ Five repositories demonstrating diverse agentic AI patterns — from a mental mo
 [^src:n8n2langraph]: raw/n8n2langraph.stub.md
 [^src:sst-autoresearch]: raw/sst-autoresearch.stub.md
 [^src:projectpulse]: raw/projectpulse.stub.md
+[^src:autogen-requirements-agent]: raw/autogen-requirements-agent.stub.md
 [^src:agentic-pipeline-code-optional]: raw/agentic-pipeline-code-optional.stub.md
 [^src:automated-ai-news-workflow]: raw/automated-ai-news-workflow.stub.md
 [^src:one-person-conglomerate-reality]: raw/one-person-conglomerate-reality.stub.md
