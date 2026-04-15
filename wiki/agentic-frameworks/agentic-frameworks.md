@@ -32,10 +32,10 @@ Six repositories demonstrating diverse agentic AI patterns — from a mental mod
 - [[oscal-compliance]] (shared LangGraph patterns)
 
 ## Articles
-- [Why Your Agentic AI Pipeline Might Not Need Code](../articles/timeline.md) — 2026-02-11. [^src:agentic-pipeline-code-optional]
-- [How I Automated My AI News Workflow](../articles/timeline.md) — 2025-06-21. [^src:automated-ai-news-workflow]
-- [The One-Person Conglomerate Is Real](../articles/timeline.md) — 2026-03-08. [^src:one-person-conglomerate-reality]
-- [The Best AI You'll Ever Have Unrestricted Access To](../articles/timeline.md) — 2026-02-24. [^src:best-ai-unrestricted-access]
+- [[timeline|Why Your Agentic AI Pipeline Might Not Need Code]] — 2026-02-11. [^src:agentic-pipeline-code-optional]
+- [[timeline|How I Automated My AI News Workflow]] — 2025-06-21. [^src:automated-ai-news-workflow]
+- [[timeline|The One-Person Conglomerate Is Real]] — 2026-03-08. [^src:one-person-conglomerate-reality]
+- [[timeline|The Best AI You'll Ever Have Unrestricted Access To]] — 2026-02-24. [^src:best-ai-unrestricted-access]
 
 ## Sources
 [^src:agent-stack]: raw/agent-stack.stub.md

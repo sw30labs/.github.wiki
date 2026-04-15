@@ -29,8 +29,8 @@ Five repositories exploring NIST OSCAL (Open Security Controls Assessment Langua
 - [[agentic-frameworks]] (shared LangGraph patterns)
 
 ## Articles
-- [The AI Supply Chain Is the Real Enterprise Bottleneck](../articles/timeline.md) — 2026-01-11. [^src:ai-supply-chain-governance]
-- [Phantom Controls in Agent-Generated Compliance](../articles/timeline.md) — 2026-02-11. [^src:oscal-phantom-compliance]
+- [[timeline|The AI Supply Chain Is the Real Enterprise Bottleneck]] — 2026-01-11. [^src:ai-supply-chain-governance]
+- [[timeline|Phantom Controls in Agent-Generated Compliance]] — 2026-02-11. [^src:oscal-phantom-compliance]
 
 ## Sources
 [^src:oscal-agent-guardrails]: raw/oscal-agent-guardrails.stub.md

@@ -33,10 +33,10 @@ Nine repositories forming a comprehensive local AI toolkit. Eight target Apple S
 - [[developer-tools]] (GitNexus Fleet complements local tooling)
 
 ## Articles
-- [Will ASICs Dethrone GPUs for LLM Inference?](../articles/timeline.md) — 2024-07-12. [^src:asics-dethrone-gpus-llm]
-- [ASICs vs. GPUs: The Grid Is the Boss](../articles/timeline.md) — 2025-12-15. [^src:asics-vs-gpus-grid]
-- [Custom Silicon Is Coming for GPUs](../articles/timeline.md) — 2026-01-28. [^src:custom-silicon-gpt-story]
-- [Transforming Obsolete Crypto Mining Hardware](../articles/timeline.md) — 2023-05-09. [^src:transforming-crypto-mining-hardware]
+- [[timeline|Will ASICs Dethrone GPUs for LLM Inference?]] — 2024-07-12. [^src:asics-dethrone-gpus-llm]
+- [[timeline|ASICs vs. GPUs: The Grid Is the Boss]] — 2025-12-15. [^src:asics-vs-gpus-grid]
+- [[timeline|Custom Silicon Is Coming for GPUs]] — 2026-01-28. [^src:custom-silicon-gpt-story]
+- [[timeline|Transforming Obsolete Crypto Mining Hardware]] — 2023-05-09. [^src:transforming-crypto-mining-hardware]
 
 ## Sources
 [^src:tars-ai]: raw/tars-ai.stub.md

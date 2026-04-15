@@ -33,7 +33,7 @@ The Developer Tools category spans 7 repositories covering code intelligence (Gi
 - [[agentic-frameworks]] (AutoGen tools share agent orchestration patterns; potential integration with DeepAgent Azure CLI)
 
 ## Articles
-- [Navigating the AI Coding Boom: Why Zero Trust Still Rules](../articles/timeline.md) — 2025-03-25. [^src:zero-trust-ai-coding-boom]
+- [[timeline|Navigating the AI Coding Boom: Why Zero Trust Still Rules]] — 2025-03-25. [^src:zero-trust-ai-coding-boom]
 
 ## Sources
 [^src:gitnexus-fleet]: raw/gitnexus-fleet.stub.md
