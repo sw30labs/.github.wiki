@@ -9,177 +9,283 @@ freshness: fresh
 
 # Wiki Sitemap — by Stack
 
-Cross-cutting view of the sw30labs wiki: repos grouped by tech stack rather
-than by wiki category. A repo can belong to multiple stacks — its node is
-defined in the first stack it declares, and dashed edges link it to the
-other stacks it names.
+Cross-cutting view of the sw30labs wiki: repos grouped by tech stack
+rather than by wiki category. A repo can belong to multiple stacks —
+it appears in every stack's section; its *primary* stack (first in
+`stacks:`) is marked with a filled rounded box, secondary stacks
+with a dashed rounded box.
 
-Regenerated automatically by the wiki curator. See SCHEMA.md's `stacks:`
-block for the canonical list.
+To keep each diagram readable, the map is split into one small
+diagram per stack. See [[SCHEMA]]'s `stacks:` block for the canonical
+list of stack IDs.
 
 ## Adoption
 
 | Stack | Repos |
 |-------|-------|
-| Agentic | 21 |
 | LangGraph / LangChain | 17 |
-| _Unclassified_ | 14 |
+| Agentic | 12 |
 | Converter | 8 |
-| Compliance | 7 |
 | Apple MLX | 7 |
-| OSCAL | 6 |
-| Pentest | 6 |
+| Compliance | 6 |
+| OSCAL | 5 |
+| Pentest | 4 |
 | CLI / Tooling | 3 |
 | RAG | 2 |
+| _Unclassified_ | 2 |
 | MCP | 1 |
 
-## Diagram
+## Apple MLX
+
+`mlx` — 7 repos (7 primary, 0 secondary).
 
 ```mermaid
-graph TD
-    root(["sw30labs Wiki · by Stack"])
+graph LR
+    s_mlx(["Apple MLX"])
+    r_local_mlx_responsesAPI_server("MLX Local Inference Server")
+    s_mlx --> r_local_mlx_responsesAPI_server
+    r_mlx_distillation_explained("MLX Distillation Explained")
+    s_mlx --> r_mlx_distillation_explained
+    r_mlx_youtubescribe("MLX-YouTubeScribe")
+    s_mlx --> r_mlx_youtubescribe
+    r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
+    s_mlx --> r_qwen3_vl_python_ocr_script_mlx
+    r_qwenbench_mlx("QwenBench MLX")
+    s_mlx --> r_qwenbench_mlx
+    r_screenlens("ScreenLens")
+    s_mlx --> r_screenlens
+    r_tars_ai("TARS-AI")
+    s_mlx --> r_tars_ai
+```
 
-    subgraph stack_agentic["Agentic"]
-        stub_72_hour_civilization_agents("72-hour-civilization-agents")
-        stub_agent_stack("The Agent Stack")
-        stub_agentic_pipeline_code_optional("agentic-pipeline-code-optional")
-        stub_ai_agent_security_governance("ai-agent-security-governance")
-        stub_autogen_doc_generator("AutogenDocGenerator")
-        stub_autogen_mermaid_generator("AutogenMermaidGenerator")
-        stub_autogen_requirements_agent("AutogenRequirementsAgent")
-        stub_automated_ai_news_workflow("automated-ai-news-workflow")
-        stub_deepagent_azure_cli("DeepAgent Azure CLI")
-        stub_intelligence_event_horizon("intelligence-event-horizon")
-        stub_one_person_conglomerate_reality("one-person-conglomerate-reali…")
-        stub_projectpulse("ProjectPulse")
-        stub_sst_autoresearch("SST-AutoResearch")
-        stub_understanding_agent_security_analogies("understanding-agent-security-…")
-    end
-    root --> stack_agentic
+## OSCAL
 
-    subgraph stack_cli["CLI / Tooling"]
-        stub_animated_gif_creator("animated-GIF-Creator")
-        stub_repobundle("RepoBundle")
-    end
-    root --> stack_cli
+`oscal` — 5 repos (5 primary, 0 secondary).
 
-    subgraph stack_compliance["Compliance"]
-    end
-    root --> stack_compliance
+```mermaid
+graph LR
+    s_oscal(["OSCAL"])
+    r_oscal_agent_guardrails("OSCAL Agent Guardrails")
+    s_oscal --> r_oscal_agent_guardrails
+    r_oscal_agent_lab("OSCAL Agent Lab")
+    s_oscal --> r_oscal_agent_lab
+    r_oscal_cac_playgd("OSCAL Compliance-as-Code Playground")
+    s_oscal --> r_oscal_cac_playgd
+    r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
+    s_oscal --> r_oscal_digital_twin_playground
+    r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
+    s_oscal --> r_oscal_zero_trust_lens
+```
 
-    subgraph stack_converter["Converter"]
-        stub_deepseekvl2_pdf_ocr("deepseekvl2-PDF-OCR-private")
-        stub_ollama_pdf2markdown("OllamaPDF2Markdown")
-        stub_word_to_markdown_converter("Word-to-Markdown-Converter")
-    end
-    root --> stack_converter
+## Agentic
 
-    subgraph stack_langgraph["LangGraph / LangChain"]
-        stub_audiobook_generator("Audiobook Generator")
-        stub_n8n2langraph("N8n2LangGraph Converter")
-        stub_tslit("TSLIT (Time-Shift LLM Integri…")
-    end
-    root --> stack_langgraph
+`agentic` — 12 repos (7 primary, 5 secondary).
 
-    subgraph stack_mcp["MCP"]
-        stub_gitnexus_fleet("GitNexus Fleet")
-    end
-    root --> stack_mcp
+```mermaid
+graph LR
+    s_agentic(["Agentic"])
+    r_agent_stack("The Agent Stack")
+    s_agentic --> r_agent_stack
+    r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
+    s_agentic -.-> r_agentic_ai_pentesting
+    r_audiobook_generator("Audiobook Generator")
+    s_agentic -.-> r_audiobook_generator
+    r_autogen_doc_generator("AutogenDocGenerator")
+    s_agentic --> r_autogen_doc_generator
+    r_autogen_mermaid_generator("AutogenMermaidGenerator")
+    s_agentic --> r_autogen_mermaid_generator
+    r_autogen_requirements_agent("AutogenRequirementsAgent")
+    s_agentic --> r_autogen_requirements_agent
+    r_deepagent_azure_cli("DeepAgent Azure CLI")
+    s_agentic --> r_deepagent_azure_cli
+    r_oscal_agent_guardrails("OSCAL Agent Guardrails")
+    s_agentic -.-> r_oscal_agent_guardrails
+    r_oscal_agent_lab("OSCAL Agent Lab")
+    s_agentic -.-> r_oscal_agent_lab
+    r_projectpulse("ProjectPulse")
+    s_agentic --> r_projectpulse
+    r_sst_autoresearch("SST-AutoResearch")
+    s_agentic --> r_sst_autoresearch
+    r_tars_ai("TARS-AI")
+    s_agentic -.-> r_tars_ai
+    classDef secondary stroke-dasharray: 5 3;
+    class r_agentic_ai_pentesting,r_audiobook_generator,r_oscal_agent_guardrails,r_oscal_agent_lab,r_tars_ai secondary;
+```
 
-    subgraph stack_mlx["Apple MLX"]
-        stub_local_mlx_responsesAPI_server("MLX Local Inference Server")
-        stub_mlx_distillation_explained("MLX Distillation Explained")
-        stub_mlx_youtubescribe("MLX-YouTubeScribe")
-        stub_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
-        stub_qwenbench_mlx("QwenBench MLX")
-        stub_screenlens("ScreenLens")
-        stub_tars_ai("TARS-AI")
-    end
-    root --> stack_mlx
+## Pentest
 
-    subgraph stack_oscal["OSCAL"]
-        stub_oscal_agent_guardrails("OSCAL Agent Guardrails")
-        stub_oscal_agent_lab("OSCAL Agent Lab")
-        stub_oscal_cac_playgd("OSCAL Compliance-as-Code Play…")
-        stub_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
-        stub_oscal_phantom_compliance("oscal-phantom-compliance")
-        stub_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
-    end
-    root --> stack_oscal
+`pentest` — 4 repos (3 primary, 1 secondary).
 
-    subgraph stack_pentest["Pentest"]
-        stub_agentic_ai_pentesting("Enterprise AI-assisted Applic…")
-        stub_agentic_pentesting_layer7("agentic-pentesting-layer7")
-        stub_pentest_regulatory_intel("RegIntel (Penetration Testing…")
-        stub_rise_agentic_security("rise-agentic-security")
-        stub_strixresearch("Strix Research")
-    end
-    root --> stack_pentest
+```mermaid
+graph LR
+    s_pentest(["Pentest"])
+    r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
+    s_pentest --> r_agentic_ai_pentesting
+    r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
+    s_pentest --> r_pentest_regulatory_intel
+    r_strixresearch("Strix Research")
+    s_pentest --> r_strixresearch
+    r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
+    s_pentest -.-> r_tslit
+    classDef secondary stroke-dasharray: 5 3;
+    class r_tslit secondary;
+```
 
-    subgraph stack_rag["RAG"]
-    end
-    root --> stack_rag
+## Compliance
 
-    subgraph stack___unclassified__["Unclassified (no stacks declared)"]
-        stub_ai_generated_code_zero_trust("ai-generated-code-zero-trust")
-        stub_ai_supply_chain_governance("ai-supply-chain-governance")
-        stub_articles_published("Published Articles Collection")
-        stub_asics_dethrone_gpus_llm("asics-dethrone-gpus-llm")
-        stub_asics_vs_gpus_grid("asics-vs-gpus-grid")
-        stub_best_ai_unrestricted_access("best-ai-unrestricted-access")
-        stub_custom_silicon_gpt_story("custom-silicon-gpt-story")
-        stub_digital_twins_incident_response("digital-twins-incident-respon…")
-        stub_nvd_extractor("NVD-Extractor")
-        stub_osi_model_natural_language_layer("osi-model-natural-language-la…")
-        stub_revolutionizing_cyber_risk_advisory_ai("revolutionizing-cyber-risk-ad…")
-        stub_safeguarding_datasets_llm_era("safeguarding-datasets-llm-era")
-        stub_transforming_crypto_mining_hardware("transforming-crypto-mining-ha…")
-        stub_zero_trust_ai_coding_boom("zero-trust-ai-coding-boom")
-    end
-    root --> stack___unclassified__
+`compliance` — 6 repos (0 primary, 6 secondary).
 
-    stack_agentic -.-> stub_agentic_ai_pentesting
-    stack_agentic -.-> stub_agentic_pentesting_layer7
-    stack_agentic -.-> stub_audiobook_generator
-    stack_agentic -.-> stub_oscal_agent_guardrails
-    stack_agentic -.-> stub_oscal_agent_lab
-    stack_agentic -.-> stub_rise_agentic_security
-    stack_agentic -.-> stub_tars_ai
-    stack_cli -.-> stub_deepagent_azure_cli
-    stack_compliance -.-> stub_oscal_agent_guardrails
-    stack_compliance -.-> stub_oscal_agent_lab
-    stack_compliance -.-> stub_oscal_cac_playgd
-    stack_compliance -.-> stub_oscal_digital_twin_playground
-    stack_compliance -.-> stub_oscal_phantom_compliance
-    stack_compliance -.-> stub_oscal_zero_trust_lens
-    stack_compliance -.-> stub_pentest_regulatory_intel
-    stack_converter -.-> stub_animated_gif_creator
-    stack_converter -.-> stub_autogen_mermaid_generator
-    stack_converter -.-> stub_mlx_youtubescribe
-    stack_converter -.-> stub_n8n2langraph
-    stack_converter -.-> stub_qwen3_vl_python_ocr_script_mlx
-    stack_langgraph -.-> stub_agent_stack
-    stack_langgraph -.-> stub_deepagent_azure_cli
-    stack_langgraph -.-> stub_mlx_distillation_explained
-    stack_langgraph -.-> stub_mlx_youtubescribe
-    stack_langgraph -.-> stub_oscal_agent_guardrails
-    stack_langgraph -.-> stub_oscal_agent_lab
-    stack_langgraph -.-> stub_oscal_cac_playgd
-    stack_langgraph -.-> stub_oscal_digital_twin_playground
-    stack_langgraph -.-> stub_oscal_zero_trust_lens
-    stack_langgraph -.-> stub_pentest_regulatory_intel
-    stack_langgraph -.-> stub_projectpulse
-    stack_langgraph -.-> stub_screenlens
-    stack_langgraph -.-> stub_sst_autoresearch
-    stack_langgraph -.-> stub_tars_ai
-    stack_pentest -.-> stub_tslit
-    stack_rag -.-> stub_projectpulse
-    stack_rag -.-> stub_screenlens
+```mermaid
+graph LR
+    s_compliance(["Compliance"])
+    r_oscal_agent_guardrails("OSCAL Agent Guardrails")
+    s_compliance -.-> r_oscal_agent_guardrails
+    r_oscal_agent_lab("OSCAL Agent Lab")
+    s_compliance -.-> r_oscal_agent_lab
+    r_oscal_cac_playgd("OSCAL Compliance-as-Code Playground")
+    s_compliance -.-> r_oscal_cac_playgd
+    r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
+    s_compliance -.-> r_oscal_digital_twin_playground
+    r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
+    s_compliance -.-> r_oscal_zero_trust_lens
+    r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
+    s_compliance -.-> r_pentest_regulatory_intel
+    classDef secondary stroke-dasharray: 5 3;
+    class r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
+```
+
+## RAG
+
+`rag` — 2 repos (0 primary, 2 secondary).
+
+```mermaid
+graph LR
+    s_rag(["RAG"])
+    r_projectpulse("ProjectPulse")
+    s_rag -.-> r_projectpulse
+    r_screenlens("ScreenLens")
+    s_rag -.-> r_screenlens
+    classDef secondary stroke-dasharray: 5 3;
+    class r_projectpulse,r_screenlens secondary;
+```
+
+## MCP
+
+`mcp` — 1 repos (1 primary, 0 secondary).
+
+```mermaid
+graph LR
+    s_mcp(["MCP"])
+    r_gitnexus_fleet("GitNexus Fleet")
+    s_mcp --> r_gitnexus_fleet
+```
+
+## LangGraph / LangChain
+
+`langgraph` — 17 repos (3 primary, 14 secondary).
+
+```mermaid
+graph LR
+    s_langgraph(["LangGraph / LangChain"])
+    r_agent_stack("The Agent Stack")
+    s_langgraph -.-> r_agent_stack
+    r_audiobook_generator("Audiobook Generator")
+    s_langgraph --> r_audiobook_generator
+    r_deepagent_azure_cli("DeepAgent Azure CLI")
+    s_langgraph -.-> r_deepagent_azure_cli
+    r_mlx_distillation_explained("MLX Distillation Explained")
+    s_langgraph -.-> r_mlx_distillation_explained
+    r_mlx_youtubescribe("MLX-YouTubeScribe")
+    s_langgraph -.-> r_mlx_youtubescribe
+    r_n8n2langraph("N8n2LangGraph Converter")
+    s_langgraph --> r_n8n2langraph
+    r_oscal_agent_guardrails("OSCAL Agent Guardrails")
+    s_langgraph -.-> r_oscal_agent_guardrails
+    r_oscal_agent_lab("OSCAL Agent Lab")
+    s_langgraph -.-> r_oscal_agent_lab
+    r_oscal_cac_playgd("OSCAL Compliance-as-Code Playground")
+    s_langgraph -.-> r_oscal_cac_playgd
+    r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
+    s_langgraph -.-> r_oscal_digital_twin_playground
+    r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
+    s_langgraph -.-> r_oscal_zero_trust_lens
+    r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
+    s_langgraph -.-> r_pentest_regulatory_intel
+    r_projectpulse("ProjectPulse")
+    s_langgraph -.-> r_projectpulse
+    r_screenlens("ScreenLens")
+    s_langgraph -.-> r_screenlens
+    r_sst_autoresearch("SST-AutoResearch")
+    s_langgraph -.-> r_sst_autoresearch
+    r_tars_ai("TARS-AI")
+    s_langgraph -.-> r_tars_ai
+    r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
+    s_langgraph --> r_tslit
+    classDef secondary stroke-dasharray: 5 3;
+    class r_agent_stack,r_deepagent_azure_cli,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_projectpulse,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
+```
+
+## Converter
+
+`converter` — 8 repos (3 primary, 5 secondary).
+
+```mermaid
+graph LR
+    s_converter(["Converter"])
+    r_animated_gif_creator("animated-GIF-Creator")
+    s_converter -.-> r_animated_gif_creator
+    r_autogen_mermaid_generator("AutogenMermaidGenerator")
+    s_converter -.-> r_autogen_mermaid_generator
+    r_deepseekvl2_pdf_ocr("deepseekvl2-PDF-OCR-private")
+    s_converter --> r_deepseekvl2_pdf_ocr
+    r_mlx_youtubescribe("MLX-YouTubeScribe")
+    s_converter -.-> r_mlx_youtubescribe
+    r_n8n2langraph("N8n2LangGraph Converter")
+    s_converter -.-> r_n8n2langraph
+    r_ollama_pdf2markdown("OllamaPDF2Markdown")
+    s_converter --> r_ollama_pdf2markdown
+    r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
+    s_converter -.-> r_qwen3_vl_python_ocr_script_mlx
+    r_word_to_markdown_converter("Word-to-Markdown-Converter")
+    s_converter --> r_word_to_markdown_converter
+    classDef secondary stroke-dasharray: 5 3;
+    class r_animated_gif_creator,r_autogen_mermaid_generator,r_mlx_youtubescribe,r_n8n2langraph,r_qwen3_vl_python_ocr_script_mlx secondary;
+```
+
+## CLI / Tooling
+
+`cli` — 3 repos (2 primary, 1 secondary).
+
+```mermaid
+graph LR
+    s_cli(["CLI / Tooling"])
+    r_animated_gif_creator("animated-GIF-Creator")
+    s_cli --> r_animated_gif_creator
+    r_deepagent_azure_cli("DeepAgent Azure CLI")
+    s_cli -.-> r_deepagent_azure_cli
+    r_repobundle("RepoBundle")
+    s_cli --> r_repobundle
+    classDef secondary stroke-dasharray: 5 3;
+    class r_deepagent_azure_cli secondary;
+```
+
+## Unclassified
+
+2 repos have no `stacks:` field declared. These are
+typically article stubs or legacy repos that pre-date the stack taxonomy.
+
+```mermaid
+graph LR
+    u(["Unclassified"])
+    x_articles_published("Published Articles Collection")
+    u --> x_articles_published
+    x_nvd_extractor("NVD-Extractor")
+    u --> x_nvd_extractor
 ```
 
 ## Legend
 
-- **Subgraphs** — one per stack defined in SCHEMA.md
-- **Rounded boxes** — repos (defined in their primary stack's subgraph)
-- **Dashed arrows** — secondary stack membership (multi-stack repos)
-- **Unclassified subgraph** — repos with no `stacks:` field (pre-migration)
+- **Rounded boxes** — repos in the stack
+- **Solid arrows** — primary stack (first in the repo's `stacks:` list)
+- **Dashed arrows + dashed stroke** — secondary stack membership
+- **Unclassified section** — repos without a `stacks:` field
