@@ -4,8 +4,9 @@ title: "Revolutionizing Cyber Risk Advisory Services with Generative AI"
 author: Nicolas Cravino
 date: 2023-04-23
 source_file: "revolutionizing-cyber-risk-advisory-services-ai-nicolas-cravino.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [compliance, llm, security]
 ---
 

@@ -4,8 +4,9 @@ title: "AI Agent Security Governance: From Emerging Startups to Enterprise Strat
 author: Nicolas Cravino
 date: 2025-11-16
 source_file: "ai-agent-security-governance-from-emerging-startups-strategy-cravino-nrqge.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: [agentic]
 tags: [compliance, langgraph, security]
 ---
 

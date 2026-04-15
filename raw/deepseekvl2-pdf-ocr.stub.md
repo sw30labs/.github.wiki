@@ -7,6 +7,8 @@ primary_language: Python
 framework: DeepSeek-VL2 + PyTorch + NVIDIA CUDA
 ingested: 2026-04-13
 last_commit_date: 2025-02-09
+category: local-inference-mlx
+stacks: [converter]
 ---
 
 ## Purpose

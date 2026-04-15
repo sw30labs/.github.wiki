@@ -7,6 +7,8 @@ primary_language: Markdown
 framework: N/A (documentation repo)
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: ai-security
+stacks: [pentest]
 ---
 
 ## Purpose

@@ -4,8 +4,9 @@ title: "Will ASICs Dethrone GPUs for LLM Inference?"
 author: Nicolas Cravino
 date: 2024-07-12
 source_file: "asics-dethrone-gpus-llm-inference-nicolas-cravino-bfsue.md"
-category: local-inference-mlx
 ingested: 2026-04-11
+category: local-inference-mlx
+stacks: []
 tags: [llm, local-inference]
 ---
 

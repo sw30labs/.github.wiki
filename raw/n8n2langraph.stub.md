@@ -7,6 +7,8 @@ primary_language: Python
 framework: LangGraph + LangChain
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: agentic-frameworks
+stacks: [langgraph, converter]
 ---
 
 # N8n2LangGraph Converter

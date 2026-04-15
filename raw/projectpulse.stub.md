@@ -7,6 +7,8 @@ primary_language: Python
 framework: LangGraph + faster-whisper + pyannote + edge-tts
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: agentic-frameworks
+stacks: [agentic, langgraph, rag]
 ---
 
 # ProjectPulse

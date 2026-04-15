@@ -7,6 +7,8 @@ primary_language: Python
 framework: pyautogen GroupChat + OpenAI
 ingested: 2026-04-13
 last_commit_date: 2024-11-17
+category: developer-tools
+stacks: [agentic, converter]
 ---
 
 ## Purpose

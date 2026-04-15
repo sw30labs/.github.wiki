@@ -4,8 +4,9 @@ title: "Generative AI - Digital Twins for Proactive and Cost-Effective Enterpris
 author: Nicolas Cravino
 date: 2023-12-22
 source_file: "generative-ai-digital-twins-proactive-enterprise-incident-cravino-33jwe.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [digital-twin, llm, security]
 ---
 

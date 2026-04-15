@@ -7,6 +7,8 @@ primary_language: HTML/JavaScript
 framework: vis.js
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: agentic-frameworks
+stacks: [agentic, langgraph]
 ---
 
 # The Agent Stack

@@ -4,8 +4,9 @@ title: "Understanding AI Agent Security: Two Analogies That Make It Click"
 author: Nicolas Cravino
 date: 2026-02-21
 source_file: "understanding-ai-agent-security-two-analogies-make-click-cravino-nddde.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: [agentic]
 tags: [compliance, nist, security, zero-trust]
 ---
 

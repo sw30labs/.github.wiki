@@ -4,8 +4,9 @@ title: "Safeguarding Valuable Datasets in the LLM Era"
 author: Nicolas Cravino
 date: 2023-06-23
 source_file: "safeguarding-valuable-datasets-llm-era-nicolas-cravino.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [compliance, llm, security]
 ---
 

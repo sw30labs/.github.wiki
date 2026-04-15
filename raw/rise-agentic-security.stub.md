@@ -4,8 +4,9 @@ title: "The Rise of Agentic Security Consulting"
 author: Nicolas Cravino
 date: 2026-01-29
 source_file: "2026-01-29 15:32:16.0-The Rise of Agentic Security Consulting.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: [pentest, agentic]
 tags: [compliance, langgraph, security]
 ---
 

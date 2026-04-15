@@ -4,8 +4,9 @@ title: "The Intelligence Event Horizon: Surviving the Autonomous Agent Revolutio
 author: Nicolas Cravino
 date: 2026-02-02
 source_file: "intelligence-event-horizon-surviving-autonomous-agent-nicolas-cravino-1rqxe.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: [agentic]
 tags: [compliance, langgraph, pentesting, security]
 ---
 

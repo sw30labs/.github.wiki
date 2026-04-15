@@ -4,8 +4,9 @@ title: "Custom Silicon Is Coming for GPUs - But Is That the Whole Story?"
 author: Nicolas Cravino
 date: 2026-01-28
 source_file: "custom-silicon-coming-gpus-whole-story-nicolas-cravino-bribe.md"
-category: local-inference-mlx
 ingested: 2026-04-11
+category: local-inference-mlx
+stacks: []
 tags: [llm, local-inference]
 ---
 

@@ -4,8 +4,9 @@ title: "From article to artefacts Vol 2 - When AI Agents Write Your regulatory C
 author: Nicolas Cravino
 date: 2026-02-11
 source_file: "2026-02-11 04:16:37.0-From article to artefacts Vol 2 - When AI Agents Write Your regulatory Compliance Reports: The Urgent Reality of Phantom Controls.md"
-category: oscal-compliance
 ingested: 2026-04-11
+category: oscal-compliance
+stacks: [oscal, compliance]
 tags: [compliance, langgraph, nist, oscal]
 ---
 

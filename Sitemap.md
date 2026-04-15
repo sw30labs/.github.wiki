@@ -2,8 +2,8 @@
 id: sitemap
 title: Wiki Sitemap
 tags: [meta]
-created: 2026-04-13
-updated: 2026-04-13
+created: 2026-04-15
+updated: 2026-04-15
 freshness: fresh
 ---
 
@@ -198,6 +198,8 @@ graph TD
 
     subgraph cat_articles["Articles"]
         page_articles_timeline["Articles Timeline"]
+        stub_articles_published("Published Articles Collection")
+        page_articles_timeline --> stub_articles_published
     end
     root --> cat_articles
 

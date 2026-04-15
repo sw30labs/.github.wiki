@@ -7,6 +7,8 @@ primary_language: Python
 framework: MLX + Whisper + LangGraph
 ingested: 2026-04-11
 last_commit_date: 2026-04-12
+category: local-inference-mlx
+stacks: [mlx, langgraph, converter]
 ---
 
 # MLX-YouTubeScribe

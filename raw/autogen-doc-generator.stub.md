@@ -7,6 +7,8 @@ primary_language: Python
 framework: pyautogen 0.3.1 + OpenAI
 ingested: 2026-04-13
 last_commit_date: 2024-11-29
+category: developer-tools
+stacks: [agentic]
 ---
 
 ## Purpose

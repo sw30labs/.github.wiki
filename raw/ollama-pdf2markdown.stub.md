@@ -7,6 +7,8 @@ primary_language: Python
 framework: Ollama + pdf2image + Mistral Small 3.1 24B
 ingested: 2026-04-13
 last_commit_date: 2025-04-15
+category: developer-tools
+stacks: [converter]
 ---
 
 ## Purpose

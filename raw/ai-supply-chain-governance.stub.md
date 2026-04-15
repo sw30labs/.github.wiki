@@ -4,8 +4,9 @@ title: "The AI Supply Chain Is the Real Enterprise Bottleneck"
 author: Nicolas Cravino
 date: 2026-01-11
 source_file: "ai-supply-chain-real-enterprise-bottleneck-nicolas-cravino-bpm5e.md"
-category: oscal-compliance
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [compliance, oscal, security, zero-trust]
 ---
 

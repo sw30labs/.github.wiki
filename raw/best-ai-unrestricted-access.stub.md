@@ -4,8 +4,9 @@ title: "Why the Best AI You'll Ever Have Unrestricted Access To Is the AI You Ha
 author: Nicolas Cravino
 date: 2026-02-24
 source_file: "why-best-ai-youll-ever-have-unrestricted-access-you-right-cravino-ckrye.md"
-category: agentic-frameworks
 ingested: 2026-04-11
+category: local-inference-mlx
+stacks: []
 tags: [compliance, langgraph, llm, security]
 ---
 

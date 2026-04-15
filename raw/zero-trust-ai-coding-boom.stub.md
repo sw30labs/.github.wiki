@@ -4,8 +4,9 @@ title: "Navigating the AI Coding Boom: Why Zero Trust Still Rules"
 author: Nicolas Cravino
 date: 2025-03-25
 source_file: "navigating-ai-coding-boom-why-zero-trust-still-rules-nicholas-cravino-m0vme.md"
-category: developer-tools
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [cli, llm, python, security, zero-trust]
 ---
 

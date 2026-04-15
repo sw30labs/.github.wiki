@@ -2,6 +2,49 @@
 
 All significant additions and updates to the knowledge base.
 
+## 2026-04-15 (afternoon)
+
+### Taxonomy migration — SCHEMA.md yaml block + stub classification
+
+Completed the structural migration flagged in the morning run. SCHEMA.md
+now carries a fenced ```yaml taxonomy block (5 categories, 10 stacks)
+parseable by `scripts/taxonomy.py`, and every stub declares its
+`category:` and `stacks:` in frontmatter.
+
+**SCHEMA.md:**
+- Added canonical yaml block with `categories:` (ai-security,
+  oscal-compliance, agentic-frameworks, local-inference-mlx,
+  developer-tools) and `stacks:` (mlx, oscal, agentic, pentest,
+  compliance, rag, mcp, langgraph, converter, cli).
+- Kept tag whitelist, voice, freshness threshold (90 days), and
+  directory-structure prose below the yaml fence.
+- Added "Rules" and "How scripts use this file" sections per template.
+
+**Stub frontmatter (55 stubs):**
+- All 33 repo stubs got `category:` and `stacks:` assigned.
+- All 22 article summary stubs got `category:` (single, by primary topic).
+  Article stubs generally get an empty `stacks: []` — 14 of them carry
+  no stack since the article is opinion/analysis rather than tied to a
+  specific tech stack. The validator treats missing stacks as
+  informational, not an error.
+- Injection respects remote_url, repo_path, and all other prior fields.
+
+**Stack adoption after migration:**
+agentic 21, langgraph 17, converter 8, compliance 7, mlx 7, oscal 6,
+pentest 6, cli 3, rag 2, mcp 1. 14 stubs are unclassified (mostly
+article stubs without tech-stack ties).
+
+**Sitemaps regenerated:**
+- `Sitemap.md` — category view, updated in place.
+- `Sitemap-Stacks.md` — new file, stacks view. Shows adoption table
+  + mermaid graph grouped by stack with dashed edges for secondary
+  memberships.
+
+Post-flight `detect_changes.py` reports `taxonomy.ok: True`, zero
+bad/missing categories, zero bad stacks.
+
+---
+
 ## 2026-04-15
 
 ### Incremental update — stub hygiene pass

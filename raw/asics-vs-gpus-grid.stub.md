@@ -4,8 +4,9 @@ title: "ASICs vs. GPUs was never the final boss. The grid is."
 author: Nicolas Cravino
 date: 2025-12-15
 source_file: "asics-vs-gpus-never-final-boss-grid-nicolas-cravino-7s2ye.md"
-category: local-inference-mlx
 ingested: 2026-04-11
+category: local-inference-mlx
+stacks: []
 tags: [llm, local-inference]
 ---
 

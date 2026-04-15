@@ -7,6 +7,8 @@ primary_language: Python
 framework: Pillow + numpy
 ingested: 2026-04-13
 last_commit_date: 2025-07-24
+category: developer-tools
+stacks: [cli, converter]
 ---
 
 ## Purpose

@@ -7,6 +7,8 @@ primary_language: Python
 framework: python-docx + markdownify
 ingested: 2026-04-13
 last_commit_date: 2025-01-07
+category: developer-tools
+stacks: [converter]
 ---
 
 ## Purpose

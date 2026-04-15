@@ -7,6 +7,8 @@ primary_language: Python
 framework: pyautogen + Ollama (Nemotron/Hermes)
 ingested: 2026-04-13
 last_commit_date: 2024-11-29
+category: agentic-frameworks
+stacks: [agentic]
 ---
 
 ## Purpose

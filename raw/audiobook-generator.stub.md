@@ -7,6 +7,8 @@ primary_language: Python
 framework: LangGraph + Qwen3-TTS
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: local-inference-mlx
+stacks: [langgraph, agentic]
 ---
 
 # Audiobook Generator

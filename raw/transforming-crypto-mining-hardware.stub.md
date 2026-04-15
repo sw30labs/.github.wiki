@@ -4,8 +4,9 @@ title: "Transforming Obsolete Crypto Mining Hardware: A Community-Driven Approac
 author: Nicolas Cravino
 date: 2023-05-09
 source_file: "transforming-obsolete-crypto-mining-hardware-approach-nicolas-cravino.md"
-category: local-inference-mlx
 ingested: 2026-04-11
+category: local-inference-mlx
+stacks: []
 tags: [llm, local-inference]
 ---
 

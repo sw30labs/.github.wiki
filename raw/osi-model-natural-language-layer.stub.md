@@ -4,8 +4,9 @@ title: "Do We Need a New Layer in the OSI Model for Natural Language?"
 author: Nicolas Cravino
 date: 2024-11-20
 source_file: "do-we-need-new-layer-osi-model-natural-language-nicolas-cravino-e3eie.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [compliance, llm, security]
 ---
 

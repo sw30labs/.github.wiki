@@ -7,6 +7,8 @@ primary_language: Python
 framework: GitNexus + KuzuDB + MCP
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: developer-tools
+stacks: [mcp]
 ---
 
 ## Purpose

@@ -7,6 +7,8 @@ primary_language: Python
 framework: LangChain DeepAgents + Azure OpenAI
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: agentic-frameworks
+stacks: [agentic, langgraph, cli]
 ---
 
 # DeepAgent Azure CLI

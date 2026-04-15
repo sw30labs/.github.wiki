@@ -4,8 +4,9 @@ title: "The 72-Hour Civilization: How Autonomous AI Agents Are Rewriting the Sec
 author: Nicolas Cravino
 date: 2026-02-06
 source_file: "72-hour-civilization-how-autonomous-ai-agents-security-cravino-ieyue.md"
-category: ai-security
 ingested: 2026-04-11
+category: agentic-frameworks
+stacks: [agentic]
 tags: [compliance, langgraph, security]
 ---
 

@@ -4,8 +4,9 @@ title: "AI-Generated Code: A Zero Trust Approach"
 author: Nicolas Cravino
 date: 2023-05-24
 source_file: "ai-generated-code-zero-trust-approach-nicolas-cravino.md"
-category: ai-security
 ingested: 2026-04-11
+category: ai-security
+stacks: []
 tags: [llm, security, zero-trust]
 ---
 

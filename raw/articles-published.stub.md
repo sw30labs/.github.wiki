@@ -7,6 +7,8 @@ primary_language: Markdown
 framework: n/a
 ingested: 2026-04-11
 last_commit_date: 2026-04-11
+category: developer-tools
+stacks: []
 ---
 
 ## Purpose
