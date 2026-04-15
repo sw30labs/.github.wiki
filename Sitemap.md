@@ -12,7 +12,7 @@ freshness: fresh
 Visual map of the sw30labs wiki. To keep each diagram readable, the
 map is split: a high-level overview followed by one small diagram
 per category. Rectangles are category pages, rounded boxes are repo
-stubs, diamonds are articles.
+stubs, parallelograms are articles.
 
 Regenerated automatically by the wiki curator. Do not edit by hand.
 
@@ -59,29 +59,29 @@ graph LR
     p_ai_security --> r_strixresearch
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
     p_ai_security --> r_tslit
-    a_agentic_pentesting_layer7{"Agentic AI Pentesting for Layer 7: …"}
+    a_agentic_pentesting_layer7[/"Agentic AI Pentesting for Layer 7: …"/]
     p_ai_security -.-> a_agentic_pentesting_layer7
-    a_ai_agent_security_governance{"AI Agent Security Governance: From …"}
+    a_ai_agent_security_governance[/"AI Agent Security Governance: From …"/]
     p_ai_security -.-> a_ai_agent_security_governance
-    a_ai_generated_code_zero_trust{"AI-Generated Code: A Zero Trust App…"}
+    a_ai_generated_code_zero_trust[/"AI-Generated Code: A Zero Trust App…"/]
     p_ai_security -.-> a_ai_generated_code_zero_trust
-    a_ai_supply_chain_governance{"The AI Supply Chain Is the Real Ent…"}
+    a_ai_supply_chain_governance[/"The AI Supply Chain Is the Real Ent…"/]
     p_ai_security -.-> a_ai_supply_chain_governance
-    a_digital_twins_incident_response{"Generative AI - Digital Twins for P…"}
+    a_digital_twins_incident_response[/"Generative AI - Digital Twins for P…"/]
     p_ai_security -.-> a_digital_twins_incident_response
-    a_intelligence_event_horizon{"The Intelligence Event Horizon: Sur…"}
+    a_intelligence_event_horizon[/"The Intelligence Event Horizon: Sur…"/]
     p_ai_security -.-> a_intelligence_event_horizon
-    a_osi_model_natural_language_layer{"Do We Need a New Layer in the OSI M…"}
+    a_osi_model_natural_language_layer[/"Do We Need a New Layer in the OSI M…"/]
     p_ai_security -.-> a_osi_model_natural_language_layer
-    a_revolutionizing_cyber_risk_advisory_ai{"Revolutionizing Cyber Risk Advisory…"}
+    a_revolutionizing_cyber_risk_advisory_ai[/"Revolutionizing Cyber Risk Advisory…"/]
     p_ai_security -.-> a_revolutionizing_cyber_risk_advisory_ai
-    a_rise_agentic_security{"The Rise of Agentic Security Consul…"}
+    a_rise_agentic_security[/"The Rise of Agentic Security Consul…"/]
     p_ai_security -.-> a_rise_agentic_security
-    a_safeguarding_datasets_llm_era{"Safeguarding Valuable Datasets in t…"}
+    a_safeguarding_datasets_llm_era[/"Safeguarding Valuable Datasets in t…"/]
     p_ai_security -.-> a_safeguarding_datasets_llm_era
-    a_understanding_agent_security_analogies{"Understanding AI Agent Security: Tw…"}
+    a_understanding_agent_security_analogies[/"Understanding AI Agent Security: Tw…"/]
     p_ai_security -.-> a_understanding_agent_security_analogies
-    a_zero_trust_ai_coding_boom{"Navigating the AI Coding Boom: Why …"}
+    a_zero_trust_ai_coding_boom[/"Navigating the AI Coding Boom: Why …"/]
     p_ai_security -.-> a_zero_trust_ai_coding_boom
 ```
 
@@ -102,7 +102,7 @@ graph LR
     p_oscal_compliance --> r_oscal_digital_twin_playground
     r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
     p_oscal_compliance --> r_oscal_zero_trust_lens
-    a_oscal_phantom_compliance{"From article to artefacts Vol 2 - W…"}
+    a_oscal_phantom_compliance[/"From article to artefacts Vol 2 - W…"/]
     p_oscal_compliance -.-> a_oscal_phantom_compliance
 ```
 
@@ -125,13 +125,13 @@ graph LR
     p_agentic_frameworks --> r_projectpulse
     r_sst_autoresearch("SST-AutoResearch")
     p_agentic_frameworks --> r_sst_autoresearch
-    a_72_hour_civilization_agents{"The 72-Hour Civilization: How Auton…"}
+    a_72_hour_civilization_agents[/"The 72-Hour Civilization: How Auton…"/]
     p_agentic_frameworks -.-> a_72_hour_civilization_agents
-    a_agentic_pipeline_code_optional{"Why Your Agentic AI Pipeline Might …"}
+    a_agentic_pipeline_code_optional[/"Why Your Agentic AI Pipeline Might …"/]
     p_agentic_frameworks -.-> a_agentic_pipeline_code_optional
-    a_automated_ai_news_workflow{"How I Automated My AI News Workflow…"}
+    a_automated_ai_news_workflow[/"How I Automated My AI News Workflow…"/]
     p_agentic_frameworks -.-> a_automated_ai_news_workflow
-    a_one_person_conglomerate_reality{"The One-Person Conglomerate Is Real…"}
+    a_one_person_conglomerate_reality[/"The One-Person Conglomerate Is Real…"/]
     p_agentic_frameworks -.-> a_one_person_conglomerate_reality
 ```
 
@@ -160,15 +160,15 @@ graph LR
     p_local_inference_mlx --> r_screenlens
     r_tars_ai("TARS-AI")
     p_local_inference_mlx --> r_tars_ai
-    a_asics_dethrone_gpus_llm{"Will ASICs Dethrone GPUs for LLM In…"}
+    a_asics_dethrone_gpus_llm[/"Will ASICs Dethrone GPUs for LLM In…"/]
     p_local_inference_mlx -.-> a_asics_dethrone_gpus_llm
-    a_asics_vs_gpus_grid{"ASICs vs. GPUs was never the final …"}
+    a_asics_vs_gpus_grid[/"ASICs vs. GPUs was never the final …"/]
     p_local_inference_mlx -.-> a_asics_vs_gpus_grid
-    a_best_ai_unrestricted_access{"Why the Best AI You'll Ever Have Un…"}
+    a_best_ai_unrestricted_access[/"Why the Best AI You'll Ever Have Un…"/]
     p_local_inference_mlx -.-> a_best_ai_unrestricted_access
-    a_custom_silicon_gpt_story{"Custom Silicon Is Coming for GPUs -…"}
+    a_custom_silicon_gpt_story[/"Custom Silicon Is Coming for GPUs -…"/]
     p_local_inference_mlx -.-> a_custom_silicon_gpt_story
-    a_transforming_crypto_mining_hardware{"Transforming Obsolete Crypto Mining…"}
+    a_transforming_crypto_mining_hardware[/"Transforming Obsolete Crypto Mining…"/]
     p_local_inference_mlx -.-> a_transforming_crypto_mining_hardware
 ```
 
@@ -201,6 +201,6 @@ graph LR
 
 - **Rectangles** — category overview pages
 - **Rounded boxes** — repo stubs (one per repository)
-- **Diamonds** — article pages (published articles)
+- **Parallelograms** — article pages (published articles)
 - **Solid arrows** — repo stubs cited by the category page
 - **Dashed arrows** — articles summarised under the category
