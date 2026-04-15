@@ -107,4 +107,4 @@ Across all 32 repositories, several architectural patterns recur:
 
 ---
 
-*Wiki structure: see [SCHEMA.md](SCHEMA.md) | Full index: [Index.md](Index.md) | Visual map: [Sitemap.md](Sitemap.md) | Change log: [Log.md](Log.md)*
+*Wiki structure: see [[SCHEMA]] | Full index: [[Index]] | Visual map: [[Sitemap]] | Change log: [[Log]] | Stacks view: [[Sitemap-Stacks]]*
