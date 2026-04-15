@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 32 | **Last updated:** 2026-04-13
+**Author:** Nicolas Cravino | **Repos:** 32 | **Articles:** 22 | **Last updated:** 2026-04-15
 
 ---
 
@@ -93,16 +93,32 @@ CLI utilities, code intelligence, and infrastructure for managing repository fle
 
 ---
 
+## Published Articles
+
+Long-form companion writing to the repos above — 22 articles spanning
+2023-04 to 2026-03, covering AI security governance, agentic pentesting,
+OSCAL-as-code, custom silicon economics, and zero-trust AI coding.
+
+See [[timeline]] for the chronological list, or [[Index]] for all article
+pages grouped by category. Articles are also linked from each category
+page under the "Related Articles" heading.
+
+---
+
 ## Cross-cutting patterns
 
-Across all 32 repositories, several architectural patterns recur:
+Across all 32 repositories, several architectural patterns recur
+(counts from the `stacks:` frontmatter, see [[Sitemap-Stacks]]):
 
-- **LangGraph** is the dominant orchestration framework (used in 15+ repos)
-- **Apple Silicon / MLX** is the primary local inference platform (8 repos)
+- **LangGraph / LangChain** — dominant orchestration framework (17 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (12 repos)
+- **Converter** — file-format conversion, OCR, doc-to-markdown (8 repos)
+- **Apple MLX** — on-device inference on Apple Silicon (7 repos)
+- **Compliance** — regulatory frameworks, controls mapping (6 repos)
+- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (5 repos)
+- **Pentest** — offensive security, red-teaming, vulnerability discovery (4 repos)
 - **Pydantic** for data validation (nearly universal)
 - **Typer + Rich** or **Click + Rich** for CLI interfaces
-- **ChromaDB** and **FAISS** for vector search
-- **NIST OSCAL** as the compliance data model (5 repos)
 - **Karpathy LLM Wiki pattern** for knowledge bases (ProjectPulse, this wiki)
 
 ---
