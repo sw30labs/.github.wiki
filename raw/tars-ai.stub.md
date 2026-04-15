@@ -1,7 +1,7 @@
 ---
 id: tars-ai
 name: TARS-AI
-repo_path: /sessions/charming-sleepy-ritchie/repos/tars-ai
+repo_path: ~/Documents/sw30labs/repos/tars-ai
 remote_url: https://github.com/sw30labs/tars-ai.git
 primary_language: Python
 framework: LangGraph + MLX

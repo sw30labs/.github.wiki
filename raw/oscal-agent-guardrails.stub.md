@@ -1,7 +1,7 @@
 ---
 id: oscal-agent-guardrails
 name: OSCAL Agent Guardrails
-repo_path: /sessions/charming-sleepy-ritchie/repos/oscal-agent-guardrails
+repo_path: ~/Documents/sw30labs/repos/oscal-agent-guardrails
 remote_url: https://github.com/sw30labs/oscal-agent-guardrails.git
 primary_language: Python
 framework: LangGraph

@@ -1,7 +1,7 @@
 ---
 id: gitnexus-fleet
 name: GitNexus Fleet
-repo_path: /sessions/charming-sleepy-ritchie/repos/gitnexus_fleet
+repo_path: ~/Documents/sw30labs/repos/gitnexus_fleet
 remote_url: https://github.com/sw30labs/gitnexus_fleet.git
 primary_language: Python
 framework: GitNexus + KuzuDB + MCP

@@ -2,6 +2,54 @@
 
 All significant additions and updates to the knowledge base.
 
+## 2026-04-15
+
+### Incremental update — stub hygiene pass
+
+Change detection found no new repos on GitHub, no new articles in
+`articles-published`, and no stale wiki pages. Cleanup focused on stub
+frontmatter drift accumulated from a previous session's paths and a
+batch of upstream repo renames.
+
+**Stub path normalization (23 stubs):**
+All stubs pointing at `/sessions/epic-magical-hawking/Documents/sw30labs/...`
+migrated to the canonical `~/Documents/sw30labs/repos/<dir>` form
+required by the skill's path policy. Session paths are ephemeral; the
+`~/Documents` form survives across runs.
+
+**Stub remote_url fixes (8 stubs):**
+These stubs pointed at GitHub URLs for repos that have since been
+renamed. Updated to the current canonical names so remote_url-keyed
+matching in `detect_changes.py` stops flagging them as "new":
+
+- `mlx-youtubescribe`: `MLX-YouTubeScribe.git` → `youtube-scribe-mlx.git`
+- `screenlens`: `screenlens.git` → `screen-lens.git`
+- `strixresearch`: `strixresearch.git` → `strix-research.git`
+- `n8n2langraph`: `N8n2langraph.git` → `n8n-to-langraph.git`
+- `projectpulse`: `projectpulse.git` → `project-pulse-sap.git`
+- `local-mlx-responsesAPI-server`: → `mlx-responses-api-server.git`
+- `qwen3-vl-python-ocr-script-mlx`: → `qwen-ocr-mlx.git`
+- `tslit`: `TSLIT.git` → `tslit.git` (case change)
+
+**last_commit_date refreshed (2 stubs):**
+- `mlx-youtubescribe`: 2026-04-11 → 2026-04-12
+- `qwen3-vl-python-ocr-script-mlx`: 2026-04-11 → 2026-04-12
+
+**Articles:** All 22 articles remain in 1:1 sync with `articles-published`
+(latest commit 2026-04-11). No timeline churn.
+
+**Open item (not applied):** `SCHEMA.md` does not yet contain the
+fenced ```yaml taxonomy block that the newer `detect_changes.py` /
+`generate_sitemap.py` scripts expect (for `categories:` / `stacks:`
+validation). The current schema still documents the taxonomy in prose
+only. Post-flight detect_changes reports `category_count: 0` and
+`stack_count: 0` for that reason. Left untouched in this pass — migrating
+to the YAML schema is a structural change that should be done
+deliberately, probably alongside adding `category:` / `stacks:` to every
+stub's frontmatter.
+
+---
+
 ## 2026-04-13
 
 ### Incremental update — 9 new repos ingested

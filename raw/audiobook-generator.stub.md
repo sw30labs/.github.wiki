@@ -1,7 +1,7 @@
 ---
 id: audiobook-generator
 name: Audiobook Generator
-repo_path: /sessions/charming-sleepy-ritchie/repos/audiobook_generator
+repo_path: ~/Documents/sw30labs/repos/audiobook_generator
 remote_url: https://github.com/sw30labs/audiobook_generator.git
 primary_language: Python
 framework: LangGraph + Qwen3-TTS

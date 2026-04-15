@@ -1,7 +1,7 @@
 ---
 id: deepagent-azure-cli
 name: DeepAgent Azure CLI
-repo_path: /sessions/charming-sleepy-ritchie/repos/deepagent-azure-cli
+repo_path: ~/Documents/sw30labs/repos/deepagent-azure-cli
 remote_url: https://github.com/sw30labs/deepagent-azure-cli.git
 primary_language: Python
 framework: LangChain DeepAgents + Azure OpenAI

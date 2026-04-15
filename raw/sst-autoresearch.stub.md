@@ -1,7 +1,7 @@
 ---
 id: sst-autoresearch
 name: SST-AutoResearch
-repo_path: /sessions/charming-sleepy-ritchie/repos/sst-autoresearch
+repo_path: ~/Documents/sw30labs/repos/sst-autoresearch
 remote_url: https://github.com/sw30labs/sst-autoresearch.git
 primary_language: Python
 framework: LangGraph

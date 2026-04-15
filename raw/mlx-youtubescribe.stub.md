@@ -1,12 +1,12 @@
 ---
 id: mlx-youtubescribe
 name: MLX-YouTubeScribe
-repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/youtube-scribe-mlx
-remote_url: https://github.com/sw30labs/MLX-YouTubeScribe.git
+repo_path: ~/Documents/sw30labs/repos/youtube-scribe-mlx
+remote_url: https://github.com/sw30labs/youtube-scribe-mlx.git
 primary_language: Python
 framework: MLX + Whisper + LangGraph
 ingested: 2026-04-11
-last_commit_date: 2026-04-11
+last_commit_date: 2026-04-12
 ---
 
 # MLX-YouTubeScribe

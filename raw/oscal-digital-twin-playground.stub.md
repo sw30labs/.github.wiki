@@ -1,7 +1,7 @@
 ---
 id: oscal-digital-twin-playground
 name: OSCAL Digital Twin Playground
-repo_path: /sessions/charming-sleepy-ritchie/repos/oscal-digital-twin-playground
+repo_path: ~/Documents/sw30labs/repos/oscal-digital-twin-playground
 remote_url: https://github.com/sw30labs/oscal-digital-twin-playground.git
 primary_language: Python
 framework: LangGraph

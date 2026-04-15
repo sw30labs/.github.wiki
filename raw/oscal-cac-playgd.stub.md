@@ -1,7 +1,7 @@
 ---
 id: oscal-cac-playgd
 name: OSCAL Compliance-as-Code Playground
-repo_path: /sessions/charming-sleepy-ritchie/repos/oscal-cac-playgd
+repo_path: ~/Documents/sw30labs/repos/oscal-cac-playgd
 remote_url: https://github.com/sw30labs/oscal-cac-playgd.git
 primary_language: Python
 framework: LangGraph

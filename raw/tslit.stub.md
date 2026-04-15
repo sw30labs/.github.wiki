@@ -1,8 +1,8 @@
 ---
 id: tslit
 name: TSLIT (Time-Shift LLM Integrity Tester)
-repo_path: /sessions/charming-sleepy-ritchie/repos/TSLIT
-remote_url: https://github.com/sw30labs/TSLIT.git
+repo_path: ~/Documents/sw30labs/repos/tslit
+remote_url: https://github.com/sw30labs/tslit.git
 primary_language: Python
 framework: LangGraph + llama-cpp-python
 ingested: 2026-04-11

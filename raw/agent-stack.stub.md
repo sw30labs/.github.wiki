@@ -1,7 +1,7 @@
 ---
 id: agent-stack
 name: The Agent Stack
-repo_path: /sessions/charming-sleepy-ritchie/repos/agent-stack
+repo_path: ~/Documents/sw30labs/repos/agent-stack
 remote_url: https://github.com/sw30labs/agent-stack.git
 primary_language: HTML/JavaScript
 framework: vis.js

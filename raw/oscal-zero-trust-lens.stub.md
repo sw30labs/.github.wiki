@@ -1,7 +1,7 @@
 ---
 id: oscal-zero-trust-lens
 name: OSCAL Zero Trust Lens
-repo_path: /sessions/charming-sleepy-ritchie/repos/oscal-zero-trust-lens
+repo_path: ~/Documents/sw30labs/repos/oscal-zero-trust-lens
 remote_url: https://github.com/sw30labs/oscal-zero-trust-lens.git
 primary_language: Python
 framework: LangGraph

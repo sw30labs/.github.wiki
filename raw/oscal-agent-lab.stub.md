@@ -1,7 +1,7 @@
 ---
 id: oscal-agent-lab
 name: OSCAL Agent Lab
-repo_path: /sessions/charming-sleepy-ritchie/repos/oscal-agent-lab
+repo_path: ~/Documents/sw30labs/repos/oscal-agent-lab
 remote_url: https://github.com/sw30labs/oscal-agent-lab.git
 primary_language: Python
 framework: LangGraph

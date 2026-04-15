@@ -1,7 +1,7 @@
 ---
 id: qwenbench-mlx
 name: QwenBench MLX
-repo_path: /sessions/charming-sleepy-ritchie/repos/qwenbench-mlx
+repo_path: ~/Documents/sw30labs/repos/qwenbench-mlx
 remote_url: https://github.com/sw30labs/qwenbench-mlx.git
 primary_language: Python
 framework: mlx-lm

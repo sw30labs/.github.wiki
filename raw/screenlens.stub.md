@@ -1,8 +1,8 @@
 ---
 id: screenlens
 name: ScreenLens
-repo_path: /sessions/epic-magical-hawking/Documents/sw30labs/repos/screen-lens
-remote_url: https://github.com/sw30labs/screenlens.git
+repo_path: ~/Documents/sw30labs/repos/screen-lens
+remote_url: https://github.com/sw30labs/screen-lens.git
 primary_language: Python
 framework: LangGraph + mlx-vlm + OpenCLIP + ChromaDB
 ingested: 2026-04-11

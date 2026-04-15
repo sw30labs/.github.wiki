@@ -1,7 +1,7 @@
 ---
 id: mlx-distillation-explained
 name: MLX Distillation Explained
-repo_path: /sessions/charming-sleepy-ritchie/repos/mlx-distillation-explained
+repo_path: ~/Documents/sw30labs/repos/mlx-distillation-explained
 remote_url: https://github.com/sw30labs/mlx-distillation-explained.git
 primary_language: Python
 framework: MLX + LangGraph
