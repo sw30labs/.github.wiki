@@ -1,16 +1,16 @@
 ---
 id: developer-tools
 title: Developer Tools
-tags: [python, cli, mcp, ocr, llm, openai]
+tags: [python, cli, mcp, ocr, llm, openai, benchmark]
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-04-22
 freshness: fresh
 ---
 
 # Developer Tools
 
 ## Summary
-The Developer Tools category spans 7 repositories covering code intelligence (GitNexus Fleet), AI-powered documentation and diagram generation (AutoGen Doc Generator, AutoGen Mermaid Generator), document format conversion (OllamaPDF2Markdown, Word-to-Markdown Converter), repository packaging (RepoBundle), and media utilities (Animated GIF Creator). The AutoGen-based tools share a common pyautogen 0.3.1 foundation, while the format converters address the recurring need to move content between formats for LLM ingestion pipelines.
+The Developer Tools category spans 8 repositories covering code intelligence (GitNexus Fleet), AI-powered documentation and diagram generation (AutoGen Doc Generator, AutoGen Mermaid Generator), document format conversion (OllamaPDF2Markdown, Word-to-Markdown Converter, Nemotron Parse on DGX Spark), repository packaging (RepoBundle), and media utilities (Animated GIF Creator). The AutoGen-based tools share a common pyautogen 0.3.1 foundation; the format converters address the recurring need to move content between formats for LLM ingestion pipelines and now span Apple-Silicon (Ollama) and NVIDIA-Blackwell (Nemotron Parse) backends.
 
 ## Key claims
 - GitNexus Fleet indexes repositories into KuzuDB graph databases capturing functions, classes, files, call graphs, imports, and community structure. [^src:gitnexus-fleet]
@@ -22,11 +22,15 @@ The Developer Tools category spans 7 repositories covering code intelligence (Gi
 - RepoBundle serializes an entire Git repository (text + binary files) into a single human-readable text file using only Python stdlib — no external dependencies. [^src:repobundle]
 - Word-to-Markdown Converter preserves heading hierarchy, bullet lists, and table structures when converting .docx to Markdown. [^src:word-to-markdown-converter]
 - Animated GIF Creator supports both image-folder-to-GIF and MOV-to-GIF workflows with automatic resizing and configurable frame duration. [^src:animated-gif-creator]
+- Nemotron Parse on DGX Spark wraps NVIDIA's <1 B-parameter document-understanding model (ViT-H C-RADIO encoder → mBART decoder) on Grace Blackwell GB10, exposing both transformers and vLLM backends through a single postprocessing path. [^src:nemotron-parse-spark]
+- The Nemotron v1.2 prompt requires exactly four directive tokens after `</s><s>`; the harness pins them in `DEFAULT_PROMPT` and guards the constants with a `TestPromptConstants` test, since dropping any one silently degrades output structure. [^src:nemotron-parse-spark]
+- The harness's image-sizing contract enforces the model card's 1024×1280 min / 1664×2048 max envelope through a single `iter_document_images` entrypoint — bypassing it produces silent quality degradation. [^src:nemotron-parse-spark]
 
 ## Open questions
 - Could GitNexus Fleet's graph indices feed into the org wiki for automated cross-repo dependency mapping?
 - Could AutoGen Doc Generator + AutoGen Mermaid Generator be composed into a single documentation pipeline?
-- Is OllamaPDF2Markdown superseded by the Qwen-based OCR tools in local-inference-mlx for Apple Silicon users?
+- Is OllamaPDF2Markdown superseded by the Qwen-based OCR tools in local-inference-mlx for Apple Silicon users — and by Nemotron Parse on the NVIDIA side?
+- How do Nemotron Parse's bounding-box + class outputs compare with DeepSeek-VL2 and Qwen3-VL on the same arXiv / NIST sample set?
 
 ## Related
 - [[local-inference-mlx]] (complementary local AI tooling; OllamaPDF2Markdown overlaps with Qwen VL OCR)
@@ -43,4 +47,5 @@ The Developer Tools category spans 7 repositories covering code intelligence (Gi
 [^src:repobundle]: raw/repobundle.stub.md
 [^src:word-to-markdown-converter]: raw/word-to-markdown-converter.stub.md
 [^src:animated-gif-creator]: raw/animated-gif-creator.stub.md
+[^src:nemotron-parse-spark]: raw/nemotron-parse-spark.stub.md
 [^src:zero-trust-ai-coding-boom]: raw/zero-trust-ai-coding-boom.stub.md

@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-22
 freshness: fresh
 ---
 
@@ -12,8 +12,8 @@ freshness: fresh
 Cross-cutting view of the sw30labs wiki: repos grouped by tech stack
 rather than by wiki category. A repo can belong to multiple stacks —
 it appears in every stack's section; its *primary* stack (first in
-`stacks:`) is marked with a filled rounded box, secondary stacks
-with a dashed rounded box.
+`stacks:`) is marked with a solid edge, secondary stacks with a
+dashed edge and dashed stroke.
 
 To keep each diagram readable, the map is split into one small
 diagram per stack. See [[SCHEMA]]'s `stacks:` block for the canonical
@@ -24,14 +24,14 @@ list of stack IDs.
 | Stack | Repos |
 |-------|-------|
 | LangGraph / LangChain | 17 |
-| Agentic | 12 |
-| Converter | 8 |
+| Agentic | 13 |
+| Converter | 9 |
 | Apple MLX | 7 |
 | Compliance | 6 |
 | OSCAL | 5 |
+| CLI / Tooling | 4 |
 | Pentest | 4 |
-| CLI / Tooling | 3 |
-| RAG | 2 |
+| RAG | 3 |
 | _Unclassified_ | 2 |
 | MCP | 1 |
 
@@ -79,7 +79,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 12 repos (7 primary, 5 secondary).
+`agentic` — 13 repos (8 primary, 5 secondary).
 
 ```mermaid
 graph LR
@@ -108,6 +108,8 @@ graph LR
     s_agentic --> r_sst_autoresearch
     r_tars_ai("TARS-AI")
     s_agentic -.-> r_tars_ai
+    r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
+    s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
     class r_agentic_ai_pentesting,r_audiobook_generator,r_oscal_agent_guardrails,r_oscal_agent_lab,r_tars_ai secondary;
 ```
@@ -156,7 +158,7 @@ graph LR
 
 ## RAG
 
-`rag` — 2 repos (0 primary, 2 secondary).
+`rag` — 3 repos (0 primary, 3 secondary).
 
 ```mermaid
 graph LR
@@ -165,8 +167,10 @@ graph LR
     s_rag -.-> r_projectpulse
     r_screenlens("ScreenLens")
     s_rag -.-> r_screenlens
+    r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
+    s_rag -.-> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_projectpulse,r_screenlens secondary;
+    class r_projectpulse,r_screenlens,r_wiki_vs_rag secondary;
 ```
 
 ## MCP
@@ -227,7 +231,7 @@ graph LR
 
 ## Converter
 
-`converter` — 8 repos (3 primary, 5 secondary).
+`converter` — 9 repos (4 primary, 5 secondary).
 
 ```mermaid
 graph LR
@@ -242,6 +246,8 @@ graph LR
     s_converter -.-> r_mlx_youtubescribe
     r_n8n2langraph("N8n2LangGraph Converter")
     s_converter -.-> r_n8n2langraph
+    r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
+    s_converter --> r_nemotron_parse_spark
     r_ollama_pdf2markdown("OllamaPDF2Markdown")
     s_converter --> r_ollama_pdf2markdown
     r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
@@ -254,7 +260,7 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 3 repos (2 primary, 1 secondary).
+`cli` — 4 repos (2 primary, 2 secondary).
 
 ```mermaid
 graph LR
@@ -263,16 +269,18 @@ graph LR
     s_cli --> r_animated_gif_creator
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     s_cli -.-> r_deepagent_azure_cli
+    r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
+    s_cli -.-> r_nemotron_parse_spark
     r_repobundle("RepoBundle")
     s_cli --> r_repobundle
     classDef secondary stroke-dasharray: 5 3;
-    class r_deepagent_azure_cli secondary;
+    class r_deepagent_azure_cli,r_nemotron_parse_spark secondary;
 ```
 
 ## Unclassified
 
 2 repos have no `stacks:` field declared. These are
-typically article stubs or legacy repos that pre-date the stack taxonomy.
+typically legacy stubs that pre-date the stack taxonomy.
 
 ```mermaid
 graph LR
@@ -289,3 +297,4 @@ graph LR
 - **Solid arrows** — primary stack (first in the repo's `stacks:` list)
 - **Dashed arrows + dashed stroke** — secondary stack membership
 - **Unclassified section** — repos without a `stacks:` field
+

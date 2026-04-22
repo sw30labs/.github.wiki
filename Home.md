@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 32 | **Articles:** 22 | **Last updated:** 2026-04-15
+**Author:** Nicolas Cravino | **Repos:** 34 | **Articles:** 22 | **Last updated:** 2026-04-22
 
 ---
 
@@ -50,6 +50,7 @@ Design patterns, orchestration, workflow conversion, coding assistants, and rese
 | [sst-autoresearch](https://github.com/sw30labs/sst-autoresearch) | Speaker voice dynamics analysis via Karpathy-style autoresearch loop (Takens' embedding, Lyapunov) |
 | [project-pulse-sap](https://github.com/sw30labs/project-pulse-sap) | SAP implementation onboarding — meetings → transcription → LLM wiki → podcast |
 | [AutogenRequirementsAgent](https://github.com/sw30labs/AutogenRequirementsAgent) | Experiment in strict JSON inter-agent messaging with nested GroupChat and local Ollama LLMs |
+| [wiki-vs-rag](https://github.com/sw30labs/wiki-vs-rag) | Four-arm benchmark over the sw30labs wiki — single-shot RAG vs agentic-RAG vs wiki-nav vs QMD; agentic-RAG wins Pareto |
 
 **Category page:** [[agentic-frameworks]]
 
@@ -88,6 +89,7 @@ CLI utilities, code intelligence, and infrastructure for managing repository fle
 | [RepoBundle](https://github.com/sw30labs/RepoBundle) | Export/import Git repos as single human-readable text files |
 | [Word-to-Markdown-Converter](https://github.com/sw30labs/Word-to-Markdown-Converter) | .docx → Markdown converter preserving headings, lists, tables |
 | [animated-GIF-Creator](https://github.com/sw30labs/animated-GIF-Creator) | Image folder or MOV → animated GIF with auto-resize |
+| [nemotron-parse-spark](https://github.com/sw30labs/nemotron-parse-spark) | NVIDIA Nemotron Parse v1.2 harness for DGX Spark (Grace Blackwell GB10) — PDF → structured text + bounding boxes |
 
 **Category page:** [[developer-tools]]
 

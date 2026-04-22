@@ -205,3 +205,71 @@ stub's frontmatter.
 ### Notes
 - `articles-published` stub flagged as orphan (expected — it's a meta-stub not cited by wiki pages)
 - Many slug-based article filenames lack embedded dates; used git commit dates as fallback
+
+## 2026-04-22
+
+### Update run — two new repos ingested
+
+Picked up two new public repos in the sw30labs org since the last run:
+**wiki-vs-rag** (agentic-frameworks) and **nemotron-parse-spark**
+(developer-tools). All 35 GitHub repos cloned; no `updated_repos`,
+no `stale_pages`, no `orphan_stubs`. Articles repo unchanged
+(still 22 articles, all already mapped to wiki pages).
+
+**New stubs:**
+- `raw/wiki-vs-rag.stub.md` — Reproducible benchmark of single-shot RAG
+  vs agentic-RAG vs wiki-navigation vs QMD over the sw30labs wiki corpus
+  pinned at `c130a3b`. Headline result: agentic-RAG is the Pareto winner
+  (4.77 quality vs 4.69 for wiki-nav at 45% of the cost; 11–2 vs 17 ties
+  against single-shot RAG). QMD is cheapest ($0.005/query, no embedding
+  API) but collapses on branch / cross-branch synthesis (2.83 / 3.37 vs
+  4.5+ for the others). Categorized `agentic-frameworks`,
+  `stacks: [agentic, rag]`.
+- `raw/nemotron-parse-spark.stub.md` — Test harness for NVIDIA Nemotron
+  Parse v1.2 (<1B-param ViT-H + mBART document-understanding model) on
+  DGX Spark (Grace Blackwell GB10, 128 GB unified memory). CLI + REPL +
+  batch processor + benchmark; transformers and vLLM backends share a
+  single postprocessing path. Notes the load-bearing 4-token v1.2 prompt
+  and the 1024×1280 / 1664×2048 image-sizing contract.
+  Categorized `developer-tools`, `stacks: [converter, cli]`.
+
+**Pages updated:**
+- `wiki/agentic-frameworks/agentic-frameworks.md` — bumped summary from
+  6 to 7 repos; added 3 key claims for wiki-vs-rag (the four-arm setup,
+  the agentic-RAG Pareto result, the QMD branch/cross-branch collapse);
+  added 2 open questions; tags now include `rag, benchmark`; updated to
+  2026-04-22.
+- `wiki/developer-tools/developer-tools.md` — bumped summary from 7 to
+  8 repos; added 3 key claims for nemotron-parse-spark (NVIDIA Nemotron
+  Parse on DGX Spark, the 4-token v1.2 prompt contract, the image-sizing
+  envelope); added 1 open question (Nemotron vs DeepSeek-VL2 vs Qwen3-VL);
+  tags now include `benchmark`; updated to 2026-04-22.
+- `Home.md` — repo count 32 → 34, last-updated 2026-04-15 → 2026-04-22;
+  added rows for wiki-vs-rag (Agentic Frameworks table) and
+  nemotron-parse-spark (Developer Tools table).
+- `Index.md` — added `wiki-vs-rag` and `nemotron-parse-spark` stub rows
+  to the relevant category tables.
+- `Sitemap.md` and `Sitemap-Stacks.md` — regenerated to pick up the new
+  stubs (2 nodes added to agentic-frameworks and developer-tools
+  diagrams; new entries in the agentic / rag / converter / cli stacks).
+
+### Repo status
+- 35 repos on GitHub, 35 cloned, all up to date.
+- 2 new repos ingested (wiki-vs-rag, nemotron-parse-spark).
+- 0 updated repos.
+- 0 stale pages.
+- 0 orphan stubs.
+- Taxonomy validation: all 57 stubs have valid `category:` and known
+  `stacks:` entries. 14 article stubs still report `stubs_missing_stacks`
+  — informational, expected for opinion/analysis pieces.
+
+### Notes
+- Articles repo unchanged since the previous run; no new article pages
+  needed.
+- The `wiki-vs-rag` repo benchmarks **this very wiki** as its corpus
+  (pinned at commit `c130a3b`) — the reflexive loop is a nice symptom
+  that the wiki is now substrate for downstream agent work, not just
+  documentation.
+- The `nemotron-parse-spark` stub deliberately calls out the prompt /
+  image-size landmines from the model card so future readers don't
+  silently degrade output by tweaking either.

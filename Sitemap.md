@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-22
 freshness: fresh
 ---
 
@@ -25,11 +25,11 @@ graph LR
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>5 repos · 1 articles"]
     root --> cat_oscal_compliance
-    cat_agentic_frameworks["Agentic Frameworks<br/>6 repos · 4 articles"]
+    cat_agentic_frameworks["Agentic Frameworks<br/>7 repos · 4 articles"]
     root --> cat_agentic_frameworks
     cat_local_inference_mlx["Local Inference & MLX<br/>9 repos · 5 articles"]
     root --> cat_local_inference_mlx
-    cat_developer_tools["Developer Tools<br/>8 repos · 0 articles"]
+    cat_developer_tools["Developer Tools<br/>9 repos · 0 articles"]
     root --> cat_developer_tools
     idx[/Index/]
     log[/Log/]
@@ -108,7 +108,7 @@ graph LR
 
 ## Agentic Frameworks
 
-Category page: [[agentic-frameworks]] — 6 repos, 4 articles.
+Category page: [[agentic-frameworks]] — 7 repos, 4 articles.
 
 ```mermaid
 graph LR
@@ -125,6 +125,8 @@ graph LR
     p_agentic_frameworks --> r_projectpulse
     r_sst_autoresearch("SST-AutoResearch")
     p_agentic_frameworks --> r_sst_autoresearch
+    r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
+    p_agentic_frameworks --> r_wiki_vs_rag
     a_72_hour_civilization_agents[/"The 72-Hour Civilization: How Auton…"/]
     p_agentic_frameworks -.-> a_72_hour_civilization_agents
     a_agentic_pipeline_code_optional[/"Why Your Agentic AI Pipeline Might …"/]
@@ -174,7 +176,7 @@ graph LR
 
 ## Developer Tools
 
-Category page: [[developer-tools]] — 8 repos, 0 articles.
+Category page: [[developer-tools]] — 9 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -189,6 +191,8 @@ graph LR
     p_developer_tools --> r_autogen_mermaid_generator
     r_gitnexus_fleet("GitNexus Fleet")
     p_developer_tools --> r_gitnexus_fleet
+    r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
+    p_developer_tools --> r_nemotron_parse_spark
     r_ollama_pdf2markdown("OllamaPDF2Markdown")
     p_developer_tools --> r_ollama_pdf2markdown
     r_repobundle("RepoBundle")
@@ -204,3 +208,4 @@ graph LR
 - **Parallelograms** — article pages (published articles)
 - **Solid arrows** — repo stubs cited by the category page
 - **Dashed arrows** — articles summarised under the category
+

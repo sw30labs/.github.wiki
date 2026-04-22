@@ -35,6 +35,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | sst-autoresearch | raw/sst-autoresearch.stub.md | stub |
 | projectpulse | raw/projectpulse.stub.md | stub |
 | autogen-requirements-agent | raw/autogen-requirements-agent.stub.md | stub |
+| wiki-vs-rag | raw/wiki-vs-rag.stub.md | stub |
 
 ## Local Inference & MLX
 
@@ -63,6 +64,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | repobundle | raw/repobundle.stub.md | stub |
 | word-to-markdown-converter | raw/word-to-markdown-converter.stub.md | stub |
 | animated-gif-creator | raw/animated-gif-creator.stub.md | stub |
+| nemotron-parse-spark | raw/nemotron-parse-spark.stub.md | stub |
 
 ## Published Articles
 
