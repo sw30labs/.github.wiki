@@ -273,3 +273,94 @@ no `stale_pages`, no `orphan_stubs`. Articles repo unchanged
 - The `nemotron-parse-spark` stub deliberately calls out the prompt /
   image-size landmines from the model card so future readers don't
   silently degrade output by tweaking either.
+
+## 2026-05-19
+
+### Sync run — rename drift fix + local-clone audit
+
+Routine sync. No new repos, no new articles, no content updates to wiki
+pages. The bulk of this run was untangling stub/repo state drift that
+had accumulated since the last sync.
+
+**Stub frontmatter fixed:**
+- `raw/local-mlx-responsesAPI-server.stub.md` — corrected `remote_url`
+  and `repo_path` from `mlx-responses-api-server` to
+  `local-mlx-responsesAPI-server`. The repo was renamed on GitHub
+  (the old URL still redirects), but the stub was pointing at the
+  pre-rename path. Without this fix, `detect_changes.py` reported the
+  cloned dir as a "new repo" and the stub as a "missing repo" at the
+  same time.
+
+**Articles:**
+- 22 articles in `articles-published` ✓ 22 wiki pages with matching
+  `source_file`. Nothing to ingest. Timeline `updated:` left at
+  2026-04-11 per the timeline-stability rule (no content changed).
+
+**Pages updated:** none.
+
+**Sitemap:** not regenerated — no pages added or removed; structure
+unchanged.
+
+### Repo status
+- 34 repos on GitHub, 24 cloned locally, 0 updated.
+- 11 stub `missing_repos` (stubs whose `repo_path` directory doesn't
+  exist on the host — same set listed in the rename audit below).
+- 17 `uncloned_repos` (on GitHub, not cloned locally) — overlaps
+  heavily with the missing list.
+- 0 stale pages, 0 orphan stubs, 0 unindexed pages.
+- Taxonomy validation: 0 missing/bad categories, 0 bad stacks. 14
+  article stubs still flag `stubs_missing_stacks` — informational,
+  unchanged from prior runs.
+
+### Rename audit
+The following GitHub repos appear to have been renamed since the prior
+clones were taken. Local clone directories still use the old names but
+their `origin` remotes silently redirect, so `git pull` works:
+
+| Old (local dir + stub repo_path) | New (current GitHub) | HEAD parity |
+|---|---|---|
+| MLX-YouTubeScribe | youtube-scribe-mlx | host behind by 1 commit |
+| QWEN3-VL-Python-OCR-Script-MLX | qwen-ocr-mlx | host behind by 1 commit |
+| N8n2langraph | n8n-to-langraph | in sync |
+| strixresearch | strix-research | in sync |
+| screenlens | screen-lens | in sync |
+| mlx-responses-api-server *(stub only)* | local-mlx-responsesAPI-server | stub fixed this run |
+
+Two local clones (`MLX-YouTubeScribe`, `QWEN3-VL-Python-OCR-Script-MLX`)
+fetched the new commit objects but `git pull` couldn't update HEAD
+because the macOS host blocked the sandbox from removing
+`.git/index.lock` (Cowork mount permissions). On the host, a plain
+`git pull` resolves it. The stubs already record the up-to-date
+`last_commit_date`, so no wiki action is needed.
+
+### Sandbox limitations encountered (for future runs)
+- `git clone` into the mounted `repos/` failed for all 17 uncloned
+  repos with `could not lock config file ... File exists`. The host
+  mount allows file creation but blocks the lock-file dance git uses
+  during clone init. Worked around by cloning to `/tmp` inside the
+  sandbox for introspection; the 17 broken half-clones the failed
+  attempts left behind were cleaned up via
+  `allow_cowork_file_delete`.
+- `projectpulse` (private repo) requires interactive auth; skipped.
+
+### Action items the user should run on the host
+```bash
+cd ~/Documents/sw30labs/repos
+# Fast-forward the two stuck clones
+git -C MLX-YouTubeScribe pull
+git -C QWEN3-VL-Python-OCR-Script-MLX pull
+
+# Clone the 17 repos the sandbox couldn't (all stubs already exist):
+for r in OllamaPDF2Markdown AutogenMermaidGenerator AutogenDocGenerator \
+         animated-GIF-Creator AutogenRequirementsAgent \
+         Word-to-Markdown-Converter youtube-scribe-mlx \
+         deepseekvl2-PDF-OCR-private NVD-Extractor RepoBundle \
+         qwen-ocr-mlx n8n-to-langraph mlx-responses-api-server \
+         strix-research screen-lens wiki-vs-rag nemotron-parse-spark; do
+  git clone --depth 1 https://github.com/sw30labs/$r.git
+done
+```
+
+Once those land, the next sync will have a real cloned working tree
+for introspection (today's run could only see what shipped in the
+existing stubs).
