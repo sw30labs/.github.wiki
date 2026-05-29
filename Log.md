@@ -364,3 +364,37 @@ done
 Once those land, the next sync will have a real cloned working tree
 for introspection (today's run could only see what shipped in the
 existing stubs).
+diff a/Log.md b/Log.md	(rejected hunks)
+@@ -273,3 +273,32 @@ no `stale_pages`, no `orphan_stubs`. Articles repo unchanged
+ - The `nemotron-parse-spark` stub deliberately calls out the prompt /
+   image-size landmines from the model card so future readers don't
+   silently degrade output by tweaking either.
++
++---
++
++## 2026-05-29 — wiki-curator v2.7 run
++
++**New repos ingested (6):**
++- `bonsai-image-ternary-4b-mlx-2bit` → local-inference-mlx [mlx, cli]
++- `genai-regulatory-intel` → oscal-compliance [agentic, langgraph, compliance, rag]
++- `lance-3b-video-bf16` → local-inference-mlx [mlx, cli]
++- `stable-audio-3` → local-inference-mlx [cli]
++- `sulphur-2-base` → local-inference-mlx [mlx, cli]
++- `supertonic-3-mlx` → local-inference-mlx [mlx, cli]
++
++**Updated stubs (1):**
++- `repobundle` — last_commit_date bumped 2025-05-27 → 2026-04-26; GUI (tkinter, `scripts/gui.py`) added
++
++**Taxonomy fix (1):**
++- `nvd-extractor` — stacks assigned [pentest, cli] (was [])
++
++**Wiki pages updated:**
++- `wiki/local-inference-mlx/local-inference-mlx.md` — summary updated (9→14 repos), 5 new claims + sources
++- `wiki/oscal-compliance/oscal-compliance.md` — summary updated (5→6 repos), genai-regulatory-intel claim + source
++- `wiki/developer-tools/developer-tools.md` — RepoBundle claim updated to reflect GUI
++
++**Other:**
++- Index.md: 6 new entries added
++- Sitemap.md and Sitemap-Stacks.md regenerated
++- Missing repos (private, expected): project-pulse-sap, deepseekvl2-PDF-OCR-private
++- Articles: 22 in repo, all 22 already indexed — no new articles
