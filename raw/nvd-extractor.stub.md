@@ -8,7 +8,7 @@ framework: NVD API + stdlib
 ingested: 2026-04-13
 last_commit_date: 2025-05-27
 category: ai-security
-stacks: []
+stacks: [pentest, cli]
 ---
 
 ## Purpose

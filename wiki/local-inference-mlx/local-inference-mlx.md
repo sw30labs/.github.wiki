@@ -3,14 +3,14 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-05-29
 freshness: fresh
 ---
 
 # Local Inference & MLX
 
 ## Summary
-Nine repositories forming a comprehensive local AI toolkit. Eight target Apple Silicon via MLX — inference serving (MLX Local Server), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), speech synthesis (TARS-AI, Audiobook Generator), and speech recognition (MLX-YouTubeScribe). The ninth (DeepSeek-VL2 PDF OCR) provides GPU-based local inference on NVIDIA CUDA for PDF text extraction using the DeepSeek-VL2 MoE model.
+Fourteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), audio generation (Stable Audio 3), and speech recognition (MLX-YouTubeScribe). DeepSeek-VL2 PDF OCR provides GPU-based local inference on NVIDIA CUDA.
 
 ## Key claims
 - MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
@@ -22,6 +22,12 @@ Nine repositories forming a comprehensive local AI toolkit. Eight target Apple S
 - Qwen3 VL OCR Script batch-captions images using a local 30B vision-language model with auto-download. [^src:qwen3-vl-python-ocr-script-mlx]
 - MLX-YouTubeScribe transcribes YouTube videos/playlists offline using Whisper via MLX with optional Voxtral backend and speaker diarization. [^src:mlx-youtubescribe]
 - DeepSeek-VL2 PDF OCR extracts text from PDFs using the DeepSeek-VL2 Mixture-of-Experts vision-language model on NVIDIA CUDA, supporting both single-file and batch processing with multi-GPU pipeline parallelism. [^src:deepseekvl2-pdf-ocr]
+
+- Bonsai Image Ternary 4B uses a 2-bit ternary-quantized 4B image generation model via the PrismML runtime on Apple Silicon; requires full Xcode Metal toolchain (not just CLT). [^src:bonsai-image-ternary-4b-mlx-2bit]
+- Lance 3B Video BF16 wraps the `xocialize/lance-mlx` runtime to support both text-to-video (`TextToVideoPipeline`) and video Q&A/captioning (`UnderstandingPipeline.generate_video`) locally on Apple Silicon. [^src:lance-3b-video-bf16]
+- Stable Audio 3 supports four model tiers from CPU-only 433M (Small-Music, Small-SFX) to CUDA 1.4B (Medium, 380s max); streamlined for inference and fine-tuning with a Gradio UI. [^src:stable-audio-3]
+- Sulphur 2 Base wraps `MLXBits/sulphur-2-distill-mlx-q4` for local video generation via the `dgrauet/ltx-2-mlx` runtime with an optional `sulphur-promptenhancer-mlx-q8`; follows the same install+GUI pattern as Stable Audio 3. [^src:sulphur-2-base]
+- Supertonic 3 MLX runs the `mlx-community/supertonic-3` TTS model via a vendored `supertonic_mlx` graph executor using JSON topology + NPZ weights — a non-standard model format compared to GGUF/safetensors. [^src:supertonic-3-mlx]
 
 ## Open questions
 - Could the MLX Local Inference Server be unified as the shared backend for TARS-AI, ScreenLens, and other MLX-based tools?
@@ -48,7 +54,11 @@ Nine repositories forming a comprehensive local AI toolkit. Eight target Apple S
 [^src:qwen3-vl-python-ocr-script-mlx]: raw/qwen3-vl-python-ocr-script-mlx.stub.md
 [^src:mlx-youtubescribe]: raw/mlx-youtubescribe.stub.md
 [^src:deepseekvl2-pdf-ocr]: raw/deepseekvl2-pdf-ocr.stub.md
-[^src:asics-dethrone-gpus-llm]: raw/asics-dethrone-gpus-llm.stub.md
+[^src:bonsai-image-ternary-4b-mlx-2bit]: raw/bonsai-image-ternary-4b-mlx-2bit.stub.md
+[^src:lance-3b-video-bf16]: raw/lance-3b-video-bf16.stub.md
+[^src:stable-audio-3]: raw/stable-audio-3.stub.md
+[^src:sulphur-2-base]: raw/sulphur-2-base.stub.md
+[^src:supertonic-3-mlx]: raw/supertonic-3-mlx.stub.md
 [^src:asics-vs-gpus-grid]: raw/asics-vs-gpus-grid.stub.md
 [^src:custom-silicon-gpt-story]: raw/custom-silicon-gpt-story.stub.md
 [^src:transforming-crypto-mining-hardware]: raw/transforming-crypto-mining-hardware.stub.md

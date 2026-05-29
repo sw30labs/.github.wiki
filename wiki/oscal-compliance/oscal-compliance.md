@@ -3,14 +3,14 @@ id: oscal-compliance
 title: OSCAL & Compliance
 tags: [oscal, nist, security, compliance, langgraph, langchain, zero-trust, digital-twin, rag, faiss]
 created: 2026-04-11
-updated: 2026-04-11
+updated: 2026-05-29
 freshness: fresh
 ---
 
 # OSCAL & Compliance
 
 ## Summary
-Five repositories exploring NIST OSCAL (Open Security Controls Assessment Language) through AI-powered agents. The suite progresses from foundational exploration (oscal-agent-lab) through specialized applications: runtime agent guardrails, digital twin drift detection, Zero Trust posture analysis, and compliance-as-code workflows. All share a common LangGraph + LangChain foundation and use the official usnistgov/oscal-content as their data source.
+Six repositories covering NIST OSCAL-driven compliance automation and GenAI regulatory intelligence. Five explore OSCAL through AI-powered agents — from foundational exploration (oscal-agent-lab) through guardrails, digital twin drift detection, Zero Trust posture analysis, and compliance-as-code workflows. The newest (genai-regulatory-intel) shifts from OSCAL to autonomous GenAI regulatory tracking across 16 global financial jurisdictions via a 4-agent LangGraph state machine. All share a common LangGraph + LangChain foundation.
 
 ## Key claims
 - oscal-agent-guardrails implements a whitelist pattern where unknown tools are denied by default — the tool is never invoked unless explicitly allowed by the OSCAL policy. [^src:oscal-agent-guardrails]
@@ -18,7 +18,8 @@ Five repositories exploring NIST OSCAL (Open Security Controls Assessment Langua
 - oscal-zero-trust-lens classifies all SP 800-53 Rev 5 controls into 7 Zero Trust dimensions and computes coverage percentage per dimension against an SSP. [^src:oscal-zero-trust-lens]
 - oscal-agent-lab builds a FAISS vector index over 1,196 NIST 800-53 controls and exposes 4 agents for Q&A, diff, profile generation, and validation. [^src:oscal-agent-lab]
 - oscal-cac-playgd provides PR-style diff review of OSCAL files with risk assessment (increase/decrease/neutral) and recommendations. [^src:oscal-cac-playgd]
-- All five repos use LangGraph for agent orchestration and target Python 3.10+. [^src:oscal-agent-guardrails] [^src:oscal-digital-twin-playground] [^src:oscal-zero-trust-lens] [^src:oscal-agent-lab] [^src:oscal-cac-playgd]
+- genai-regulatory-intel uses a 4-agent Research → Validate → Reflect → Persist LangGraph state machine with OpenAI Responses API web search to autonomously track GenAI regulations across 16 global financial jurisdictions; stores structured data in SQLite + ChromaDB for semantic querying. [^src:genai-regulatory-intel]
+- All five OSCAL repos use LangGraph for agent orchestration and target Python 3.10+. [^src:oscal-agent-guardrails] [^src:oscal-digital-twin-playground] [^src:oscal-zero-trust-lens] [^src:oscal-agent-lab] [^src:oscal-cac-playgd]
 
 ## Open questions
 - Could oscal-agent-guardrails be integrated as a runtime policy layer into the other OSCAL tools?
@@ -33,6 +34,7 @@ Five repositories exploring NIST OSCAL (Open Security Controls Assessment Langua
 - [[timeline|Phantom Controls in Agent-Generated Compliance]] — 2026-02-11. [^src:oscal-phantom-compliance]
 
 ## Sources
+[^src:genai-regulatory-intel]: raw/genai-regulatory-intel.stub.md
 [^src:oscal-agent-guardrails]: raw/oscal-agent-guardrails.stub.md
 [^src:oscal-digital-twin-playground]: raw/oscal-digital-twin-playground.stub.md
 [^src:oscal-zero-trust-lens]: raw/oscal-zero-trust-lens.stub.md

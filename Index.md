@@ -23,6 +23,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | oscal-zero-trust-lens | raw/oscal-zero-trust-lens.stub.md | stub |
 | oscal-agent-lab | raw/oscal-agent-lab.stub.md | stub |
 | oscal-cac-playgd | raw/oscal-cac-playgd.stub.md | stub |
+| genai-regulatory-intel | raw/genai-regulatory-intel.stub.md | stub |
 
 ## Agentic Frameworks
 
@@ -50,6 +51,11 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | audiobook-generator | raw/audiobook-generator.stub.md | stub |
 | qwen3-vl-python-ocr-script-mlx | raw/qwen3-vl-python-ocr-script-mlx.stub.md | stub |
 | mlx-youtubescribe | raw/mlx-youtubescribe.stub.md | stub |
+| bonsai-image-ternary-4b-mlx-2bit | raw/bonsai-image-ternary-4b-mlx-2bit.stub.md | stub |
+| lance-3b-video-bf16 | raw/lance-3b-video-bf16.stub.md | stub |
+| stable-audio-3 | raw/stable-audio-3.stub.md | stub |
+| sulphur-2-base | raw/sulphur-2-base.stub.md | stub |
+| supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
 | deepseekvl2-pdf-ocr | raw/deepseekvl2-pdf-ocr.stub.md | stub |
 
 ## Developer Tools

@@ -3,7 +3,7 @@ id: developer-tools
 title: Developer Tools
 tags: [python, cli, mcp, ocr, llm, openai, benchmark]
 created: 2026-04-11
-updated: 2026-04-22
+updated: 2026-05-29
 freshness: fresh
 ---
 
@@ -19,7 +19,7 @@ The Developer Tools category spans 8 repositories covering code intelligence (Gi
 - AutoGen Doc Generator uses pyautogen 0.3.1 GroupChat with specialized agents (code analyst, documentation writer, quality reviewer) to auto-generate comprehensive documentation from any codebase. [^src:autogen-doc-generator]
 - AutoGen Mermaid Generator uses a similar GroupChat pattern with a coder agent, manager agent, and Autogen manager to generate Mermaid diagrams from source code with quality-gated iterations. [^src:autogen-mermaid-generator]
 - OllamaPDF2Markdown converts PDF pages to images then processes them through Ollama multimodal models (Mistral Small 3.1 24B) with intermediate saves every 5 pages for crash resilience. [^src:ollama-pdf2markdown]
-- RepoBundle serializes an entire Git repository (text + binary files) into a single human-readable text file using only Python stdlib — no external dependencies. [^src:repobundle]
+- RepoBundle serializes an entire Git repository (text + binary files) into a single human-readable text file using only Python stdlib — no external dependencies. A Raycast-inspired desktop GUI (`scripts/gui.py`) was added in April 2026, wrapping the CLI export/import workflows in a tkinter interface. [^src:repobundle]
 - Word-to-Markdown Converter preserves heading hierarchy, bullet lists, and table structures when converting .docx to Markdown. [^src:word-to-markdown-converter]
 - Animated GIF Creator supports both image-folder-to-GIF and MOV-to-GIF workflows with automatic resizing and configurable frame duration. [^src:animated-gif-creator]
 - Nemotron Parse on DGX Spark wraps NVIDIA's <1 B-parameter document-understanding model (ViT-H C-RADIO encoder → mBART decoder) on Grace Blackwell GB10, exposing both transformers and vLLM backends through a single postprocessing path. [^src:nemotron-parse-spark]
