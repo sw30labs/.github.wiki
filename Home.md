@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 34 | **Articles:** 22 | **Last updated:** 2026-04-22
+**Author:** Nicolas Cravino | **Repos:** 40 | **Articles:** 22 | **Last updated:** 2026-05-29
 
 ---
 
@@ -33,6 +33,7 @@ NIST OSCAL-powered tools for agent guardrails, digital twin compliance, Zero Tru
 | [oscal-zero-trust-lens](https://github.com/sw30labs/oscal-zero-trust-lens) | Zero Trust coverage analysis across 7 dimensions from SP 800-53 controls |
 | [oscal-agent-lab](https://github.com/sw30labs/oscal-agent-lab) | Multi-agent lab — RAG Q&A, SSP diff, profile generation, validation over 1,196 controls |
 | [oscal-cac-playgd](https://github.com/sw30labs/oscal-cac-playgd) | Compliance-as-code CLI — explain OSCAL files, suggest remediation, PR-style diff review |
+| [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel) | RegIntel-AgenticAI — autonomous GenAI regulatory intelligence across 16 global financial jurisdictions (LangGraph 4-agent state machine) |
 
 **Category page:** [[oscal-compliance]]
 
@@ -71,6 +72,11 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | [QWEN3-VL-Python-OCR-Script-MLX](https://github.com/sw30labs/QWEN3-VL-Python-OCR-Script-MLX) | Batch image captioning with Qwen3-VL-30B on MLX |
 | [MLX-YouTubeScribe](https://github.com/sw30labs/MLX-YouTubeScribe) | YouTube transcription using local Whisper models with Streamlit UI |
 | [deepseekvl2-PDF-OCR-private](https://github.com/sw30labs/deepseekvl2-PDF-OCR-private) | Local PDF OCR using DeepSeek-VL2 MoE on NVIDIA CUDA |
+| [bonsai-image-ternary-4b-mlx-2bit](https://github.com/sw30labs/bonsai-image-ternary-4b-mlx-2bit) | Local Apple Silicon wrapper for Bonsai 4B ternary-quantized image generation |
+| [lance-3b-video-bf16](https://github.com/sw30labs/lance-3b-video-bf16) | Local MLX text-to-video + video Q&A (Lance 3B via lance-mlx runtime) |
+| [stable-audio-3](https://github.com/sw30labs/stable-audio-3) | Stability AI audio/music generation — 433M CPU models to 1.4B CUDA, Gradio UI |
+| [sulphur-2-base](https://github.com/sw30labs/sulphur-2-base) | Local MLX video generation wrapper for Sulphur 2 via ltx-2-mlx runtime |
+| [supertonic-3-mlx](https://github.com/sw30labs/supertonic-3-mlx) | Local MLX TTS for Supertonic 3 — JSON graph topology + NPZ weights |
 
 **Category page:** [[local-inference-mlx]]
 
@@ -115,8 +121,8 @@ Across all 32 repositories, several architectural patterns recur
 - **LangGraph / LangChain** — dominant orchestration framework (17 repos)
 - **Agentic** — multi-agent orchestration / tool-using agents (12 repos)
 - **Converter** — file-format conversion, OCR, doc-to-markdown (8 repos)
-- **Apple MLX** — on-device inference on Apple Silicon (7 repos)
-- **Compliance** — regulatory frameworks, controls mapping (6 repos)
+- **Apple MLX** — on-device inference on Apple Silicon (12 repos)
+- **Compliance** — regulatory frameworks, controls mapping (7 repos)
 - **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (5 repos)
 - **Pentest** — offensive security, red-teaming, vulnerability discovery (4 repos)
 - **Pydantic** for data validation (nearly universal)
