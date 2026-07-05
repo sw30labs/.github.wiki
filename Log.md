@@ -2,6 +2,44 @@
 
 All significant additions and updates to the knowledge base.
 
+## 2026-07-04
+
+### Ingest 3 new public repos: oscal-skills-guardrails, skillspector-trial, dflash-mlx-trial
+
+Incremental update run. Three repos added to the org since mid-June (all
+previously unstubbed) ingested and wired into their categories.
+
+**New stubs (raw/):**
+- `oscal-skills-guardrails.stub.md` — category `oscal-compliance`; stacks
+  [oscal, agentic, langgraph, mcp, compliance, cli]. OSCAL-as-policy carried
+  from tools to Agent Skills; dual-evidence admission, digest lockfile, CI
+  gate, assessment-results audit. Direct descendant of oscal-agent-guardrails.
+- `skillspector-trial.stub.md` — category `ai-security`; stacks [agentic].
+  Single-file offline scanner grading Agent Skills A–F; the static evidence
+  stream consumed by oscal-skills-guardrails.
+- `dflash-mlx-trial.stub.md` — category `local-inference-mlx`; stacks [mlx].
+  DFlash block-diffusion speculative decoding for Qwen3.6-27B on Apple
+  Silicon; ~3.37× measured, identical output.
+
+**Category pages updated:** oscal-compliance (6→ six OSCAL repos, new key
+claim + cross-ref), ai-security-pentesting (added Skillspector, supply-chain
+framing), local-inference-mlx (14→15 repos, DFlash claim). All `updated:`
+bumped to 2026-07-04.
+
+**Home.md / Index.md:** added all three repos to their category tables and
+the index; refreshed header counts (43 repos) and cross-cutting stack tallies.
+
+**Cross-references established:** oscal-skills-guardrails ↔ skillspector-trial
+(consumer/engine), oscal-skills-guardrails → oscal-agent-guardrails (ancestor),
+dflash-mlx-trial ↔ qwenbench-mlx / local-mlx-responsesAPI-server, and a
+Qwen3.6-27B-bf16 + oMLX thread linking dflash and oscal-skills-guardrails.
+
+**Environment note:** the Cowork sandbox mount could not run git or the
+sitemap generator over the wiki repo (fuse layer blocks lockfiles and
+deadlocks on bulk reads). Wiki files were written host-side and are on disk;
+`Sitemap.md` / `Sitemap-Stacks.md` still need regenerating locally (one
+command — see the run summary), and the commit/push is a manual step.
+
 ## 2026-04-15 (afternoon)
 
 ### Taxonomy migration — SCHEMA.md yaml block + stub classification

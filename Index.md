@@ -12,6 +12,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | strixresearch | raw/strixresearch.stub.md | stub |
 | agentic-ai-pentesting | raw/agentic-ai-pentesting.stub.md | stub |
 | nvd-extractor | raw/nvd-extractor.stub.md | stub |
+| skillspector-trial | raw/skillspector-trial.stub.md | stub |
 
 ## OSCAL & Compliance
 
@@ -24,6 +25,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | oscal-agent-lab | raw/oscal-agent-lab.stub.md | stub |
 | oscal-cac-playgd | raw/oscal-cac-playgd.stub.md | stub |
 | genai-regulatory-intel | raw/genai-regulatory-intel.stub.md | stub |
+| oscal-skills-guardrails | raw/oscal-skills-guardrails.stub.md | stub |
 
 ## Agentic Frameworks
 
@@ -57,6 +59,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | sulphur-2-base | raw/sulphur-2-base.stub.md | stub |
 | supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
 | deepseekvl2-pdf-ocr | raw/deepseekvl2-pdf-ocr.stub.md | stub |
+| dflash-mlx-trial | raw/dflash-mlx-trial.stub.md | stub |
 
 ## Developer Tools
 

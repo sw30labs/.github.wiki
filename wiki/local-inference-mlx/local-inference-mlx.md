@@ -3,20 +3,21 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-05-29
+updated: 2026-07-04
 freshness: fresh
 ---
 
 # Local Inference & MLX
 
 ## Summary
-Fourteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), audio generation (Stable Audio 3), and speech recognition (MLX-YouTubeScribe). DeepSeek-VL2 PDF OCR provides GPU-based local inference on NVIDIA CUDA.
+Fifteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), speculative-decoding acceleration (DFlash × MLX), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), audio generation (Stable Audio 3), and speech recognition (MLX-YouTubeScribe). DeepSeek-VL2 PDF OCR provides GPU-based local inference on NVIDIA CUDA.
 
 ## Key claims
 - MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
 - TARS-AI runs a complete conversational AI (LLM + TTS) locally using mlx-lm (Llama 3.1 8B 4-bit, ~4.5GB) and mlx-audio Kokoro-82M (~164MB) with configurable personality sliders. [^src:tars-ai]
 - ScreenLens uses hybrid keyframe detection (SSIM + pHash + HSV) to only capture distinct frames, then captions via Qwen3.5-VL 122B and stores in ChromaDB for semantic video search. [^src:screenlens]
 - QwenBench MLX benchmarks 6 Qwen 3.5 model sizes (0.8B → 35B) with auto-judge scoring, cost-efficiency ranking, and crash-resilient incremental saves. [^src:qwenbench-mlx]
+- DFlash × MLX points DFlash block-diffusion speculative decoding at Qwen3.6-27B-bf16 on Apple Silicon, measuring ≈3.37× throughput (12.6 → 42.3 tok/s on an M3 Ultra) with output byte-for-byte identical to plain decoding — the drafter lands a mean 7.33 tokens per verify step, and the gains grow with target size. [^src:dflash-mlx-trial]
 - MLX Distillation Explained demonstrates a 5-step educational distillation pipeline from Claude Sonnet (teacher) to Llama 3.1 8B (student) via LoRA, orchestrated by LangGraph with verification gates. [^src:mlx-distillation-explained]
 - Audiobook Generator converts books to audiobooks using Qwen3-TTS with parallel generation, LangGraph workflow, QA verification via faster-whisper STT, and checkpoint-based resumption. [^src:audiobook-generator]
 - Qwen3 VL OCR Script batch-captions images using a local 30B vision-language model with auto-download. [^src:qwen3-vl-python-ocr-script-mlx]
@@ -46,6 +47,7 @@ Fourteen repositories forming a comprehensive local AI toolkit. The majority tar
 
 ## Sources
 [^src:tars-ai]: raw/tars-ai.stub.md
+[^src:dflash-mlx-trial]: raw/dflash-mlx-trial.stub.md
 [^src:screenlens]: raw/screenlens.stub.md
 [^src:qwenbench-mlx]: raw/qwenbench-mlx.stub.md
 [^src:mlx-distillation-explained]: raw/mlx-distillation-explained.stub.md

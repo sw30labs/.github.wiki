@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-05-29
+updated: 2026-07-04
 freshness: fresh
 ---
 
@@ -21,13 +21,13 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>5 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>6 repos · 12 articles"]
     root --> cat_ai_security
-    cat_oscal_compliance["OSCAL & Compliance<br/>6 repos · 1 articles"]
+    cat_oscal_compliance["OSCAL & Compliance<br/>7 repos · 1 articles"]
     root --> cat_oscal_compliance
     cat_agentic_frameworks["Agentic Frameworks<br/>7 repos · 4 articles"]
     root --> cat_agentic_frameworks
-    cat_local_inference_mlx["Local Inference & MLX<br/>14 repos · 5 articles"]
+    cat_local_inference_mlx["Local Inference & MLX<br/>15 repos · 5 articles"]
     root --> cat_local_inference_mlx
     cat_developer_tools["Developer Tools<br/>9 repos · 0 articles"]
     root --> cat_developer_tools
@@ -44,7 +44,7 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 5 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 6 repos, 12 articles.
 
 ```mermaid
 graph LR
@@ -55,6 +55,8 @@ graph LR
     p_ai_security --> r_nvd_extractor
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     p_ai_security --> r_pentest_regulatory_intel
+    r_skillspector_trial("Skillspector")
+    p_ai_security --> r_skillspector_trial
     r_strixresearch("Strix Research")
     p_ai_security --> r_strixresearch
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
@@ -87,7 +89,7 @@ graph LR
 
 ## OSCAL & Compliance
 
-Category page: [[oscal-compliance]] — 6 repos, 1 articles.
+Category page: [[oscal-compliance]] — 7 repos, 1 articles.
 
 ```mermaid
 graph LR
@@ -102,6 +104,8 @@ graph LR
     p_oscal_compliance --> r_oscal_cac_playgd
     r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
     p_oscal_compliance --> r_oscal_digital_twin_playground
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    p_oscal_compliance --> r_oscal_skills_guardrails
     r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
     p_oscal_compliance --> r_oscal_zero_trust_lens
     a_oscal_phantom_compliance[/"From article to artefacts Vol 2 - W…"/]
@@ -141,7 +145,7 @@ graph LR
 
 ## Local Inference & MLX
 
-Category page: [[local-inference-mlx]] — 14 repos, 5 articles.
+Category page: [[local-inference-mlx]] — 15 repos, 5 articles.
 
 ```mermaid
 graph LR
@@ -152,6 +156,8 @@ graph LR
     p_local_inference_mlx --> r_bonsai_image_ternary_4b_mlx_2bit
     r_deepseekvl2_pdf_ocr("deepseekvl2-PDF-OCR-private")
     p_local_inference_mlx --> r_deepseekvl2_pdf_ocr
+    r_dflash_mlx_trial("DFlash × MLX")
+    p_local_inference_mlx --> r_dflash_mlx_trial
     r_lance_3b_video_bf16("Lance 3B Video BF16 Local")
     p_local_inference_mlx --> r_lance_3b_video_bf16
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")

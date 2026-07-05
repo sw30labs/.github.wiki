@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-05-29
+updated: 2026-07-04
 freshness: fresh
 ---
 
@@ -23,27 +23,29 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| LangGraph / LangChain | 18 |
-| Agentic | 14 |
-| Apple MLX | 11 |
-| CLI / Tooling | 10 |
+| LangGraph / LangChain | 19 |
+| Agentic | 16 |
+| Apple MLX | 12 |
+| CLI / Tooling | 11 |
 | Converter | 9 |
-| Compliance | 7 |
-| OSCAL | 5 |
+| Compliance | 8 |
+| OSCAL | 6 |
 | Pentest | 5 |
 | RAG | 4 |
-| MCP | 1 |
+| MCP | 2 |
 | _Unclassified_ | 1 |
 
 ## Apple MLX
 
-`mlx` — 11 repos (11 primary, 0 secondary).
+`mlx` — 12 repos (12 primary, 0 secondary).
 
 ```mermaid
 graph LR
     s_mlx(["Apple MLX"])
     r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
     s_mlx --> r_bonsai_image_ternary_4b_mlx_2bit
+    r_dflash_mlx_trial("DFlash × MLX")
+    s_mlx --> r_dflash_mlx_trial
     r_lance_3b_video_bf16("Lance 3B Video BF16 Local")
     s_mlx --> r_lance_3b_video_bf16
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
@@ -68,7 +70,7 @@ graph LR
 
 ## OSCAL
 
-`oscal` — 5 repos (5 primary, 0 secondary).
+`oscal` — 6 repos (6 primary, 0 secondary).
 
 ```mermaid
 graph LR
@@ -81,13 +83,15 @@ graph LR
     s_oscal --> r_oscal_cac_playgd
     r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
     s_oscal --> r_oscal_digital_twin_playground
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    s_oscal --> r_oscal_skills_guardrails
     r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
     s_oscal --> r_oscal_zero_trust_lens
 ```
 
 ## Agentic
 
-`agentic` — 14 repos (9 primary, 5 secondary).
+`agentic` — 16 repos (10 primary, 6 secondary).
 
 ```mermaid
 graph LR
@@ -112,8 +116,12 @@ graph LR
     s_agentic -.-> r_oscal_agent_guardrails
     r_oscal_agent_lab("OSCAL Agent Lab")
     s_agentic -.-> r_oscal_agent_lab
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    s_agentic -.-> r_oscal_skills_guardrails
     r_projectpulse("ProjectPulse")
     s_agentic --> r_projectpulse
+    r_skillspector_trial("Skillspector")
+    s_agentic --> r_skillspector_trial
     r_sst_autoresearch("SST-AutoResearch")
     s_agentic --> r_sst_autoresearch
     r_tars_ai("TARS-AI")
@@ -121,7 +129,7 @@ graph LR
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_agentic_ai_pentesting,r_audiobook_generator,r_oscal_agent_guardrails,r_oscal_agent_lab,r_tars_ai secondary;
+    class r_agentic_ai_pentesting,r_audiobook_generator,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_skills_guardrails,r_tars_ai secondary;
 ```
 
 ## Pentest
@@ -147,7 +155,7 @@ graph LR
 
 ## Compliance
 
-`compliance` — 7 repos (0 primary, 7 secondary).
+`compliance` — 8 repos (0 primary, 8 secondary).
 
 ```mermaid
 graph LR
@@ -162,12 +170,14 @@ graph LR
     s_compliance -.-> r_oscal_cac_playgd
     r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
     s_compliance -.-> r_oscal_digital_twin_playground
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    s_compliance -.-> r_oscal_skills_guardrails
     r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
     s_compliance -.-> r_oscal_zero_trust_lens
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_compliance -.-> r_pentest_regulatory_intel
     classDef secondary stroke-dasharray: 5 3;
-    class r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
+    class r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
 ```
 
 ## RAG
@@ -191,18 +201,22 @@ graph LR
 
 ## MCP
 
-`mcp` — 1 repos (1 primary, 0 secondary).
+`mcp` — 2 repos (1 primary, 1 secondary).
 
 ```mermaid
 graph LR
     s_mcp(["MCP"])
     r_gitnexus_fleet("GitNexus Fleet")
     s_mcp --> r_gitnexus_fleet
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    s_mcp -.-> r_oscal_skills_guardrails
+    classDef secondary stroke-dasharray: 5 3;
+    class r_oscal_skills_guardrails secondary;
 ```
 
 ## LangGraph / LangChain
 
-`langgraph` — 18 repos (3 primary, 15 secondary).
+`langgraph` — 19 repos (3 primary, 16 secondary).
 
 ```mermaid
 graph LR
@@ -229,6 +243,8 @@ graph LR
     s_langgraph -.-> r_oscal_cac_playgd
     r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
     s_langgraph -.-> r_oscal_digital_twin_playground
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    s_langgraph -.-> r_oscal_skills_guardrails
     r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
     s_langgraph -.-> r_oscal_zero_trust_lens
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
@@ -244,7 +260,7 @@ graph LR
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
     s_langgraph --> r_tslit
     classDef secondary stroke-dasharray: 5 3;
-    class r_agent_stack,r_deepagent_azure_cli,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_projectpulse,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
+    class r_agent_stack,r_deepagent_azure_cli,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_projectpulse,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
 ```
 
 ## Converter
@@ -278,7 +294,7 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 10 repos (3 primary, 7 secondary).
+`cli` — 11 repos (3 primary, 8 secondary).
 
 ```mermaid
 graph LR
@@ -295,6 +311,8 @@ graph LR
     s_cli -.-> r_nemotron_parse_spark
     r_nvd_extractor("NVD-Extractor")
     s_cli -.-> r_nvd_extractor
+    r_oscal_skills_guardrails("OSCAL Skills Guardrails")
+    s_cli -.-> r_oscal_skills_guardrails
     r_repobundle("RepoBundle")
     s_cli --> r_repobundle
     r_stable_audio_3("Stable Audio 3")
@@ -304,7 +322,7 @@ graph LR
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_cli -.-> r_supertonic_3_mlx
     classDef secondary stroke-dasharray: 5 3;
-    class r_bonsai_image_ternary_4b_mlx_2bit,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_nemotron_parse_spark,r_nvd_extractor,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_bonsai_image_ternary_4b_mlx_2bit,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_nemotron_parse_spark,r_nvd_extractor,r_oscal_skills_guardrails,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## Unclassified

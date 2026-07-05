@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 40 | **Articles:** 22 | **Last updated:** 2026-05-29
+**Author:** Nicolas Cravino | **Repos:** 43 | **Articles:** 22 | **Last updated:** 2026-07-04
 
 ---
 
@@ -17,6 +17,7 @@ LLM integrity testing, regulatory intelligence for global pentest compliance, au
 | [strixresearch](https://github.com/sw30labs/strix-research) | Research and documentation for the Strix autonomous AI pentesting platform |
 | [agentic-ai-pentesting](https://github.com/sw30labs/agentic-ai-pentesting) | Book companion — two approaches to AI-assisted pentesting (autonomous platform + Burp Suite co-pilot) |
 | [NVD-Extractor](https://github.com/sw30labs/NVD-Extractor) | Extract critical network-attack-vector CVEs from the NVD API, filtered for Linux/Windows/external APIs |
+| [skillspector-trial](https://github.com/sw30labs/skillspector-trial) | Skillspector — single-file offline scanner grading Agent Skills A–F on security + quality (the static evidence stream for oscal-skills-guardrails) |
 
 **Category page:** [[ai-security-pentesting]]
 
@@ -34,6 +35,7 @@ NIST OSCAL-powered tools for agent guardrails, digital twin compliance, Zero Tru
 | [oscal-agent-lab](https://github.com/sw30labs/oscal-agent-lab) | Multi-agent lab — RAG Q&A, SSP diff, profile generation, validation over 1,196 controls |
 | [oscal-cac-playgd](https://github.com/sw30labs/oscal-cac-playgd) | Compliance-as-code CLI — explain OSCAL files, suggest remediation, PR-style diff review |
 | [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel) | RegIntel-AgenticAI — autonomous GenAI regulatory intelligence across 16 global financial jurisdictions (LangGraph 4-agent state machine) |
+| [oscal-skills-guardrails](https://github.com/sw30labs/oscal-skills-guardrails) | OSCAL-as-policy for Agent Skills — dual-evidence admission (static scan + local LLM rubric judge), digest integrity, CI gate, assessment-results audit trail |
 
 **Category page:** [[oscal-compliance]]
 
@@ -77,6 +79,7 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | [stable-audio-3](https://github.com/sw30labs/stable-audio-3) | Stability AI audio/music generation — 433M CPU models to 1.4B CUDA, Gradio UI |
 | [sulphur-2-base](https://github.com/sw30labs/sulphur-2-base) | Local MLX video generation wrapper for Sulphur 2 via ltx-2-mlx runtime |
 | [supertonic-3-mlx](https://github.com/sw30labs/supertonic-3-mlx) | Local MLX TTS for Supertonic 3 — JSON graph topology + NPZ weights |
+| [dflash-mlx-trial](https://github.com/sw30labs/dflash-mlx-trial) | DFlash × MLX — block-diffusion speculative decoding for Qwen3.6-27B on Apple Silicon (~3.4× faster, identical output) |
 
 **Category page:** [[local-inference-mlx]]
 
@@ -115,15 +118,16 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 32 repositories, several architectural patterns recur
+Across all 35 repositories, several architectural patterns recur
 (counts from the `stacks:` frontmatter, see [[Sitemap-Stacks]]):
 
-- **LangGraph / LangChain** — dominant orchestration framework (17 repos)
-- **Agentic** — multi-agent orchestration / tool-using agents (12 repos)
+- **LangGraph / LangChain** — dominant orchestration framework (18 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (14 repos)
+- **Apple MLX** — on-device inference on Apple Silicon (13 repos)
 - **Converter** — file-format conversion, OCR, doc-to-markdown (8 repos)
-- **Apple MLX** — on-device inference on Apple Silicon (12 repos)
-- **Compliance** — regulatory frameworks, controls mapping (7 repos)
-- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (5 repos)
+- **Compliance** — regulatory frameworks, controls mapping (8 repos)
+- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (6 repos)
+- **MCP** — Model Context Protocol servers / tooling (2 repos)
 - **Pentest** — offensive security, red-teaming, vulnerability discovery (4 repos)
 - **Pydantic** for data validation (nearly universal)
 - **Typer + Rich** or **Click + Rich** for CLI interfaces
