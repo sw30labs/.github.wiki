@@ -4,7 +4,7 @@ title: Local MLX Wrapper Pattern
 tags: [mlx, apple-silicon, local-inference, cli, python]
 category: local-inference-mlx
 created: 2026-05-29
-updated: 2026-05-29
+updated: 2026-07-09
 freshness: fresh
 ---
 
@@ -22,6 +22,9 @@ runtime checkout, deployable with two commands on any Apple Silicon Mac.
 - [[sulphur-2-base]] — video generation (Sulphur 2 via ltx-2-mlx)
 - [[supertonic-3-mlx]] — TTS (Supertonic 3 via supertonic_mlx graph executor)
 - [[stable-audio-3]] — audio/music generation (Stability AI; Gradio variant, not this exact shell)
+- [[ace-step-1-5-mlx]] — text-to-song with vocals (ACE Studio/StepFun ACE-Step 1.5)
+- [[ltx-2-3-mlx]] — text/image/audio-to-video (Lightricks LTX 2.3 via ltx-2-mlx)
+- [[longcat-video-avatar-1-5-mlx]] — talking-avatar video (LongCat 1.5 via longcat-avatar-mlx)
 
 ## Canonical directory layout
 
@@ -73,6 +76,9 @@ runtime checkout, deployable with two commands on any Apple Silicon Mac.
 |------|-------------|
 | sulphur-2-base | 8786 |
 | supertonic-3-mlx | 8795 |
+| ace-step-1-5-mlx | 8789 |
+| ltx-2-3-mlx | 8788 |
+| longcat-video-avatar-1-5-mlx | 8796 |
 | lance-3b-video-bf16 | (see gui.sh) |
 | bonsai-image-ternary-4b-mlx-2bit | (see gui.sh) |
 

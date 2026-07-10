@@ -13,6 +13,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | agentic-ai-pentesting | raw/agentic-ai-pentesting.stub.md | stub |
 | nvd-extractor | raw/nvd-extractor.stub.md | stub |
 | skillspector-trial | raw/skillspector-trial.stub.md | stub |
+| strix-omlx | raw/strix-omlx.stub.md | stub |
 
 ## OSCAL & Compliance
 
@@ -26,6 +27,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | oscal-cac-playgd | raw/oscal-cac-playgd.stub.md | stub |
 | genai-regulatory-intel | raw/genai-regulatory-intel.stub.md | stub |
 | oscal-skills-guardrails | raw/oscal-skills-guardrails.stub.md | stub |
+| driftlab | raw/driftlab.stub.md | stub |
 
 ## Agentic Frameworks
 
@@ -39,12 +41,15 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | projectpulse | raw/projectpulse.stub.md | stub |
 | autogen-requirements-agent | raw/autogen-requirements-agent.stub.md | stub |
 | wiki-vs-rag | raw/wiki-vs-rag.stub.md | stub |
+| langgraph-checkpoints-vs-stores | raw/langgraph-checkpoints-vs-stores.stub.md | stub |
+| venture-pathfinder | raw/venture-pathfinder.stub.md | stub |
 
 ## Local Inference & MLX
 
 | Page | Path | Type |
 |------|------|------|
 | [[local-inference-mlx]] | wiki/local-inference-mlx/local-inference-mlx.md | wiki |
+| [[local-mlx-wrapper-pattern]] | wiki/local-inference-mlx/local-mlx-wrapper-pattern.md | wiki |
 | tars-ai | raw/tars-ai.stub.md | stub |
 | screenlens | raw/screenlens.stub.md | stub |
 | qwenbench-mlx | raw/qwenbench-mlx.stub.md | stub |
@@ -60,6 +65,10 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
 | deepseekvl2-pdf-ocr | raw/deepseekvl2-pdf-ocr.stub.md | stub |
 | dflash-mlx-trial | raw/dflash-mlx-trial.stub.md | stub |
+| sttbench | raw/sttbench.stub.md | stub |
+| ace-step-1-5-mlx | raw/ace-step-1-5-mlx.stub.md | stub |
+| ltx-2-3-mlx | raw/ltx-2-3-mlx.stub.md | stub |
+| longcat-video-avatar-1-5-mlx | raw/longcat-video-avatar-1-5-mlx.stub.md | stub |
 
 ## Developer Tools
 

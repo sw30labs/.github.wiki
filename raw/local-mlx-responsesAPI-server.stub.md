@@ -1,12 +1,12 @@
 ---
 id: local-mlx-responsesAPI-server
 name: MLX Local Inference Server
-repo_path: ~/Documents/sw30labs/repos/local-mlx-responsesAPI-server
-remote_url: https://github.com/sw30labs/local-mlx-responsesAPI-server.git
+repo_path: ~/Documents/sw30labs/repos/mlx-responses-api-server
+remote_url: https://github.com/sw30labs/mlx-responses-api-server.git
 primary_language: Python
 framework: FastAPI + MLX
 ingested: 2026-04-11
-last_commit_date: 2026-04-11
+last_commit_date: 2026-03-07
 category: local-inference-mlx
 stacks: [mlx]
 ---

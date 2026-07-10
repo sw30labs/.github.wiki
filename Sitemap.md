@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-07-04
+updated: 2026-07-09
 freshness: fresh
 ---
 
@@ -21,13 +21,13 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>6 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>7 repos · 12 articles"]
     root --> cat_ai_security
-    cat_oscal_compliance["OSCAL & Compliance<br/>7 repos · 1 articles"]
+    cat_oscal_compliance["OSCAL & Compliance<br/>8 repos · 1 articles"]
     root --> cat_oscal_compliance
-    cat_agentic_frameworks["Agentic Frameworks<br/>7 repos · 4 articles"]
+    cat_agentic_frameworks["Agentic Frameworks<br/>9 repos · 4 articles"]
     root --> cat_agentic_frameworks
-    cat_local_inference_mlx["Local Inference & MLX<br/>15 repos · 5 articles"]
+    cat_local_inference_mlx["Local Inference & MLX<br/>19 repos · 5 articles"]
     root --> cat_local_inference_mlx
     cat_developer_tools["Developer Tools<br/>9 repos · 0 articles"]
     root --> cat_developer_tools
@@ -44,7 +44,7 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 6 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 7 repos, 12 articles.
 
 ```mermaid
 graph LR
@@ -57,6 +57,8 @@ graph LR
     p_ai_security --> r_pentest_regulatory_intel
     r_skillspector_trial("Skillspector")
     p_ai_security --> r_skillspector_trial
+    r_strix_omlx("strix-omlx")
+    p_ai_security --> r_strix_omlx
     r_strixresearch("Strix Research")
     p_ai_security --> r_strixresearch
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
@@ -89,11 +91,13 @@ graph LR
 
 ## OSCAL & Compliance
 
-Category page: [[oscal-compliance]] — 7 repos, 1 articles.
+Category page: [[oscal-compliance]] — 8 repos, 1 articles.
 
 ```mermaid
 graph LR
     p_oscal_compliance["OSCAL & Compliance"]
+    r_driftlab("DriftLab")
+    p_oscal_compliance --> r_driftlab
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     p_oscal_compliance --> r_genai_regulatory_intel
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
@@ -114,7 +118,7 @@ graph LR
 
 ## Agentic Frameworks
 
-Category page: [[agentic-frameworks]] — 7 repos, 4 articles.
+Category page: [[agentic-frameworks]] — 9 repos, 4 articles.
 
 ```mermaid
 graph LR
@@ -125,12 +129,16 @@ graph LR
     p_agentic_frameworks --> r_autogen_requirements_agent
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     p_agentic_frameworks --> r_deepagent_azure_cli
+    r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
+    p_agentic_frameworks --> r_langgraph_checkpoints_vs_stores
     r_n8n2langraph("N8n2LangGraph Converter")
     p_agentic_frameworks --> r_n8n2langraph
     r_projectpulse("ProjectPulse")
     p_agentic_frameworks --> r_projectpulse
     r_sst_autoresearch("SST-AutoResearch")
     p_agentic_frameworks --> r_sst_autoresearch
+    r_venture_pathfinder("Venture Pathfinder")
+    p_agentic_frameworks --> r_venture_pathfinder
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     p_agentic_frameworks --> r_wiki_vs_rag
     a_72_hour_civilization_agents[/"The 72-Hour Civilization: How Auton…"/]
@@ -145,11 +153,13 @@ graph LR
 
 ## Local Inference & MLX
 
-Category page: [[local-inference-mlx]] — 15 repos, 5 articles.
+Category page: [[local-inference-mlx]] — 19 repos, 5 articles.
 
 ```mermaid
 graph LR
     p_local_inference_mlx["Local Inference & MLX"]
+    r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
+    p_local_inference_mlx --> r_ace_step_1_5_mlx
     r_audiobook_generator("Audiobook Generator")
     p_local_inference_mlx --> r_audiobook_generator
     r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
@@ -162,6 +172,10 @@ graph LR
     p_local_inference_mlx --> r_lance_3b_video_bf16
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
     p_local_inference_mlx --> r_local_mlx_responsesAPI_server
+    r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
+    p_local_inference_mlx --> r_longcat_video_avatar_1_5_mlx
+    r_ltx_2_3_mlx("LTX 2.3 MLX")
+    p_local_inference_mlx --> r_ltx_2_3_mlx
     r_mlx_distillation_explained("MLX Distillation Explained")
     p_local_inference_mlx --> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
@@ -174,6 +188,8 @@ graph LR
     p_local_inference_mlx --> r_screenlens
     r_stable_audio_3("Stable Audio 3")
     p_local_inference_mlx --> r_stable_audio_3
+    r_sttbench("STTbench")
+    p_local_inference_mlx --> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
     p_local_inference_mlx --> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")

@@ -3,18 +3,18 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-07-04
+updated: 2026-07-09
 freshness: fresh
 ---
 
 # Local Inference & MLX
 
 ## Summary
-Fifteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), speculative-decoding acceleration (DFlash × MLX), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), audio generation (Stable Audio 3), and speech recognition (MLX-YouTubeScribe). DeepSeek-VL2 PDF OCR provides GPU-based local inference on NVIDIA CUDA.
+Nineteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), speculative-decoding acceleration (DFlash × MLX), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base, LTX 2.3 MLX, LongCat Video Avatar), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), song and audio generation (Stable Audio 3, ACE-Step 1.5), and speech recognition (MLX-YouTubeScribe). DeepSeek-VL2 PDF OCR provides GPU-based local inference on NVIDIA CUDA.
 
 ## Key claims
 - MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
-- TARS-AI runs a complete conversational AI (LLM + TTS) locally using mlx-lm (Llama 3.1 8B 4-bit, ~4.5GB) and mlx-audio Kokoro-82M (~164MB) with configurable personality sliders. [^src:tars-ai]
+- TARS-AI runs a complete conversational AI (LLM + TTS) locally, with both models served by a local OMLX server over the OpenAI protocol (`/v1/chat/completions` + `/v1/audio/speech`, Qwen3-TTS Voice Design) and configurable personality sliders; the July 2026 refactor moved it off in-process mlx-lm/mlx-audio. [^src:tars-ai]
 - ScreenLens uses hybrid keyframe detection (SSIM + pHash + HSV) to only capture distinct frames, then captions via Qwen3.5-VL 122B and stores in ChromaDB for semantic video search. [^src:screenlens]
 - QwenBench MLX benchmarks 6 Qwen 3.5 model sizes (0.8B → 35B) with auto-judge scoring, cost-efficiency ranking, and crash-resilient incremental saves. [^src:qwenbench-mlx]
 - DFlash × MLX points DFlash block-diffusion speculative decoding at Qwen3.6-27B-bf16 on Apple Silicon, measuring ≈3.37× throughput (12.6 → 42.3 tok/s on an M3 Ultra) with output byte-for-byte identical to plain decoding — the drafter lands a mean 7.33 tokens per verify step, and the gains grow with target size. [^src:dflash-mlx-trial]
@@ -29,6 +29,11 @@ Fifteen repositories forming a comprehensive local AI toolkit. The majority targ
 - Stable Audio 3 supports four model tiers from CPU-only 433M (Small-Music, Small-SFX) to CUDA 1.4B (Medium, 380s max); streamlined for inference and fine-tuning with a Gradio UI. [^src:stable-audio-3]
 - Sulphur 2 Base wraps `MLXBits/sulphur-2-distill-mlx-q4` for local video generation via the `dgrauet/ltx-2-mlx` runtime with an optional `sulphur-promptenhancer-mlx-q8`; follows the same install+GUI pattern as Stable Audio 3. [^src:sulphur-2-base]
 - Supertonic 3 MLX runs the `mlx-community/supertonic-3` TTS model via a vendored `supertonic_mlx` graph executor using JSON topology + NPZ weights — a non-standard model format compared to GGUF/safetensors. [^src:supertonic-3-mlx]
+
+- STTbench benchmarks speech-to-text across cost, speed, and accuracy — the same audio through hosted OpenAI (`gpt-4o-transcribe`, `gpt-4o-mini-transcribe`) and local MLX Whisper — and reports WER split into substitution/deletion/insertion, so hallucinated insertions are distinguished from genuine mishearing. [^src:sttbench]
+- ACE-Step 1.5 MLX wraps the ACE Studio/StepFun text-to-song model on Apple Silicon, generating full songs with vocals from a style prompt + lyrics; follows the [[local-mlx-wrapper-pattern]] (GUI port 8789) with OMLX-powered prompt/lyrics helpers. [^src:ace-step-1-5-mlx]
+- LTX 2.3 MLX runs Lightricks LTX 2.3 from native MLX weights (`dgrauet/ltx-2.3-mlx-q4`) with text-, image-, and audio-to-video modes, sharing the `ltx-2-mlx` runtime with Sulphur 2 Base (GUI port 8788). [^src:ltx-2-3-mlx]
+- LongCat Video Avatar 1.5 MLX drives a talking-avatar video model (`mlx-community/LongCat-Video-Avatar-1.5-q4-dmd-merged`) from a portrait + audio + prompt, wrapping the `xocialize/longcat-avatar-mlx` runtime (~24 GB q4, GUI port 8796). [^src:longcat-video-avatar-1-5-mlx]
 
 ## Open questions
 - Could the MLX Local Inference Server be unified as the shared backend for TARS-AI, ScreenLens, and other MLX-based tools?
@@ -61,6 +66,11 @@ Fifteen repositories forming a comprehensive local AI toolkit. The majority targ
 [^src:stable-audio-3]: raw/stable-audio-3.stub.md
 [^src:sulphur-2-base]: raw/sulphur-2-base.stub.md
 [^src:supertonic-3-mlx]: raw/supertonic-3-mlx.stub.md
+[^src:asics-dethrone-gpus-llm]: raw/asics-dethrone-gpus-llm.stub.md
 [^src:asics-vs-gpus-grid]: raw/asics-vs-gpus-grid.stub.md
 [^src:custom-silicon-gpt-story]: raw/custom-silicon-gpt-story.stub.md
 [^src:transforming-crypto-mining-hardware]: raw/transforming-crypto-mining-hardware.stub.md
+[^src:sttbench]: raw/sttbench.stub.md
+[^src:ace-step-1-5-mlx]: raw/ace-step-1-5-mlx.stub.md
+[^src:ltx-2-3-mlx]: raw/ltx-2-3-mlx.stub.md
+[^src:longcat-video-avatar-1-5-mlx]: raw/longcat-video-avatar-1-5-mlx.stub.md

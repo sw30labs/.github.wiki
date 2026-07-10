@@ -436,3 +436,45 @@ diff a/Log.md b/Log.md	(rejected hunks)
 +- Sitemap.md and Sitemap-Stacks.md regenerated
 +- Missing repos (private, expected): project-pulse-sap, deepseekvl2-PDF-OCR-private
 +- Articles: 22 in repo, all 22 already indexed — no new articles
+
+---
+
+## 2026-07-09 — wiki-curator update run
+
+**New repos ingested (8):**
+- `STTbench` → local-inference-mlx [mlx, converter, cli] — STT cost/speed/accuracy benchmark (OpenAI vs local MLX Whisper)
+- `ace-step-1.5-mlx` → local-inference-mlx [mlx, cli] — text-to-song wrapper (follows local-mlx-wrapper-pattern)
+- `ltx-2.3-mlx` → local-inference-mlx [mlx, cli] — LTX 2.3 text/image/audio-to-video (shares ltx-2-mlx runtime with Sulphur)
+- `longcat-video-avatar-1.5-mlx` → local-inference-mlx [mlx, cli] — talking-avatar video wrapper
+- `driftlab` → oscal-compliance [oscal, compliance, agentic, langgraph] — runtime OSCAL drift observer with sandboxed micro-experiments
+- `langgraph-checkpoints-vs-stores` → agentic-frameworks [langgraph, agentic] — runnable offline checkpoints-vs-stores reference
+- `venture-pathfinder` → agentic-frameworks [langgraph, agentic, mlx] — repo-scanning venture pathfinder on Neo4j + OMLX
+- `strix-omlx` → ai-security [pentest, mlx, agentic] — points Strix pentest agent at a local OMLX server (companion to strix-research)
+
+**Rename resolved (1):**
+- `local-mlx-responsesAPI-server` stub → remote_url/repo_path repointed to `mlx-responses-api-server` (old URL 301-redirects); stub id kept stable to preserve Index/citation links; last_commit_date corrected to 2026-03-07
+
+**Updated stubs (3):**
+- `tars-ai` — architecture rewrite: LLM + TTS now served by a local OMLX server over the OpenAI protocol (`/v1/chat/completions` + `/v1/audio/speech`, Qwen3-TTS Voice Design), replacing in-process mlx-lm/mlx-audio; last_commit_date → 2026-07-06
+- `pentest-regulatory-intel` — CLI refactored into a package + periodic regulation-monitoring mode noted; last_commit_date → 2026-07-06
+- `screenlens` — trivial gitignore chore; last_commit_date → 2026-06-27 (no content change)
+
+**Wiki pages updated:**
+- `wiki/local-inference-mlx/local-inference-mlx.md` — summary 15→19 repos, 4 new claims + sources, stale TARS claim refreshed to OMLX
+- `wiki/oscal-compliance/oscal-compliance.md` — summary 7→8 repos, driftlab claim + source
+- `wiki/agentic-frameworks/agentic-frameworks.md` — summary 7→9 repos, 2 new claims + sources, removed a duplicated "Open questions" block
+- `wiki/ai-security/ai-security-pentesting.md` — strix-omlx claim + source
+- `wiki/local-inference-mlx/local-mlx-wrapper-pattern.md` — +3 repos in pattern list and port table (ace-step 8789, ltx 8788, longcat 8796); also newly added to Index (was unindexed)
+- `Home.md` — header 43→50 repos + date; 8 new repo rows; tars-ai description de-staled; renamed server link; cross-cutting stack counts refreshed
+
+**Other:**
+- Index.md: 9 new entries (8 stubs + local-mlx-wrapper-pattern page)
+- Sitemap.md and Sitemap-Stacks.md regenerated (both views)
+- Missing repos: `project-pulse-sap` (projectpulse stub) — remote 404s; known-private/expected per prior runs, stub retained
+- Articles: 22 in repo, all 22 already synced — no new articles; timeline `updated:` left unchanged per stability rule
+- Taxonomy validator: clean (0 bad category, 0 bad stacks, 0 missing category)
+
+**Post-commit cleanup (same run):**
+- Normalized 3 new stub IDs to drop version dots (tooling `CITATION_RE` excludes `.`, which caused false orphans): `ace-step-1.5-mlx`→`ace-step-1-5-mlx`, `ltx-2.3-mlx`→`ltx-2-3-mlx`, `longcat-video-avatar-1.5-mlx`→`longcat-video-avatar-1-5-mlx` (remote_url/repo_path keep the real dotted repo names)
+- Fixed a pre-existing broken citation: `[^src:asics-dethrone-gpus-llm]` was used in the Local Inference articles list but never defined in Sources — added the missing definition
+- Regenerated both sitemaps; detect_changes now reports 0 orphans, 0 unindexed, clean taxonomy

@@ -3,14 +3,14 @@ id: agentic-frameworks
 title: Agentic Frameworks
 tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark]
 created: 2026-04-11
-updated: 2026-04-22
+updated: 2026-07-09
 freshness: fresh
 ---
 
 # Agentic Frameworks
 
 ## Summary
-Seven repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through workflow conversion (N8n2LangGraph), coding assistants (DeepAgent Azure CLI), voice analysis research loops (SST-AutoResearch), SAP implementation onboarding automation (ProjectPulse), experimental multi-agent requirements generation (AutoRequirementsAgent), and a head-to-head benchmark of agentic-RAG vs three retrieval baselines (Wiki-vs-RAG). LangGraph and AutoGen are the dominant orchestration frameworks; tool-loop budgets and Karpathy-style autoresearch loops appear repeatedly.
+Nine repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through workflow conversion (N8n2LangGraph), coding assistants (DeepAgent Azure CLI), voice analysis research loops (SST-AutoResearch), SAP implementation onboarding automation (ProjectPulse), experimental multi-agent requirements generation (AutoRequirementsAgent), and a head-to-head benchmark of agentic-RAG vs three retrieval baselines (Wiki-vs-RAG). LangGraph and AutoGen are the dominant orchestration frameworks; tool-loop budgets and Karpathy-style autoresearch loops appear repeatedly.
 
 ## Key claims
 - Agent Stack decomposes agentic systems into 10 layers, reframing the LLM as a fallible component within a larger deterministic system. [^src:agent-stack]
@@ -25,15 +25,14 @@ Seven repositories demonstrating diverse agentic AI patterns — from a mental m
 - Agentic-RAG is the Pareto winner on the 30-query eval — same quality as wiki-nav (4.77 vs 4.69, Δ inside noise) at ~45% of the per-query cost; beats single-shot RAG 11–2 with 17 ties for 4.2× the spend. [^src:wiki-vs-rag]
 - QMD (BM25 FTS5 + EmbeddingGemma + Qwen3 reranker, fully on-device) is the cheapest arm at $0.005/query with zero embedding API spend, ties on narrow factoids, and collapses on branch / cross-branch synthesis (quality 2.83 / 3.37 vs 4.5+ for the other three) — confirming its "AI grep" framing. [^src:wiki-vs-rag]
 
+- LangGraph Checkpoints vs Stores is a runnable, offline reference that distinguishes thread-scoped checkpoints (resume, time travel, interrupts, fault tolerance) from cross-thread stores (durable user memory), with every quoted output captured from a real CI-gated run and no LLM calls. [^src:langgraph-checkpoints-vs-stores]
+- Venture Pathfinder scans local git repos and research assets into per-project profiles in a Neo4j graph, then uses a LangGraph engine and a Fabric-inspired Pattern Engine (driven by a local OMLX model) to surface recurring patterns and white-space venture paths across a body of work. [^src:venture-pathfinder]
+
 ## Open questions
 - Could N8n2LangGraph be used to convert workflows into DeepAgent Azure CLI custom tools?
 - How does SST-AutoResearch's audio pipeline compare with ProjectPulse's transcription layer?
 - Could Wiki-vs-RAG's tool-loop harness be repurposed to benchmark DeepAgent Azure CLI's agent loop against the same corpus?
 - Does the Wiki-vs-RAG result generalize to corpora that aren't already organized as a Karpathy-style wiki?
-
-## Open questions
-- Could N8n2LangGraph be used to convert workflows into DeepAgent Azure CLI custom tools?
-- How does SST-AutoResearch's audio pipeline compare with ProjectPulse's transcription layer?
 
 ## Related
 - [[ai-security-pentesting]] (Agent Stack mental model, DeepAgent Azure context)
@@ -58,3 +57,5 @@ Seven repositories demonstrating diverse agentic AI patterns — from a mental m
 [^src:automated-ai-news-workflow]: raw/automated-ai-news-workflow.stub.md
 [^src:one-person-conglomerate-reality]: raw/one-person-conglomerate-reality.stub.md
 [^src:best-ai-unrestricted-access]: raw/best-ai-unrestricted-access.stub.md
+[^src:langgraph-checkpoints-vs-stores]: raw/langgraph-checkpoints-vs-stores.stub.md
+[^src:venture-pathfinder]: raw/venture-pathfinder.stub.md

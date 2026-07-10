@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-07-04
+updated: 2026-07-09
 freshness: fresh
 ---
 
@@ -23,25 +23,27 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| LangGraph / LangChain | 19 |
-| Agentic | 16 |
-| Apple MLX | 12 |
-| CLI / Tooling | 11 |
-| Converter | 9 |
-| Compliance | 8 |
-| OSCAL | 6 |
-| Pentest | 5 |
+| LangGraph / LangChain | 22 |
+| Agentic | 20 |
+| Apple MLX | 18 |
+| CLI / Tooling | 15 |
+| Converter | 10 |
+| Compliance | 9 |
+| OSCAL | 7 |
+| Pentest | 6 |
 | RAG | 4 |
 | MCP | 2 |
 | _Unclassified_ | 1 |
 
 ## Apple MLX
 
-`mlx` — 12 repos (12 primary, 0 secondary).
+`mlx` — 18 repos (16 primary, 2 secondary).
 
 ```mermaid
 graph LR
     s_mlx(["Apple MLX"])
+    r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
+    s_mlx --> r_ace_step_1_5_mlx
     r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
     s_mlx --> r_bonsai_image_ternary_4b_mlx_2bit
     r_dflash_mlx_trial("DFlash × MLX")
@@ -50,6 +52,10 @@ graph LR
     s_mlx --> r_lance_3b_video_bf16
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
     s_mlx --> r_local_mlx_responsesAPI_server
+    r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
+    s_mlx --> r_longcat_video_avatar_1_5_mlx
+    r_ltx_2_3_mlx("LTX 2.3 MLX")
+    s_mlx --> r_ltx_2_3_mlx
     r_mlx_distillation_explained("MLX Distillation Explained")
     s_mlx --> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
@@ -60,21 +66,31 @@ graph LR
     s_mlx --> r_qwenbench_mlx
     r_screenlens("ScreenLens")
     s_mlx --> r_screenlens
+    r_strix_omlx("strix-omlx")
+    s_mlx -.-> r_strix_omlx
+    r_sttbench("STTbench")
+    s_mlx --> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
     s_mlx --> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_mlx --> r_supertonic_3_mlx
     r_tars_ai("TARS-AI")
     s_mlx --> r_tars_ai
+    r_venture_pathfinder("Venture Pathfinder")
+    s_mlx -.-> r_venture_pathfinder
+    classDef secondary stroke-dasharray: 5 3;
+    class r_strix_omlx,r_venture_pathfinder secondary;
 ```
 
 ## OSCAL
 
-`oscal` — 6 repos (6 primary, 0 secondary).
+`oscal` — 7 repos (7 primary, 0 secondary).
 
 ```mermaid
 graph LR
     s_oscal(["OSCAL"])
+    r_driftlab("DriftLab")
+    s_oscal --> r_driftlab
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
     s_oscal --> r_oscal_agent_guardrails
     r_oscal_agent_lab("OSCAL Agent Lab")
@@ -91,7 +107,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 16 repos (10 primary, 6 secondary).
+`agentic` — 20 repos (10 primary, 10 secondary).
 
 ```mermaid
 graph LR
@@ -110,8 +126,12 @@ graph LR
     s_agentic --> r_autogen_requirements_agent
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     s_agentic --> r_deepagent_azure_cli
+    r_driftlab("DriftLab")
+    s_agentic -.-> r_driftlab
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_agentic --> r_genai_regulatory_intel
+    r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
+    s_agentic -.-> r_langgraph_checkpoints_vs_stores
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
     s_agentic -.-> r_oscal_agent_guardrails
     r_oscal_agent_lab("OSCAL Agent Lab")
@@ -124,17 +144,21 @@ graph LR
     s_agentic --> r_skillspector_trial
     r_sst_autoresearch("SST-AutoResearch")
     s_agentic --> r_sst_autoresearch
+    r_strix_omlx("strix-omlx")
+    s_agentic -.-> r_strix_omlx
     r_tars_ai("TARS-AI")
     s_agentic -.-> r_tars_ai
+    r_venture_pathfinder("Venture Pathfinder")
+    s_agentic -.-> r_venture_pathfinder
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_agentic_ai_pentesting,r_audiobook_generator,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_skills_guardrails,r_tars_ai secondary;
+    class r_agentic_ai_pentesting,r_audiobook_generator,r_driftlab,r_langgraph_checkpoints_vs_stores,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_skills_guardrails,r_strix_omlx,r_tars_ai,r_venture_pathfinder secondary;
 ```
 
 ## Pentest
 
-`pentest` — 5 repos (4 primary, 1 secondary).
+`pentest` — 6 repos (5 primary, 1 secondary).
 
 ```mermaid
 graph LR
@@ -145,6 +169,8 @@ graph LR
     s_pentest --> r_nvd_extractor
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_pentest --> r_pentest_regulatory_intel
+    r_strix_omlx("strix-omlx")
+    s_pentest --> r_strix_omlx
     r_strixresearch("Strix Research")
     s_pentest --> r_strixresearch
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
@@ -155,11 +181,13 @@ graph LR
 
 ## Compliance
 
-`compliance` — 8 repos (0 primary, 8 secondary).
+`compliance` — 9 repos (0 primary, 9 secondary).
 
 ```mermaid
 graph LR
     s_compliance(["Compliance"])
+    r_driftlab("DriftLab")
+    s_compliance -.-> r_driftlab
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_compliance -.-> r_genai_regulatory_intel
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
@@ -177,7 +205,7 @@ graph LR
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_compliance -.-> r_pentest_regulatory_intel
     classDef secondary stroke-dasharray: 5 3;
-    class r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
+    class r_driftlab,r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
 ```
 
 ## RAG
@@ -216,7 +244,7 @@ graph LR
 
 ## LangGraph / LangChain
 
-`langgraph` — 19 repos (3 primary, 16 secondary).
+`langgraph` — 22 repos (5 primary, 17 secondary).
 
 ```mermaid
 graph LR
@@ -227,8 +255,12 @@ graph LR
     s_langgraph --> r_audiobook_generator
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     s_langgraph -.-> r_deepagent_azure_cli
+    r_driftlab("DriftLab")
+    s_langgraph -.-> r_driftlab
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_langgraph -.-> r_genai_regulatory_intel
+    r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
+    s_langgraph --> r_langgraph_checkpoints_vs_stores
     r_mlx_distillation_explained("MLX Distillation Explained")
     s_langgraph -.-> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
@@ -259,13 +291,15 @@ graph LR
     s_langgraph -.-> r_tars_ai
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
     s_langgraph --> r_tslit
+    r_venture_pathfinder("Venture Pathfinder")
+    s_langgraph --> r_venture_pathfinder
     classDef secondary stroke-dasharray: 5 3;
-    class r_agent_stack,r_deepagent_azure_cli,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_projectpulse,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
+    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_projectpulse,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
 ```
 
 ## Converter
 
-`converter` — 9 repos (4 primary, 5 secondary).
+`converter` — 10 repos (4 primary, 6 secondary).
 
 ```mermaid
 graph LR
@@ -286,19 +320,23 @@ graph LR
     s_converter --> r_ollama_pdf2markdown
     r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
     s_converter -.-> r_qwen3_vl_python_ocr_script_mlx
+    r_sttbench("STTbench")
+    s_converter -.-> r_sttbench
     r_word_to_markdown_converter("Word-to-Markdown-Converter")
     s_converter --> r_word_to_markdown_converter
     classDef secondary stroke-dasharray: 5 3;
-    class r_animated_gif_creator,r_autogen_mermaid_generator,r_mlx_youtubescribe,r_n8n2langraph,r_qwen3_vl_python_ocr_script_mlx secondary;
+    class r_animated_gif_creator,r_autogen_mermaid_generator,r_mlx_youtubescribe,r_n8n2langraph,r_qwen3_vl_python_ocr_script_mlx,r_sttbench secondary;
 ```
 
 ## CLI / Tooling
 
-`cli` — 11 repos (3 primary, 8 secondary).
+`cli` — 15 repos (3 primary, 12 secondary).
 
 ```mermaid
 graph LR
     s_cli(["CLI / Tooling"])
+    r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
+    s_cli -.-> r_ace_step_1_5_mlx
     r_animated_gif_creator("animated-GIF-Creator")
     s_cli --> r_animated_gif_creator
     r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
@@ -307,6 +345,10 @@ graph LR
     s_cli -.-> r_deepagent_azure_cli
     r_lance_3b_video_bf16("Lance 3B Video BF16 Local")
     s_cli -.-> r_lance_3b_video_bf16
+    r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
+    s_cli -.-> r_longcat_video_avatar_1_5_mlx
+    r_ltx_2_3_mlx("LTX 2.3 MLX")
+    s_cli -.-> r_ltx_2_3_mlx
     r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
     s_cli -.-> r_nemotron_parse_spark
     r_nvd_extractor("NVD-Extractor")
@@ -317,12 +359,14 @@ graph LR
     s_cli --> r_repobundle
     r_stable_audio_3("Stable Audio 3")
     s_cli --> r_stable_audio_3
+    r_sttbench("STTbench")
+    s_cli -.-> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
     s_cli -.-> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_cli -.-> r_supertonic_3_mlx
     classDef secondary stroke-dasharray: 5 3;
-    class r_bonsai_image_ternary_4b_mlx_2bit,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_nemotron_parse_spark,r_nvd_extractor,r_oscal_skills_guardrails,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_ace_step_1_5_mlx,r_bonsai_image_ternary_4b_mlx_2bit,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_longcat_video_avatar_1_5_mlx,r_ltx_2_3_mlx,r_nemotron_parse_spark,r_nvd_extractor,r_oscal_skills_guardrails,r_sttbench,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## Unclassified

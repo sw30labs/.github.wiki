@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 43 | **Articles:** 22 | **Last updated:** 2026-07-04
+**Author:** Nicolas Cravino | **Repos:** 50 | **Articles:** 22 | **Last updated:** 2026-07-09
 
 ---
 
@@ -18,6 +18,7 @@ LLM integrity testing, regulatory intelligence for global pentest compliance, au
 | [agentic-ai-pentesting](https://github.com/sw30labs/agentic-ai-pentesting) | Book companion — two approaches to AI-assisted pentesting (autonomous platform + Burp Suite co-pilot) |
 | [NVD-Extractor](https://github.com/sw30labs/NVD-Extractor) | Extract critical network-attack-vector CVEs from the NVD API, filtered for Linux/Windows/external APIs |
 | [skillspector-trial](https://github.com/sw30labs/skillspector-trial) | Skillspector — single-file offline scanner grading Agent Skills A–F on security + quality (the static evidence stream for oscal-skills-guardrails) |
+| [strix-omlx](https://github.com/sw30labs/strix-omlx) | Points the Strix autonomous pentest agent at a local OMLX MLX server (abliterated MiniMax-M2) — fully local, LiteLLM routing; companion to strixresearch |
 
 **Category page:** [[ai-security-pentesting]]
 
@@ -36,6 +37,7 @@ NIST OSCAL-powered tools for agent guardrails, digital twin compliance, Zero Tru
 | [oscal-cac-playgd](https://github.com/sw30labs/oscal-cac-playgd) | Compliance-as-code CLI — explain OSCAL files, suggest remediation, PR-style diff review |
 | [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel) | RegIntel-AgenticAI — autonomous GenAI regulatory intelligence across 16 global financial jurisdictions (LangGraph 4-agent state machine) |
 | [oscal-skills-guardrails](https://github.com/sw30labs/oscal-skills-guardrails) | OSCAL-as-policy for Agent Skills — dual-evidence admission (static scan + local LLM rubric judge), digest integrity, CI gate, assessment-results audit trail |
+| [driftlab](https://github.com/sw30labs/driftlab) | Runtime compliance observer — diffs a live agent's decision traces against a certified OSCAL baseline, proves drift via sandboxed micro-experiments, emits OSCAL 1.1.2 assessment-results (CA-7) |
 
 **Category page:** [[oscal-compliance]]
 
@@ -54,6 +56,8 @@ Design patterns, orchestration, workflow conversion, coding assistants, and rese
 | [project-pulse-sap](https://github.com/sw30labs/project-pulse-sap) | SAP implementation onboarding — meetings → transcription → LLM wiki → podcast |
 | [AutogenRequirementsAgent](https://github.com/sw30labs/AutogenRequirementsAgent) | Experiment in strict JSON inter-agent messaging with nested GroupChat and local Ollama LLMs |
 | [wiki-vs-rag](https://github.com/sw30labs/wiki-vs-rag) | Four-arm benchmark over the sw30labs wiki — single-shot RAG vs agentic-RAG vs wiki-nav vs QMD; agentic-RAG wins Pareto |
+| [langgraph-checkpoints-vs-stores](https://github.com/sw30labs/langgraph-checkpoints-vs-stores) | Runnable offline reference — thread-scoped checkpoints vs cross-thread stores, real StateGraph/InMemorySaver/InMemoryStore, CI-gated |
+| [venture-pathfinder](https://github.com/sw30labs/venture-pathfinder) | Scans local repos into a Neo4j graph, then LangGraph + a Fabric-style Pattern Engine (local OMLX) surfaces recurring patterns and white-space venture paths |
 
 **Category page:** [[agentic-frameworks]]
 
@@ -65,11 +69,11 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 
 | Repository | Description |
 |---|---|
-| [tars-ai](https://github.com/sw30labs/tars-ai) | TARS from Interstellar as a local voice agent — mlx-lm + mlx-audio Kokoro, zero cloud |
+| [tars-ai](https://github.com/sw30labs/tars-ai) | TARS from Interstellar as a local voice agent — LLM + TTS served by a local OMLX server (OpenAI protocol), zero cloud |
 | [screenlens](https://github.com/sw30labs/screenlens) | Video scene intelligence — hybrid keyframe detection, Qwen3.5-VL captioning, ChromaDB search |
 | [qwenbench-mlx](https://github.com/sw30labs/qwenbench-mlx) | Benchmark suite for Qwen 3.5 family (0.8B→35B) with auto-judge and cost-efficiency scoring |
 | [mlx-distillation-explained](https://github.com/sw30labs/mlx-distillation-explained) | Educational distillation PoC — Claude Sonnet → Llama 3.1 8B via LoRA on Apple Silicon |
-| [local-mlx-responsesAPI-server](https://github.com/sw30labs/local-mlx-responsesAPI-server) | OpenAI/Azure/Anthropic-compatible local inference server with tool calling |
+| [mlx-responses-api-server](https://github.com/sw30labs/mlx-responses-api-server) | OpenAI/Azure/Anthropic-compatible local inference server with tool calling (renamed from local-mlx-responsesAPI-server) |
 | [audiobook_generator](https://github.com/sw30labs/audiobook_generator) | Book → audiobook conversion using Qwen3-TTS + LangGraph with QA verification |
 | [QWEN3-VL-Python-OCR-Script-MLX](https://github.com/sw30labs/QWEN3-VL-Python-OCR-Script-MLX) | Batch image captioning with Qwen3-VL-30B on MLX |
 | [MLX-YouTubeScribe](https://github.com/sw30labs/MLX-YouTubeScribe) | YouTube transcription using local Whisper models with Streamlit UI |
@@ -80,6 +84,10 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | [sulphur-2-base](https://github.com/sw30labs/sulphur-2-base) | Local MLX video generation wrapper for Sulphur 2 via ltx-2-mlx runtime |
 | [supertonic-3-mlx](https://github.com/sw30labs/supertonic-3-mlx) | Local MLX TTS for Supertonic 3 — JSON graph topology + NPZ weights |
 | [dflash-mlx-trial](https://github.com/sw30labs/dflash-mlx-trial) | DFlash × MLX — block-diffusion speculative decoding for Qwen3.6-27B on Apple Silicon (~3.4× faster, identical output) |
+| [STTbench](https://github.com/sw30labs/STTbench) | Benchmarks speech-to-text on cost/speed/accuracy — OpenAI gpt-4o-transcribe vs local MLX Whisper, WER split into sub/del/ins |
+| [ace-step-1.5-mlx](https://github.com/sw30labs/ace-step-1.5-mlx) | Local Apple Silicon text-to-song (with vocals) wrapper for ACE-Step 1.5 |
+| [ltx-2.3-mlx](https://github.com/sw30labs/ltx-2.3-mlx) | Local MLX text/image/audio-to-video for Lightricks LTX 2.3 |
+| [longcat-video-avatar-1.5-mlx](https://github.com/sw30labs/longcat-video-avatar-1.5-mlx) | Local MLX talking-avatar video (portrait + audio + prompt) |
 
 **Category page:** [[local-inference-mlx]]
 
@@ -118,17 +126,17 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 35 repositories, several architectural patterns recur
+Across all 50 repositories, several architectural patterns recur
 (counts from the `stacks:` frontmatter, see [[Sitemap-Stacks]]):
 
-- **LangGraph / LangChain** — dominant orchestration framework (18 repos)
-- **Agentic** — multi-agent orchestration / tool-using agents (14 repos)
-- **Apple MLX** — on-device inference on Apple Silicon (13 repos)
-- **Converter** — file-format conversion, OCR, doc-to-markdown (8 repos)
-- **Compliance** — regulatory frameworks, controls mapping (8 repos)
+- **LangGraph / LangChain** — dominant orchestration framework (21 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (19 repos)
+- **Apple MLX** — on-device inference on Apple Silicon (18 repos)
+- **Converter** — file-format conversion, OCR, doc-to-markdown (10 repos)
+- **Compliance** — regulatory frameworks, controls mapping (9 repos)
 - **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (6 repos)
 - **MCP** — Model Context Protocol servers / tooling (2 repos)
-- **Pentest** — offensive security, red-teaming, vulnerability discovery (4 repos)
+- **Pentest** — offensive security, red-teaming, vulnerability discovery (6 repos)
 - **Pydantic** for data validation (nearly universal)
 - **Typer + Rich** or **Click + Rich** for CLI interfaces
 - **Karpathy LLM Wiki pattern** for knowledge bases (ProjectPulse, this wiki)

@@ -6,7 +6,7 @@ remote_url: https://github.com/sw30labs/screen-lens.git
 primary_language: Python
 framework: LangGraph + mlx-vlm + OpenCLIP + ChromaDB
 ingested: 2026-04-11
-last_commit_date: 2026-04-11
+last_commit_date: 2026-06-27
 category: local-inference-mlx
 stacks: [mlx, langgraph, rag]
 ---
