@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 50 | **Articles:** 22 | **Last updated:** 2026-07-09
+**Author:** Nicolas Cravino | **Repos:** 50 | **Articles:** 22 | **Last updated:** 2026-07-16
 
 ---
 
@@ -37,7 +37,7 @@ NIST OSCAL-powered tools for agent guardrails, digital twin compliance, Zero Tru
 | [oscal-cac-playgd](https://github.com/sw30labs/oscal-cac-playgd) | Compliance-as-code CLI — explain OSCAL files, suggest remediation, PR-style diff review |
 | [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel) | RegIntel-AgenticAI — autonomous GenAI regulatory intelligence across 16 global financial jurisdictions (LangGraph 4-agent state machine) |
 | [oscal-skills-guardrails](https://github.com/sw30labs/oscal-skills-guardrails) | OSCAL-as-policy for Agent Skills — dual-evidence admission (static scan + local LLM rubric judge), digest integrity, CI gate, assessment-results audit trail |
-| [driftlab](https://github.com/sw30labs/driftlab) | Runtime compliance observer — diffs a live agent's decision traces against a certified OSCAL baseline, proves drift via sandboxed micro-experiments, emits OSCAL 1.1.2 assessment-results (CA-7) |
+| [driftlab](https://github.com/sw30labs/driftlab) | Runtime compliance observer — diffs a live agent's decision traces against a certified OSCAL baseline, proves drift via sandboxed micro-experiments, emits OSCAL 1.1.2 assessment-results (CA-7); v2.1 adds DL-8 certified resource budgets |
 
 **Category page:** [[oscal-compliance]]
 
@@ -56,7 +56,7 @@ Design patterns, orchestration, workflow conversion, coding assistants, and rese
 | [project-pulse-sap](https://github.com/sw30labs/project-pulse-sap) | SAP implementation onboarding — meetings → transcription → LLM wiki → podcast |
 | [AutogenRequirementsAgent](https://github.com/sw30labs/AutogenRequirementsAgent) | Experiment in strict JSON inter-agent messaging with nested GroupChat and local Ollama LLMs |
 | [wiki-vs-rag](https://github.com/sw30labs/wiki-vs-rag) | Four-arm benchmark over the sw30labs wiki — single-shot RAG vs agentic-RAG vs wiki-nav vs QMD; agentic-RAG wins Pareto |
-| [langgraph-checkpoints-vs-stores](https://github.com/sw30labs/langgraph-checkpoints-vs-stores) | Runnable offline reference — thread-scoped checkpoints vs cross-thread stores, real StateGraph/InMemorySaver/InMemoryStore, CI-gated |
+| [langgraph-checkpoints-vs-stores](https://github.com/sw30labs/langgraph-checkpoints-vs-stores) | Runnable offline reference — thread-scoped checkpoints vs cross-thread stores, real StateGraph/InMemorySaver/InMemoryStore, CI-gated; production backends (SQLite/Postgres/Redis) + HITL/time-travel chapters |
 | [venture-pathfinder](https://github.com/sw30labs/venture-pathfinder) | Scans local repos into a Neo4j graph, then LangGraph + a Fabric-style Pattern Engine (local OMLX) surfaces recurring patterns and white-space venture paths |
 
 **Category page:** [[agentic-frameworks]]
@@ -70,7 +70,7 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | Repository | Description |
 |---|---|
 | [tars-ai](https://github.com/sw30labs/tars-ai) | TARS from Interstellar as a local voice agent — LLM + TTS served by a local OMLX server (OpenAI protocol), zero cloud |
-| [screenlens](https://github.com/sw30labs/screenlens) | Video scene intelligence — hybrid keyframe detection, Qwen3.5-VL captioning, ChromaDB search |
+| [screenlens](https://github.com/sw30labs/screen-lens) | Video scene intelligence — hybrid keyframe detection, Qwen3.5-VL captioning via local oMLX server, ChromaDB search, code/docs/demo reconstruction |
 | [qwenbench-mlx](https://github.com/sw30labs/qwenbench-mlx) | Benchmark suite for Qwen 3.5 family (0.8B→35B) with auto-judge and cost-efficiency scoring |
 | [mlx-distillation-explained](https://github.com/sw30labs/mlx-distillation-explained) | Educational distillation PoC — Claude Sonnet → Llama 3.1 8B via LoRA on Apple Silicon |
 | [mlx-responses-api-server](https://github.com/sw30labs/mlx-responses-api-server) | OpenAI/Azure/Anthropic-compatible local inference server with tool calling (renamed from local-mlx-responsesAPI-server) |

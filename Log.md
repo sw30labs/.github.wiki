@@ -478,3 +478,27 @@ diff a/Log.md b/Log.md	(rejected hunks)
 - Normalized 3 new stub IDs to drop version dots (tooling `CITATION_RE` excludes `.`, which caused false orphans): `ace-step-1.5-mlx`→`ace-step-1-5-mlx`, `ltx-2.3-mlx`→`ltx-2-3-mlx`, `longcat-video-avatar-1.5-mlx`→`longcat-video-avatar-1-5-mlx` (remote_url/repo_path keep the real dotted repo names)
 - Fixed a pre-existing broken citation: `[^src:asics-dethrone-gpus-llm]` was used in the Local Inference articles list but never defined in Sources — added the missing definition
 - Regenerated both sitemaps; detect_changes now reports 0 orphans, 0 unindexed, clean taxonomy
+
+## 2026-07-16 — wiki-curator update run
+
+**Updated stubs (3):**
+- `driftlab` — v2.1.0: control family DL-1..7 → DL-1..8 (Resource Budget, SC-6/CA-7); new `driftlab.sensor` plane (process meter, multi-currency budget ledger, `BudgetExceeded` breaker) with the two-planes rule (resource telemetry on its own lossy-permitted JSONL stream, never in decision traces); enforcement delegated to platform (cgroup v2 / OMLX gateway quotas); proof engine dogfoods the sensor; Apache-2.0 since v2.0.0 RELEASE 2; tests 92 → 51 post-restructure; last_commit_date → 2026-07-15
+- `screenlens` — architecture rewrite: captioning moved off in-process mlx-vlm onto a local oMLX server via OpenAI-compatible `/v1` (`omlx_client`, Ollama fallback); v0.2 reconstruction pipeline (Classify → Plan → Reconstruct → QA) rebuilds code/docs/demo artifacts; transcribe + OCR modules; idempotent Conda launcher `setup_and_run.sh`; mlx-vlm + huggingface-hub dropped from deps; last_commit_date → 2026-07-13
+- `langgraph-checkpoints-vs-stores` — chapters 2–3 landed same local day as ingest (caught by content diff, not date diff): production persistence (kill-and-resume across PIDs, SQL peek, offline semantic search, backend matrix over memory/SQLite/Postgres/Redis on compose ports 5442/6390) and HITL + time travel; `backend-integration` CI vs real service containers; Apache-2.0
+
+**No-op verifications:**
+- `oscal-skills-guardrails` — 07-05Z commits (initial release, skill-gate CI, ROADMAP) already fully captured in stub
+- `RepoBundle`, `animated-GIF-Creator`, `genai-regulatory-intel`, `qwen-ocr-mlx` — pushed_at vs stub gaps are timezone skew; HEAD local dates match stubs, content verified current
+- `youtube-scribe-mlx` — 0 commits after stub date
+- Articles: 22 sources ↔ 22 pages, all matched via source_file; timeline untouched per stability rule
+
+**Wiki pages updated:**
+- `wiki/oscal-compliance/oscal-compliance.md` — DL-8 certified-resource-budget claim
+- `wiki/local-inference-mlx/local-inference-mlx.md` — ScreenLens claim refreshed to oMLX seam + reconstruction; open question refined (TARS-AI + ScreenLens now share the OMLX pattern)
+- `wiki/agentic-frameworks/agentic-frameworks.md` — chapters 2–3 claim for checkpoints-vs-stores
+- `Home.md` — screenlens repo URL fixed (screenlens → screen-lens), 3 rows refreshed, date bump
+
+**Other:**
+- Fresh-session selective sync: 9 repos re-cloned (4 flagged + 4 borderline + articles); remaining 41 screened via GitHub API pushed_at vs stub dates — no new repos
+- No pages added/removed → Index.md and sitemaps unchanged
+- Known issues carried: project-pulse-sap remote still 404 (private/expected); 23 article pages >90d freshness threshold (static content, expected); 13 article stubs without stacks (informational)

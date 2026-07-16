@@ -3,7 +3,7 @@ id: oscal-compliance
 title: OSCAL & Compliance
 tags: [oscal, nist, security, compliance, langgraph, langchain, zero-trust, digital-twin, rag, faiss]
 created: 2026-04-11
-updated: 2026-07-09
+updated: 2026-07-16
 freshness: fresh
 ---
 
@@ -23,6 +23,7 @@ Eight repositories covering NIST OSCAL-driven compliance automation and GenAI re
 - All five OSCAL repos use LangGraph for agent orchestration and target Python 3.10+. [^src:oscal-agent-guardrails] [^src:oscal-digital-twin-playground] [^src:oscal-zero-trust-lens] [^src:oscal-agent-lab] [^src:oscal-cac-playgd]
 
 - DriftLab is the runtime counterpart to the design-time OSCAL tools: it observes a live agent's decision traces, diffs them against a certified OSCAL baseline, and runs sandboxed micro-experiments to prove behavioral drift with reproduced evidence — emitting a compliance score, a deterministic anomaly ledger, and OSCAL 1.1.2 assessment-results (CA-7). The LLM is advisory-only and never sets a severity or verdict. [^src:driftlab]
+- DriftLab v2.1 certifies resource budgets as control DL-8 (SC-6/CA-7): ceilings for tokens, iterations, CPU and wall-clock are declared in the OSCAL baseline and compiled fail-closed; a stdlib sensor meters running agents onto a separate telemetry plane and the diff engine audits spend-vs-ceiling, while hard enforcement stays with the platform (cgroup v2, OMLX gateway quotas). [^src:driftlab]
 
 ## Open questions
 - Could oscal-agent-guardrails be integrated as a runtime policy layer into the other OSCAL tools?
