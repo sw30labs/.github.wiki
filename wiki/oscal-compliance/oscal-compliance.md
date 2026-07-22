@@ -1,16 +1,16 @@
 ---
 id: oscal-compliance
 title: OSCAL & Compliance
-tags: [oscal, nist, security, compliance, langgraph, langchain, zero-trust, digital-twin, rag, faiss]
+tags: [oscal, nist, security, compliance, langgraph, langchain, zero-trust, digital-twin, rag, faiss, vllm, cuda]
 created: 2026-04-11
-updated: 2026-07-16
+updated: 2026-07-22
 freshness: fresh
 ---
 
 # OSCAL & Compliance
 
 ## Summary
-Eight repositories covering NIST OSCAL-driven compliance automation and GenAI regulatory intelligence. Six explore OSCAL through AI-powered agents — from foundational exploration (oscal-agent-lab) through guardrails, digital twin drift detection, Zero Trust posture analysis, compliance-as-code workflows, and the newest, oscal-skills-guardrails, which carries the OSCAL-as-policy pattern from tools to Agent Skills with CI-gated admission and assessment-results audit trails. genai-regulatory-intel shifts from OSCAL to autonomous GenAI regulatory tracking across 16 global financial jurisdictions via a 4-agent LangGraph state machine. All share a common LangGraph + LangChain foundation.
+Nine repositories covering NIST OSCAL-driven compliance automation and GenAI regulatory intelligence. Six explore OSCAL through AI-powered agents — from foundational exploration (oscal-agent-lab) through guardrails, digital twin drift detection, Zero Trust posture analysis, compliance-as-code workflows, and the newest, oscal-skills-guardrails, which carries the OSCAL-as-policy pattern from tools to Agent Skills with CI-gated admission and assessment-results audit trails. genai-regulatory-intel shifts from OSCAL to autonomous GenAI regulatory tracking across 16 global financial jurisdictions via a 4-agent LangGraph state machine. All share a common LangGraph + LangChain foundation.
 
 ## Key claims
 - oscal-agent-guardrails implements a whitelist pattern where unknown tools are denied by default — the tool is never invoked unless explicitly allowed by the OSCAL policy. [^src:oscal-agent-guardrails]
@@ -24,6 +24,7 @@ Eight repositories covering NIST OSCAL-driven compliance automation and GenAI re
 
 - DriftLab is the runtime counterpart to the design-time OSCAL tools: it observes a live agent's decision traces, diffs them against a certified OSCAL baseline, and runs sandboxed micro-experiments to prove behavioral drift with reproduced evidence — emitting a compliance score, a deterministic anomaly ledger, and OSCAL 1.1.2 assessment-results (CA-7). The LLM is advisory-only and never sets a severity or verdict. [^src:driftlab]
 - DriftLab v2.1 certifies resource budgets as control DL-8 (SC-6/CA-7): ceilings for tokens, iterations, CPU and wall-clock are declared in the OSCAL baseline and compiled fail-closed; a stdlib sensor meters running agents onto a separate telemetry plane and the diff engine audits spend-vs-ceiling, while hard enforcement stays with the platform (cgroup v2, OMLX gateway quotas). [^src:driftlab]
+- DriftLab is now dual-platform: the original repo was renamed `driftlab-mlx` (Apple Silicon / OMLX) and driftlab-dgx ports the same driftlab 2.1.0 package to NVIDIA DGX Spark, retargeting only the optional advisory narrative layer at the host's shared local vLLM stack — the deterministic compliance path is unchanged. [^src:driftlab-dgx]
 
 ## Open questions
 - Could oscal-agent-guardrails be integrated as a runtime policy layer into the other OSCAL tools?
@@ -48,3 +49,4 @@ Eight repositories covering NIST OSCAL-driven compliance automation and GenAI re
 [^src:ai-supply-chain-governance]: raw/ai-supply-chain-governance.stub.md
 [^src:oscal-phantom-compliance]: raw/oscal-phantom-compliance.stub.md
 [^src:driftlab]: raw/driftlab.stub.md
+[^src:driftlab-dgx]: raw/driftlab-dgx.stub.md

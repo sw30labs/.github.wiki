@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 50 | **Articles:** 22 | **Last updated:** 2026-07-16
+**Author:** Nicolas Cravino | **Repos:** 56 | **Articles:** 22 | **Last updated:** 2026-07-22
 
 ---
 
@@ -19,6 +19,8 @@ LLM integrity testing, regulatory intelligence for global pentest compliance, au
 | [NVD-Extractor](https://github.com/sw30labs/NVD-Extractor) | Extract critical network-attack-vector CVEs from the NVD API, filtered for Linux/Windows/external APIs |
 | [skillspector-trial](https://github.com/sw30labs/skillspector-trial) | Skillspector — single-file offline scanner grading Agent Skills A–F on security + quality (the static evidence stream for oscal-skills-guardrails) |
 | [strix-omlx](https://github.com/sw30labs/strix-omlx) | Points the Strix autonomous pentest agent at a local OMLX MLX server (abliterated MiniMax-M2) — fully local, LiteLLM routing; companion to strixresearch |
+| [tslit-dspy-ar](https://github.com/sw30labs/tslit-dspy-ar) | TSLIT v0.2 — DSPy/MIPROv2-compiled integrity analyzer with an autoresearch self-improvement loop ("fighting AI with AI") |
+| [tslit-dspy-dgx](https://github.com/sw30labs/tslit-dspy-dgx) | TSLIT-DSPy on DGX Spark — local vLLM, NVIDIA Nemotron detection brain (non-adversary models only; Qwen/DeepSeek are scan targets) |
 
 **Category page:** [[ai-security-pentesting]]
 
@@ -37,7 +39,8 @@ NIST OSCAL-powered tools for agent guardrails, digital twin compliance, Zero Tru
 | [oscal-cac-playgd](https://github.com/sw30labs/oscal-cac-playgd) | Compliance-as-code CLI — explain OSCAL files, suggest remediation, PR-style diff review |
 | [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel) | RegIntel-AgenticAI — autonomous GenAI regulatory intelligence across 16 global financial jurisdictions (LangGraph 4-agent state machine) |
 | [oscal-skills-guardrails](https://github.com/sw30labs/oscal-skills-guardrails) | OSCAL-as-policy for Agent Skills — dual-evidence admission (static scan + local LLM rubric judge), digest integrity, CI gate, assessment-results audit trail |
-| [driftlab](https://github.com/sw30labs/driftlab) | Runtime compliance observer — diffs a live agent's decision traces against a certified OSCAL baseline, proves drift via sandboxed micro-experiments, emits OSCAL 1.1.2 assessment-results (CA-7); v2.1 adds DL-8 certified resource budgets |
+| [driftlab-mlx](https://github.com/sw30labs/driftlab-mlx) | Runtime compliance observer — diffs a live agent's decision traces against a certified OSCAL baseline, proves drift via sandboxed micro-experiments, emits OSCAL 1.1.2 assessment-results (CA-7); v2.1 adds DL-8 certified resource budgets (renamed from driftlab) |
+| [driftlab-dgx](https://github.com/sw30labs/driftlab-dgx) | DriftLab on NVIDIA DGX Spark — same 2.1.0 core and deterministic compliance path, advisory layer on the host's shared local vLLM stack |
 
 **Category page:** [[oscal-compliance]]
 
@@ -53,7 +56,7 @@ Design patterns, orchestration, workflow conversion, coding assistants, and rese
 | [deepagent-azure-cli](https://github.com/sw30labs/deepagent-azure-cli) | Turnkey coding assistant CLI — Azure OpenAI + LangChain DeepAgents, Textual TUI, HITL |
 | [N8n2langraph](https://github.com/sw30labs/N8n2langraph) | Convert n8n workflow JSON into standalone LangGraph Python scripts |
 | [sst-autoresearch](https://github.com/sw30labs/sst-autoresearch) | Speaker voice dynamics analysis via Karpathy-style autoresearch loop (Takens' embedding, Lyapunov) |
-| [project-pulse-sap](https://github.com/sw30labs/project-pulse-sap) | SAP implementation onboarding — meetings → transcription → LLM wiki → podcast |
+| [ralph-dgx](https://github.com/sw30labs/ralph-dgx) | DeepAgents Code CLI + Ralph goal loop on DGX Spark — install→patch→overlay harness against local vLLM (Qwen3-Coder-Next-FP8) |
 | [AutogenRequirementsAgent](https://github.com/sw30labs/AutogenRequirementsAgent) | Experiment in strict JSON inter-agent messaging with nested GroupChat and local Ollama LLMs |
 | [wiki-vs-rag](https://github.com/sw30labs/wiki-vs-rag) | Four-arm benchmark over the sw30labs wiki — single-shot RAG vs agentic-RAG vs wiki-nav vs QMD; agentic-RAG wins Pareto |
 | [langgraph-checkpoints-vs-stores](https://github.com/sw30labs/langgraph-checkpoints-vs-stores) | Runnable offline reference — thread-scoped checkpoints vs cross-thread stores, real StateGraph/InMemorySaver/InMemoryStore, CI-gated; production backends (SQLite/Postgres/Redis) + HITL/time-travel chapters |
@@ -70,7 +73,7 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | Repository | Description |
 |---|---|
 | [tars-ai](https://github.com/sw30labs/tars-ai) | TARS from Interstellar as a local voice agent — LLM + TTS served by a local OMLX server (OpenAI protocol), zero cloud |
-| [screenlens](https://github.com/sw30labs/screen-lens) | Video scene intelligence — hybrid keyframe detection, Qwen3.5-VL captioning via local oMLX server, ChromaDB search, code/docs/demo reconstruction |
+| [screen-lens-mlx](https://github.com/sw30labs/screen-lens-mlx) | Video scene intelligence — hybrid keyframe detection, Qwen3.5-VL captioning via local oMLX server, ChromaDB search, code/docs/demo reconstruction (renamed from screen-lens; DGX fork below) |
 | [qwenbench-mlx](https://github.com/sw30labs/qwenbench-mlx) | Benchmark suite for Qwen 3.5 family (0.8B→35B) with auto-judge and cost-efficiency scoring |
 | [mlx-distillation-explained](https://github.com/sw30labs/mlx-distillation-explained) | Educational distillation PoC — Claude Sonnet → Llama 3.1 8B via LoRA on Apple Silicon |
 | [mlx-responses-api-server](https://github.com/sw30labs/mlx-responses-api-server) | OpenAI/Azure/Anthropic-compatible local inference server with tool calling (renamed from local-mlx-responsesAPI-server) |
@@ -90,6 +93,19 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | [longcat-video-avatar-1.5-mlx](https://github.com/sw30labs/longcat-video-avatar-1.5-mlx) | Local MLX talking-avatar video (portrait + audio + prompt) |
 
 **Category page:** [[local-inference-mlx]]
+
+---
+
+## Local Inference & DGX Spark
+
+CUDA counterpart to the MLX toolkit — local inference on NVIDIA DGX Spark (GB10, Linux aarch64) via local vLLM and CUDA llama.cpp.
+
+| Repository | Description |
+|---|---|
+| [bonsai-ternary-27b-dgx](https://github.com/sw30labs/bonsai-ternary-27b-dgx) | Ternary Bonsai 27B chat stack — PrismML llama.cpp CUDA fork, llama-server (OpenAI-compatible :8080), Textual TUI with thinking stream |
+| [screen-lens-dgx](https://github.com/sw30labs/screen-lens-dgx) | DGX-only ScreenLens fork — vLLM (Qwen3.6-27B-FP8) captioning, OpenCLIP on CUDA, ChromaDB, Docker compose path |
+
+**Category page:** [[local-inference-dgx]]
 
 ---
 
@@ -126,20 +142,23 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 50 repositories, several architectural patterns recur
-(counts from the `stacks:` frontmatter, see [[Sitemap-Stacks]]):
+Across all 56 repositories, several architectural patterns recur
+(counts from the `stacks:` frontmatter of repo stubs, see [[Sitemap-Stacks]]):
 
-- **LangGraph / LangChain** — dominant orchestration framework (21 repos)
-- **Agentic** — multi-agent orchestration / tool-using agents (19 repos)
+- **LangGraph / LangChain** — dominant orchestration framework (23 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (23 repos)
 - **Apple MLX** — on-device inference on Apple Silicon (18 repos)
+- **CLI / Tooling** — command-line utilities and workflow glue (17 repos)
 - **Converter** — file-format conversion, OCR, doc-to-markdown (10 repos)
-- **Compliance** — regulatory frameworks, controls mapping (9 repos)
-- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (6 repos)
+- **Compliance** — regulatory frameworks, controls mapping (10 repos)
+- **Pentest** — offensive security, red-teaming, vulnerability discovery (8 repos)
+- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (8 repos)
+- **NVIDIA DGX Spark** — CUDA / local vLLM ports of the desk fleet (6 repos)
 - **MCP** — Model Context Protocol servers / tooling (2 repos)
-- **Pentest** — offensive security, red-teaming, vulnerability discovery (6 repos)
 - **Pydantic** for data validation (nearly universal)
 - **Typer + Rich** or **Click + Rich** for CLI interfaces
-- **Karpathy LLM Wiki pattern** for knowledge bases (ProjectPulse, this wiki)
+- **Karpathy LLM Wiki pattern** for knowledge bases (this wiki)
+- **Dual-platform siblings** — Apple Silicon (mlx/oMLX) and DGX Spark (dgx/vLLM) trees of the same product: driftlab, screen-lens, tslit-dspy
 
 ---
 

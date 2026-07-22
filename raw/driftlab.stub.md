@@ -1,8 +1,8 @@
 ---
 id: driftlab
 name: DriftLab
-repo_path: ~/Documents/sw30labs/repos/driftlab
-remote_url: https://github.com/sw30labs/driftlab.git
+repo_path: ~/Documents/sw30labs/repos/driftlab-mlx
+remote_url: https://github.com/sw30labs/driftlab-mlx.git
 primary_language: Python
 framework: LangGraph + FastAPI
 category: oscal-compliance
@@ -23,10 +23,11 @@ Local-first, deterministic compliance path; the LLM is optional and advisory-onl
 langgraph, pydantic + pydantic-settings, networkx, sqlalchemy, fastapi, uvicorn, jinja2, typer, rich, pyyaml. Optional `[llm]` and `[test]` extras. 51 offline tests post-v2 restructure (unit, integration, determinism, sandbox-safety, sensor + DL-8), no LLM required.
 
 ## CI/CD
-Apache-2.0 since the v2.0.0 public release (RELEASE 2, supersedes v0.1); current v2.1.0. Docs grew ADR-001 (resource budgets), ROADMAP, RUNBOOK, CERTIFICATION-GUIDE. No CI workflows in-repo. `uv sync`; `driftlab demo` / `driftlab dashboard` (port 8321); pytest.
+Apache-2.0 since the v2.0.0 public release (RELEASE 2, supersedes v0.1); current v2.1.0. Docs grew ADR-001 (resource budgets), ROADMAP, RUNBOOK, CERTIFICATION-GUIDE. No CI workflows in-repo. `uv sync`; `driftlab demo` / `driftlab dashboard` (port 8321); pytest. Renamed on GitHub to `driftlab-mlx` (July 2026) when the DGX Spark port `driftlab-dgx` split off; this stub keeps the stable id `driftlab`.
 
 ## Entities and topics
 - [[oscal-digital-twin-playground]] — shares the intended-vs-actual OSCAL drift idea, at design/config time rather than runtime
 - [[oscal-agent-guardrails]] — design-time OSCAL policy vs DriftLab's runtime observation
 - [[oscal-skills-guardrails]] — OSCAL-as-policy for admission; DriftLab is the runtime counterpart
+- [[driftlab-dgx]] — NVIDIA DGX Spark port sharing the same driftlab 2.1.0 core, advisory layer on shared vLLM
 - Tags: [oscal, compliance, langgraph, python, zero-trust, digital-twin, fastapi]

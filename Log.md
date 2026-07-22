@@ -502,3 +502,43 @@ diff a/Log.md b/Log.md	(rejected hunks)
 - Fresh-session selective sync: 9 repos re-cloned (4 flagged + 4 borderline + articles); remaining 41 screened via GitHub API pushed_at vs stub dates — no new repos
 - No pages added/removed → Index.md and sitemaps unchanged
 - Known issues carried: project-pulse-sap remote still 404 (private/expected); 23 article pages >90d freshness threshold (static content, expected); 13 article stubs without stacks (informational)
+
+## 2026-07-22 — wiki-curator update run
+
+**Taxonomy changes (user-approved):**
+- New category `local-inference-dgx` (Local Inference & DGX Spark) — 6th category, dir `wiki/local-inference-dgx/`
+- New stack `dgx` (NVIDIA DGX Spark — GB10 / CUDA / local vLLM)
+- Tag whitelist += `cuda`, `vllm`, `dspy`
+
+**Stubs created (6):**
+- `bonsai-ternary-27b-dgx` (local-inference-dgx) — Ternary Bonsai 27B chat stack: PrismML llama.cpp CUDA fork + llama-server :8080 + Textual TUI; shared HF cache convention
+- `screen-lens-dgx` (local-inference-dgx) — DGX-only ScreenLens fork: vLLM Qwen3.6-27B-FP8 captioning, OpenCLIP on CUDA, ChromaDB, compose.dgx-spark.yaml
+- `driftlab-dgx` (oscal-compliance) — DriftLab 2.1.0 on DGX Spark; advisory layer retargeted OMLX → shared local vLLM
+- `ralph-dgx` (agentic-frameworks) — DeepAgents Code CLI + Ralph goal loop against local vLLM (Qwen3-Coder-Next-FP8); install→patch→overlay harness
+- `tslit-dspy-ar` (ai-security) — TSLIT v0.2: DSPy/MIPROv2-compiled analyzer + autoresearch loop, replaces the v0.1 LangGraph analyzer
+- `tslit-dspy-dgx` (ai-security) — DGX port; detector-provenance policy (Nemotron brain via vLLM; adversary-origin weights are scan targets only)
+
+**Renames handled (2):**
+- `driftlab` — GitHub repo now `driftlab-mlx` (same HEAD verified via ls-remote); stub id kept, remote_url/repo_path updated, cross-ref to driftlab-dgx
+- `screenlens` — GitHub repo now `screen-lens-mlx` (same verification); stub id kept, cross-ref to screen-lens-dgx; no content changes beyond the rename in either repo
+
+**Deletions (user-approved):**
+- `projectpulse` stub deleted; rows/claims/footnote removed from Index.md, Home.md, agentic-frameworks.md (repo private/gone since April; user opted to purge this run instead of carrying the stub)
+
+**Stub touch-ups:**
+- `nemotron-parse-spark` — stacks += dgx (targets DGX Spark; predates the stack)
+
+**Wiki pages:**
+- NEW `wiki/local-inference-dgx/local-inference-dgx.md` — overview, 4 claims, dual-platform open questions
+- `oscal-compliance.md` — 8→9 repos; dual-platform DriftLab claim
+- `agentic-frameworks.md` — ProjectPulse out, RalphDGX in (still 9 repos); stale ProjectPulse open question removed
+- `ai-security-pentesting.md` — TSLIT-DSPy generation note in summary + 2 claims + 1 open question
+- `local-inference-mlx.md` — ScreenLens rename/dual-platform claim; Related += local-inference-dgx
+- `Home.md` — 50→56 repos; new DGX section; renamed repo links; stack counts refreshed (langgraph 23, agentic 23, mlx 18, cli 17, dgx 6, …); dual-platform pattern noted
+
+**Other:**
+- Index.md: +7 rows (6 new stubs + local-inference-dgx page, new category section), −1 (projectpulse)
+- Sitemap.md + Sitemap-Stacks.md regenerated (both views; new category + dgx stack diagrams)
+- Articles: 22 sources ↔ 22 pages matched via source_file; no new articles since 2026-04-11; timeline untouched per stability rule
+- Run environment: cloud session — fresh depth-1 clones from GitHub; org repo list via web listing (API org endpoint blocked in sandbox); renames verified by comparing ls-remote HEAD SHAs
+- Known issues carried: 23 article pages >90d freshness threshold (static content, expected); 13 article stubs without stacks (informational)

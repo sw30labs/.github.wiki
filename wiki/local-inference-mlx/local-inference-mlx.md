@@ -3,7 +3,7 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-07-16
+updated: 2026-07-22
 freshness: fresh
 ---
 
@@ -16,6 +16,7 @@ Nineteen repositories forming a comprehensive local AI toolkit. The majority tar
 - MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
 - TARS-AI runs a complete conversational AI (LLM + TTS) locally, with both models served by a local OMLX server over the OpenAI protocol (`/v1/chat/completions` + `/v1/audio/speech`, Qwen3-TTS Voice Design) and configurable personality sliders; the July 2026 refactor moved it off in-process mlx-lm/mlx-audio. [^src:tars-ai]
 - ScreenLens uses hybrid keyframe detection (SSIM + pHash + HSV) to only capture distinct frames, captions them with Qwen3.5-VL served by a local oMLX server (OpenAI-compatible `/v1`, Ollama fallback), and stores CLIP embeddings in ChromaDB for semantic video search; since v0.2 it also reconstructs code/docs/demo artifacts from recordings via oMLX agents. [^src:screenlens]
+- ScreenLens is now the Apple half of a dual-platform pair: the repo was renamed `screen-lens-mlx` and a DGX-only fork (screen-lens-dgx, always vLLM + CUDA) split off in July 2026. [^src:screenlens]
 - QwenBench MLX benchmarks 6 Qwen 3.5 model sizes (0.8B → 35B) with auto-judge scoring, cost-efficiency ranking, and crash-resilient incremental saves. [^src:qwenbench-mlx]
 - DFlash × MLX points DFlash block-diffusion speculative decoding at Qwen3.6-27B-bf16 on Apple Silicon, measuring ≈3.37× throughput (12.6 → 42.3 tok/s on an M3 Ultra) with output byte-for-byte identical to plain decoding — the drafter lands a mean 7.33 tokens per verify step, and the gains grow with target size. [^src:dflash-mlx-trial]
 - MLX Distillation Explained demonstrates a 5-step educational distillation pipeline from Claude Sonnet (teacher) to Llama 3.1 8B (student) via LoRA, orchestrated by LangGraph with verification gates. [^src:mlx-distillation-explained]
@@ -43,6 +44,7 @@ Nineteen repositories forming a comprehensive local AI toolkit. The majority tar
 - [[agentic-frameworks]] (DeepAgent Azure CLI uses MLX server as backend, SST-AutoResearch uses MLX)
 - [[ai-security-pentesting]] (TSLIT uses llama.cpp for local inference)
 - [[developer-tools]] (GitNexus Fleet complements local tooling)
+- [[local-inference-dgx]] (the CUDA half: screen-lens-dgx forks ScreenLens; Ternary Bonsai 27B chat is the DGX cousin of Bonsai Image)
 
 ## Articles
 - [[timeline|Will ASICs Dethrone GPUs for LLM Inference?]] — 2024-07-12. [^src:asics-dethrone-gpus-llm]

@@ -31,6 +31,11 @@ categories:
     dir: wiki/local-inference-mlx/
     desc: On-device inference, Apple MLX, model distillation, local serving.
 
+  - id: local-inference-dgx
+    name: Local Inference & DGX Spark
+    dir: wiki/local-inference-dgx/
+    desc: On-device inference on NVIDIA DGX Spark (GB10 / CUDA) — vLLM serving, CUDA llama.cpp stacks.
+
   - id: developer-tools
     name: Developer Tools
     dir: wiki/developer-tools/
@@ -76,13 +81,17 @@ stacks:
   - id: cli
     name: CLI / Tooling
     desc: Command-line utilities and developer workflow glue.
+
+  - id: dgx
+    name: NVIDIA DGX Spark
+    desc: Runs on or targets NVIDIA DGX Spark (GB10 / CUDA / local vLLM).
 ```
 
 ## Tag whitelist
 
 All content must be tagged with one or more of these controlled tags:
 
-`python`, `langgraph`, `langchain`, `mlx`, `apple-silicon`, `oscal`, `nist`, `security`, `compliance`, `pentesting`, `llm`, `local-inference`, `azure`, `openai`, `tts`, `stt`, `chromadb`, `faiss`, `pydantic`, `fastapi`, `streamlit`, `cli`, `docker`, `mcp`, `zero-trust`, `digital-twin`, `rag`, `lora`, `distillation`, `audio`, `video`, `ocr`, `benchmark`, `qwen`
+`python`, `langgraph`, `langchain`, `mlx`, `apple-silicon`, `oscal`, `nist`, `security`, `compliance`, `pentesting`, `llm`, `local-inference`, `azure`, `openai`, `tts`, `stt`, `chromadb`, `faiss`, `pydantic`, `fastapi`, `streamlit`, `cli`, `docker`, `mcp`, `zero-trust`, `digital-twin`, `rag`, `lora`, `distillation`, `audio`, `video`, `ocr`, `benchmark`, `qwen`, `cuda`, `vllm`, `dspy`
 
 ## Voice
 
@@ -115,6 +124,7 @@ wiki-repo/
 │   ├── oscal-compliance/
 │   ├── agentic-frameworks/
 │   ├── local-inference-mlx/
+│   ├── local-inference-dgx/
 │   ├── developer-tools/
 │   └── articles/      # Published article summaries + timeline
 ```

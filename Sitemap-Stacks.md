@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-07-09
+updated: 2026-07-22
 freshness: fresh
 ---
 
@@ -23,14 +23,15 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| LangGraph / LangChain | 22 |
-| Agentic | 20 |
+| Agentic | 23 |
+| LangGraph / LangChain | 23 |
 | Apple MLX | 18 |
-| CLI / Tooling | 15 |
+| CLI / Tooling | 17 |
+| Compliance | 10 |
 | Converter | 10 |
-| Compliance | 9 |
-| OSCAL | 7 |
-| Pentest | 6 |
+| OSCAL | 8 |
+| Pentest | 8 |
+| NVIDIA DGX Spark | 6 |
 | RAG | 4 |
 | MCP | 2 |
 | _Unclassified_ | 1 |
@@ -84,13 +85,15 @@ graph LR
 
 ## OSCAL
 
-`oscal` — 7 repos (7 primary, 0 secondary).
+`oscal` — 8 repos (8 primary, 0 secondary).
 
 ```mermaid
 graph LR
     s_oscal(["OSCAL"])
     r_driftlab("DriftLab")
     s_oscal --> r_driftlab
+    r_driftlab_dgx("DriftLab DGX")
+    s_oscal --> r_driftlab_dgx
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
     s_oscal --> r_oscal_agent_guardrails
     r_oscal_agent_lab("OSCAL Agent Lab")
@@ -107,7 +110,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 20 repos (10 primary, 10 secondary).
+`agentic` — 23 repos (10 primary, 13 secondary).
 
 ```mermaid
 graph LR
@@ -128,6 +131,8 @@ graph LR
     s_agentic --> r_deepagent_azure_cli
     r_driftlab("DriftLab")
     s_agentic -.-> r_driftlab
+    r_driftlab_dgx("DriftLab DGX")
+    s_agentic -.-> r_driftlab_dgx
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_agentic --> r_genai_regulatory_intel
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
@@ -138,8 +143,8 @@ graph LR
     s_agentic -.-> r_oscal_agent_lab
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
     s_agentic -.-> r_oscal_skills_guardrails
-    r_projectpulse("ProjectPulse")
-    s_agentic --> r_projectpulse
+    r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
+    s_agentic --> r_ralph_dgx
     r_skillspector_trial("Skillspector")
     s_agentic --> r_skillspector_trial
     r_sst_autoresearch("SST-AutoResearch")
@@ -148,17 +153,21 @@ graph LR
     s_agentic -.-> r_strix_omlx
     r_tars_ai("TARS-AI")
     s_agentic -.-> r_tars_ai
+    r_tslit_dspy_ar("TSLIT-DSPy (AutoResearch)")
+    s_agentic -.-> r_tslit_dspy_ar
+    r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
+    s_agentic -.-> r_tslit_dspy_dgx
     r_venture_pathfinder("Venture Pathfinder")
     s_agentic -.-> r_venture_pathfinder
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_agentic_ai_pentesting,r_audiobook_generator,r_driftlab,r_langgraph_checkpoints_vs_stores,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_skills_guardrails,r_strix_omlx,r_tars_ai,r_venture_pathfinder secondary;
+    class r_agentic_ai_pentesting,r_audiobook_generator,r_driftlab,r_driftlab_dgx,r_langgraph_checkpoints_vs_stores,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_skills_guardrails,r_strix_omlx,r_tars_ai,r_tslit_dspy_ar,r_tslit_dspy_dgx,r_venture_pathfinder secondary;
 ```
 
 ## Pentest
 
-`pentest` — 6 repos (5 primary, 1 secondary).
+`pentest` — 8 repos (7 primary, 1 secondary).
 
 ```mermaid
 graph LR
@@ -175,19 +184,25 @@ graph LR
     s_pentest --> r_strixresearch
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
     s_pentest -.-> r_tslit
+    r_tslit_dspy_ar("TSLIT-DSPy (AutoResearch)")
+    s_pentest --> r_tslit_dspy_ar
+    r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
+    s_pentest --> r_tslit_dspy_dgx
     classDef secondary stroke-dasharray: 5 3;
     class r_tslit secondary;
 ```
 
 ## Compliance
 
-`compliance` — 9 repos (0 primary, 9 secondary).
+`compliance` — 10 repos (0 primary, 10 secondary).
 
 ```mermaid
 graph LR
     s_compliance(["Compliance"])
     r_driftlab("DriftLab")
     s_compliance -.-> r_driftlab
+    r_driftlab_dgx("DriftLab DGX")
+    s_compliance -.-> r_driftlab_dgx
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_compliance -.-> r_genai_regulatory_intel
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
@@ -205,7 +220,7 @@ graph LR
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_compliance -.-> r_pentest_regulatory_intel
     classDef secondary stroke-dasharray: 5 3;
-    class r_driftlab,r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
+    class r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel secondary;
 ```
 
 ## RAG
@@ -217,14 +232,14 @@ graph LR
     s_rag(["RAG"])
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_rag -.-> r_genai_regulatory_intel
-    r_projectpulse("ProjectPulse")
-    s_rag -.-> r_projectpulse
+    r_screen_lens_dgx("ScreenLens-DGX")
+    s_rag -.-> r_screen_lens_dgx
     r_screenlens("ScreenLens")
     s_rag -.-> r_screenlens
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_rag -.-> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_genai_regulatory_intel,r_projectpulse,r_screenlens,r_wiki_vs_rag secondary;
+    class r_genai_regulatory_intel,r_screen_lens_dgx,r_screenlens,r_wiki_vs_rag secondary;
 ```
 
 ## MCP
@@ -244,7 +259,7 @@ graph LR
 
 ## LangGraph / LangChain
 
-`langgraph` — 22 repos (5 primary, 17 secondary).
+`langgraph` — 23 repos (5 primary, 18 secondary).
 
 ```mermaid
 graph LR
@@ -257,6 +272,8 @@ graph LR
     s_langgraph -.-> r_deepagent_azure_cli
     r_driftlab("DriftLab")
     s_langgraph -.-> r_driftlab
+    r_driftlab_dgx("DriftLab DGX")
+    s_langgraph -.-> r_driftlab_dgx
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_langgraph -.-> r_genai_regulatory_intel
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
@@ -281,8 +298,8 @@ graph LR
     s_langgraph -.-> r_oscal_zero_trust_lens
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_langgraph -.-> r_pentest_regulatory_intel
-    r_projectpulse("ProjectPulse")
-    s_langgraph -.-> r_projectpulse
+    r_screen_lens_dgx("ScreenLens-DGX")
+    s_langgraph -.-> r_screen_lens_dgx
     r_screenlens("ScreenLens")
     s_langgraph -.-> r_screenlens
     r_sst_autoresearch("SST-AutoResearch")
@@ -294,7 +311,7 @@ graph LR
     r_venture_pathfinder("Venture Pathfinder")
     s_langgraph --> r_venture_pathfinder
     classDef secondary stroke-dasharray: 5 3;
-    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_projectpulse,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
+    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_screen_lens_dgx,r_screenlens,r_sst_autoresearch,r_tars_ai secondary;
 ```
 
 ## Converter
@@ -330,7 +347,7 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 15 repos (3 primary, 12 secondary).
+`cli` — 17 repos (3 primary, 14 secondary).
 
 ```mermaid
 graph LR
@@ -341,6 +358,8 @@ graph LR
     s_cli --> r_animated_gif_creator
     r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
     s_cli -.-> r_bonsai_image_ternary_4b_mlx_2bit
+    r_bonsai_ternary_27b_dgx("Ternary Bonsai 27B on DGX Spark")
+    s_cli -.-> r_bonsai_ternary_27b_dgx
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     s_cli -.-> r_deepagent_azure_cli
     r_lance_3b_video_bf16("Lance 3B Video BF16 Local")
@@ -355,6 +374,8 @@ graph LR
     s_cli -.-> r_nvd_extractor
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
     s_cli -.-> r_oscal_skills_guardrails
+    r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
+    s_cli -.-> r_ralph_dgx
     r_repobundle("RepoBundle")
     s_cli --> r_repobundle
     r_stable_audio_3("Stable Audio 3")
@@ -366,7 +387,30 @@ graph LR
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_cli -.-> r_supertonic_3_mlx
     classDef secondary stroke-dasharray: 5 3;
-    class r_ace_step_1_5_mlx,r_bonsai_image_ternary_4b_mlx_2bit,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_longcat_video_avatar_1_5_mlx,r_ltx_2_3_mlx,r_nemotron_parse_spark,r_nvd_extractor,r_oscal_skills_guardrails,r_sttbench,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_ace_step_1_5_mlx,r_bonsai_image_ternary_4b_mlx_2bit,r_bonsai_ternary_27b_dgx,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_longcat_video_avatar_1_5_mlx,r_ltx_2_3_mlx,r_nemotron_parse_spark,r_nvd_extractor,r_oscal_skills_guardrails,r_ralph_dgx,r_sttbench,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+```
+
+## NVIDIA DGX Spark
+
+`dgx` — 6 repos (2 primary, 4 secondary).
+
+```mermaid
+graph LR
+    s_dgx(["NVIDIA DGX Spark"])
+    r_bonsai_ternary_27b_dgx("Ternary Bonsai 27B on DGX Spark")
+    s_dgx --> r_bonsai_ternary_27b_dgx
+    r_driftlab_dgx("DriftLab DGX")
+    s_dgx -.-> r_driftlab_dgx
+    r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
+    s_dgx -.-> r_nemotron_parse_spark
+    r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
+    s_dgx -.-> r_ralph_dgx
+    r_screen_lens_dgx("ScreenLens-DGX")
+    s_dgx --> r_screen_lens_dgx
+    r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
+    s_dgx -.-> r_tslit_dspy_dgx
+    classDef secondary stroke-dasharray: 5 3;
+    class r_driftlab_dgx,r_nemotron_parse_spark,r_ralph_dgx,r_tslit_dspy_dgx secondary;
 ```
 
 ## Unclassified

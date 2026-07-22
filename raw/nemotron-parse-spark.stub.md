@@ -6,7 +6,7 @@ remote_url: https://github.com/sw30labs/nemotron-parse-spark.git
 primary_language: Python
 framework: transformers + vLLM (NVIDIA Nemotron Parse v1.2)
 category: developer-tools
-stacks: [converter, cli]
+stacks: [converter, cli, dgx]
 ingested: 2026-04-22
 last_commit_date: 2026-04-21
 ---

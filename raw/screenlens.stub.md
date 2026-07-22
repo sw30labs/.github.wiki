@@ -1,8 +1,8 @@
 ---
 id: screenlens
 name: ScreenLens
-repo_path: ~/Documents/sw30labs/repos/screen-lens
-remote_url: https://github.com/sw30labs/screen-lens.git
+repo_path: ~/Documents/sw30labs/repos/screen-lens-mlx
+remote_url: https://github.com/sw30labs/screen-lens-mlx.git
 primary_language: Python
 framework: LangGraph + oMLX (OpenAI-compatible) + OpenCLIP + ChromaDB
 ingested: 2026-04-11
@@ -14,7 +14,7 @@ stacks: [mlx, langgraph, rag]
 # ScreenLens
 
 ## Purpose
-Local video scene intelligence for Apple Silicon (inspired by NVIDIA VSS, rebuilt from scratch). Processes screen recordings through a LangGraph-orchestrated pipeline: smart keyframe extraction, Qwen3.5-VL captioning via a local oMLX server, CLIP embedding, ChromaDB vector search, and LLM summarization — no cloud dependencies. v0.2 adds a reconstruction pipeline that classifies recordings (code / docs / PDF / GUI demo) and rebuilds source, docs, and demo artifacts from what was on screen.
+Local video scene intelligence for Apple Silicon (inspired by NVIDIA VSS, rebuilt from scratch). Processes screen recordings through a LangGraph-orchestrated pipeline: smart keyframe extraction, Qwen3.5-VL captioning via a local oMLX server, CLIP embedding, ChromaDB vector search, and LLM summarization — no cloud dependencies. v0.2 adds a reconstruction pipeline that classifies recordings (code / docs / PDF / GUI demo) and rebuilds source, docs, and demo artifacts from what was on screen. Renamed on GitHub to `screen-lens-mlx` (July 2026) when the CUDA-only fork `screen-lens-dgx` split off; this stub keeps the stable id `screenlens`.
 
 ## Architecture
 LangGraph StateGraph pipeline: Ingest → Caption → Embed → Classify → Plan → Reconstruct → QA (reflection, retry when incomplete) → Save. Search path: query → semantic search → summarize.
@@ -41,3 +41,4 @@ python, langgraph, mlx, apple-silicon, local-inference, chromadb, video, ocr
 ## Cross-references
 - [[qwen3-vl-python-ocr-script-mlx]] — shared Qwen3 VL models
 - [[tars-ai]] — sibling consumer of a local OMLX server over the OpenAI protocol
+- [[screen-lens-dgx]] — DGX-only fork (vLLM + CUDA, concurrency 2), no oMLX path

@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-07-09
+updated: 2026-07-22
 freshness: fresh
 ---
 
@@ -21,14 +21,16 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>7 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>9 repos · 12 articles"]
     root --> cat_ai_security
-    cat_oscal_compliance["OSCAL & Compliance<br/>8 repos · 1 articles"]
+    cat_oscal_compliance["OSCAL & Compliance<br/>9 repos · 1 articles"]
     root --> cat_oscal_compliance
     cat_agentic_frameworks["Agentic Frameworks<br/>9 repos · 4 articles"]
     root --> cat_agentic_frameworks
     cat_local_inference_mlx["Local Inference & MLX<br/>19 repos · 5 articles"]
     root --> cat_local_inference_mlx
+    cat_local_inference_dgx["Local Inference & DGX Spark<br/>2 repos · 0 articles"]
+    root --> cat_local_inference_dgx
     cat_developer_tools["Developer Tools<br/>9 repos · 0 articles"]
     root --> cat_developer_tools
     idx[/Index/]
@@ -44,7 +46,7 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 7 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 9 repos, 12 articles.
 
 ```mermaid
 graph LR
@@ -63,6 +65,10 @@ graph LR
     p_ai_security --> r_strixresearch
     r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
     p_ai_security --> r_tslit
+    r_tslit_dspy_ar("TSLIT-DSPy (AutoResearch)")
+    p_ai_security --> r_tslit_dspy_ar
+    r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
+    p_ai_security --> r_tslit_dspy_dgx
     a_agentic_pentesting_layer7[/"Agentic AI Pentesting for Layer 7: …"/]
     p_ai_security -.-> a_agentic_pentesting_layer7
     a_ai_agent_security_governance[/"AI Agent Security Governance: From …"/]
@@ -91,13 +97,15 @@ graph LR
 
 ## OSCAL & Compliance
 
-Category page: [[oscal-compliance]] — 8 repos, 1 articles.
+Category page: [[oscal-compliance]] — 9 repos, 1 articles.
 
 ```mermaid
 graph LR
     p_oscal_compliance["OSCAL & Compliance"]
     r_driftlab("DriftLab")
     p_oscal_compliance --> r_driftlab
+    r_driftlab_dgx("DriftLab DGX")
+    p_oscal_compliance --> r_driftlab_dgx
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     p_oscal_compliance --> r_genai_regulatory_intel
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
@@ -133,8 +141,8 @@ graph LR
     p_agentic_frameworks --> r_langgraph_checkpoints_vs_stores
     r_n8n2langraph("N8n2LangGraph Converter")
     p_agentic_frameworks --> r_n8n2langraph
-    r_projectpulse("ProjectPulse")
-    p_agentic_frameworks --> r_projectpulse
+    r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
+    p_agentic_frameworks --> r_ralph_dgx
     r_sst_autoresearch("SST-AutoResearch")
     p_agentic_frameworks --> r_sst_autoresearch
     r_venture_pathfinder("Venture Pathfinder")
@@ -206,6 +214,19 @@ graph LR
     p_local_inference_mlx -.-> a_custom_silicon_gpt_story
     a_transforming_crypto_mining_hardware[/"Transforming Obsolete Crypto Mining…"/]
     p_local_inference_mlx -.-> a_transforming_crypto_mining_hardware
+```
+
+## Local Inference & DGX Spark
+
+Category page: [[local-inference-dgx]] — 2 repos, 0 articles.
+
+```mermaid
+graph LR
+    p_local_inference_dgx["Local Inference & DGX Spark"]
+    r_bonsai_ternary_27b_dgx("Ternary Bonsai 27B on DGX Spark")
+    p_local_inference_dgx --> r_bonsai_ternary_27b_dgx
+    r_screen_lens_dgx("ScreenLens-DGX")
+    p_local_inference_dgx --> r_screen_lens_dgx
 ```
 
 ## Developer Tools
