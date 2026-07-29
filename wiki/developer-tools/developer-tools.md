@@ -3,7 +3,7 @@ id: developer-tools
 title: Developer Tools
 tags: [python, cli, mcp, ocr, llm, openai, benchmark]
 created: 2026-04-11
-updated: 2026-05-29
+updated: 2026-07-29
 freshness: fresh
 ---
 
@@ -37,6 +37,8 @@ The Developer Tools category spans 8 repositories covering code intelligence (Gi
 - [[agentic-frameworks]] (AutoGen tools share agent orchestration patterns; potential integration with DeepAgent Azure CLI)
 
 ## Articles
+- [[gpt-5-5-voice-carplay-interface|GPT-5.5 Voice on iOS and CarPlay: A Real Interface Breakthrough]] — 2026-07-29.
+  *Sometimes the breakthrough is the interface finally fitting the human.* [^src:articles-published §gpt-5-5-voice-carplay-interface]
 - [[timeline|Navigating the AI Coding Boom: Why Zero Trust Still Rules]] — 2025-03-25. [^src:zero-trust-ai-coding-boom]
 
 ## Sources
@@ -49,3 +51,4 @@ The Developer Tools category spans 8 repositories covering code intelligence (Gi
 [^src:animated-gif-creator]: raw/animated-gif-creator.stub.md
 [^src:nemotron-parse-spark]: raw/nemotron-parse-spark.stub.md
 [^src:zero-trust-ai-coding-boom]: raw/zero-trust-ai-coding-boom.stub.md
+[^src:articles-published]: raw/articles-published.stub.md

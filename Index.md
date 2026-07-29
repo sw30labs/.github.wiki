@@ -31,6 +31,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | oscal-skills-guardrails | raw/oscal-skills-guardrails.stub.md | stub |
 | driftlab | raw/driftlab.stub.md | stub |
 | driftlab-dgx | raw/driftlab-dgx.stub.md | stub |
+| oscal-presence-gate | raw/oscal-presence-gate.stub.md | stub |
 
 ## Agentic Frameworks
 
@@ -122,4 +123,16 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[understanding-ai-agent-security-two-analogies-that]] | wiki/articles/understanding-ai-agent-security-two-analogies-that.md | article |
 | [[why-the-best-ai-youll-ever-have]] | wiki/articles/why-the-best-ai-youll-ever-have.md | article |
 | [[why-your-agentic-ai-pipeline-might-not]] | wiki/articles/why-your-agentic-ai-pipeline-might-not.md | article |
+| [[agent-skills-new-supply-chain]] | wiki/articles/agent-skills-new-supply-chain.md | article |
+| [[anthropic-managed-agents-sovereign-skills]] | wiki/articles/anthropic-managed-agents-sovereign-skills.md | article |
+| [[cowork-routines-managed-agents]] | wiki/articles/cowork-routines-managed-agents.md | article |
+| [[gpt-5-5-voice-carplay-interface]] | wiki/articles/gpt-5-5-voice-carplay-interface.md | article |
+| [[historical-anomaly-open-frontier]] | wiki/articles/historical-anomaly-open-frontier.md | article |
+| [[kimi-k3-best-and-safe-enough]] | wiki/articles/kimi-k3-best-and-safe-enough.md | article |
+| [[oauth-agent-identity-presence-gap]] | wiki/articles/oauth-agent-identity-presence-gap.md | article |
+| [[ralph-autoresearch-rubrics-difference]] | wiki/articles/ralph-autoresearch-rubrics-difference.md | article |
+| [[regintel-pentest-regulation-agent]] | wiki/articles/regintel-pentest-regulation-agent.md | article |
+| [[skip-the-victory-lap]] | wiki/articles/skip-the-victory-lap.md | article |
+| [[the-human-agent-orchestrator]] | wiki/articles/the-human-agent-orchestrator.md | article |
+| [[wiki-vs-rag-qmd-followup]] | wiki/articles/wiki-vs-rag-qmd-followup.md | article |
 | articles-published | raw/articles-published.stub.md | stub |

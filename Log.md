@@ -542,3 +542,34 @@ diff a/Log.md b/Log.md	(rejected hunks)
 - Articles: 22 sources ↔ 22 pages matched via source_file; no new articles since 2026-04-11; timeline untouched per stability rule
 - Run environment: cloud session — fresh depth-1 clones from GitHub; org repo list via web listing (API org endpoint blocked in sandbox); renames verified by comparing ls-remote HEAD SHAs
 - Known issues carried: 23 article pages >90d freshness threshold (static content, expected); 13 article stubs without stacks (informational)
+
+## 2026-07-29 — wiki-curator update run
+
+**Stubs created (1):**
+- `oscal-presence-gate` (oscal-compliance; stacks oscal, compliance, agentic, langgraph, cli) — OSCAL as the policy brain for WHERE: presence verifier ahead of the policy enforcer for delegated agent traffic (EO 14117 / DOJ DSP / CISA); unknown presence fails closed; unofficial OSCAL encoding of the CISA Security Requirements (20 controls) + 5-control PRES overlay; evidence as assessment-results with custody records; vendored NIST v1.1.3 schemas; 18 tests incl. Shanghai scenario. Category auto-suggested from content (sibling of oscal-skills-guardrails) — flagged for user confirmation in the run summary.
+
+**Stubs refreshed (2):**
+- `driftlab-dgx` — last_commit_date 2026-07-20 → 2026-07-28 (v2.1.1: registry-relative path resolution fix, legacy estate trace shapes accepted; no architectural change, category-page claims unchanged)
+- `articles-published` — last_commit_date → 2026-07-29; 22 → 34 articles
+
+**Articles ingested (12, all git-dated 2026-07-29, date_source: git-commit):**
+- ai-security (5): agent-skills-new-supply-chain, kimi-k3-best-and-safe-enough, regintel-pentest-regulation-agent, historical-anomaly-open-frontier, skip-the-victory-lap
+- agentic-frameworks (5): cowork-routines-managed-agents, anthropic-managed-agents-sovereign-skills, the-human-agent-orchestrator, ralph-autoresearch-rubrics-difference, wiki-vs-rag-qmd-followup
+- oscal-compliance (1): oauth-agent-identity-presence-gap (companion to the new oscal-presence-gate repo)
+- developer-tools (1): gpt-5-5-voice-carplay-interface
+- agent-skills-new-supply-chain also listed on oscal-compliance page as secondary (primary: ai-security)
+
+**Wiki pages:**
+- 12 NEW `wiki/articles/*.md` pages (v2.7 shape: clean titles, `[^src:articles-published §slug]` citations)
+- `timeline.md` — +July 2026 section (12 entries); `updated:` bumped (content changed)
+- `oscal-compliance.md` — 9→10 repos in summary; +2 presence-gate claims; +2 article entries; sources += oscal-presence-gate, articles-published
+- `ai-security-pentesting.md` — +5 article entries (newest first); sources += articles-published
+- `agentic-frameworks.md` — +5 article entries; sources += articles-published
+- `developer-tools.md` — +1 article entry; sources += articles-published
+- `Home.md` — 56→57 repos, 22→34 articles; oscal-presence-gate row; stack counts refreshed (langgraph 24, agentic 24, cli 18, compliance 11, oscal 9)
+- `Index.md` — +1 stub row (oscal-presence-gate), +12 article rows
+
+**Other:**
+- Sitemap.md + Sitemap-Stacks.md regenerated (pages added)
+- Run environment: cloud session — thin clones (blob-filtered) for date detection, full depth-1 clones only for changed repos; org repo list via web listing (API org endpoint blocked in sandbox)
+- Known issues carried: 23 article pages >90d freshness threshold (static content, expected); 13 article stubs without stacks (informational)

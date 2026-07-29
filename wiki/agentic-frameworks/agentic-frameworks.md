@@ -3,7 +3,7 @@ id: agentic-frameworks
 title: Agentic Frameworks
 tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark, vllm, cuda]
 created: 2026-04-11
-updated: 2026-07-22
+updated: 2026-07-29
 freshness: fresh
 ---
 
@@ -39,6 +39,16 @@ Nine repositories demonstrating diverse agentic AI patterns — from a mental mo
 - [[oscal-compliance]] (shared LangGraph patterns)
 
 ## Articles
+- [[cowork-routines-managed-agents|Cowork, Routines, and Managed Agents: Choosing the Right Layer for Agentic Work]] — 2026-07-29.
+  *Operator, developer, and platform layers — and why they can't be consolidated yet.* [^src:articles-published §cowork-routines-managed-agents]
+- [[anthropic-managed-agents-sovereign-skills|Anthropic Managed Agents and the Rise of Sovereign Skills]] — 2026-07-29.
+  *Hosted agents vs sovereign .skill files; the unit of value moves from code to capability.* [^src:articles-published §anthropic-managed-agents-sovereign-skills]
+- [[the-human-agent-orchestrator|The Human-Agent Orchestrator]] — 2026-07-29.
+  *The Orchestration Design Canvas: six layers that make agent deployments defensible.* [^src:articles-published §the-human-agent-orchestrator]
+- [[ralph-autoresearch-rubrics-difference|Ralph, Autoresearch, and Rubrics: What Is Actually Different?]] — 2026-07-29.
+  *One loop pattern; the evaluator — deterministic or LLM — is the real axis.* [^src:articles-published §ralph-autoresearch-rubrics-difference]
+- [[wiki-vs-rag-qmd-followup|Wiki vs RAG: Where the Old Approach Still Wins]] — 2026-07-29.
+  *Adding qmd as a fourth benchmark arm: a Pareto point for grep-shaped queries.* [^src:articles-published §wiki-vs-rag-qmd-followup]
 - [[timeline|Why Your Agentic AI Pipeline Might Not Need Code]] — 2026-02-11. [^src:agentic-pipeline-code-optional]
 - [[timeline|How I Automated My AI News Workflow]] — 2025-06-21. [^src:automated-ai-news-workflow]
 - [[timeline|The One-Person Conglomerate Is Real]] — 2026-03-08. [^src:one-person-conglomerate-reality]
@@ -58,3 +68,4 @@ Nine repositories demonstrating diverse agentic AI patterns — from a mental mo
 [^src:best-ai-unrestricted-access]: raw/best-ai-unrestricted-access.stub.md
 [^src:langgraph-checkpoints-vs-stores]: raw/langgraph-checkpoints-vs-stores.stub.md
 [^src:venture-pathfinder]: raw/venture-pathfinder.stub.md
+[^src:articles-published]: raw/articles-published.stub.md

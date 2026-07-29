@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 56 | **Articles:** 22 | **Last updated:** 2026-07-22
+**Author:** Nicolas Cravino | **Repos:** 57 | **Articles:** 34 | **Last updated:** 2026-07-29
 
 ---
 
@@ -41,6 +41,7 @@ NIST OSCAL-powered tools for agent guardrails, digital twin compliance, Zero Tru
 | [oscal-skills-guardrails](https://github.com/sw30labs/oscal-skills-guardrails) | OSCAL-as-policy for Agent Skills — dual-evidence admission (static scan + local LLM rubric judge), digest integrity, CI gate, assessment-results audit trail |
 | [driftlab-mlx](https://github.com/sw30labs/driftlab-mlx) | Runtime compliance observer — diffs a live agent's decision traces against a certified OSCAL baseline, proves drift via sandboxed micro-experiments, emits OSCAL 1.1.2 assessment-results (CA-7); v2.1 adds DL-8 certified resource budgets (renamed from driftlab) |
 | [driftlab-dgx](https://github.com/sw30labs/driftlab-dgx) | DriftLab on NVIDIA DGX Spark — same 2.1.0 core and deterministic compliance path, advisory layer on the host's shared local vLLM stack |
+| [oscal-presence-gate](https://github.com/sw30labs/oscal-presence-gate) | OSCAL as the policy brain for WHERE, not just WHAT — presence verifier ahead of the enforcer for delegated agent traffic (EO 14117 / DOJ DSP); unknown presence fails closed; first public OSCAL encoding of the CISA Security Requirements + 5-control PRES overlay |
 
 **Category page:** [[oscal-compliance]]
 
@@ -130,8 +131,8 @@ CLI utilities, code intelligence, and infrastructure for managing repository fle
 
 ## Published Articles
 
-Long-form companion writing to the repos above — 22 articles spanning
-2023-04 to 2026-03, covering AI security governance, agentic pentesting,
+Long-form companion writing to the repos above — 34 articles spanning
+2023-04 to 2026-07, covering AI security governance, agentic pentesting,
 OSCAL-as-code, custom silicon economics, and zero-trust AI coding.
 
 See [[timeline]] for the chronological list, or [[Index]] for all article
@@ -142,17 +143,17 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 56 repositories, several architectural patterns recur
+Across all 57 repositories, several architectural patterns recur
 (counts from the `stacks:` frontmatter of repo stubs, see [[Sitemap-Stacks]]):
 
-- **LangGraph / LangChain** — dominant orchestration framework (23 repos)
-- **Agentic** — multi-agent orchestration / tool-using agents (23 repos)
+- **LangGraph / LangChain** — dominant orchestration framework (24 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (24 repos)
 - **Apple MLX** — on-device inference on Apple Silicon (18 repos)
-- **CLI / Tooling** — command-line utilities and workflow glue (17 repos)
+- **CLI / Tooling** — command-line utilities and workflow glue (18 repos)
 - **Converter** — file-format conversion, OCR, doc-to-markdown (10 repos)
-- **Compliance** — regulatory frameworks, controls mapping (10 repos)
+- **Compliance** — regulatory frameworks, controls mapping (11 repos)
 - **Pentest** — offensive security, red-teaming, vulnerability discovery (8 repos)
-- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (8 repos)
+- **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (9 repos)
 - **NVIDIA DGX Spark** — CUDA / local vLLM ports of the desk fleet (6 repos)
 - **MCP** — Model Context Protocol servers / tooling (2 repos)
 - **Pydantic** for data validation (nearly universal)

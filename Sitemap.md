@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-07-22
+updated: 2026-07-29
 freshness: fresh
 ---
 
@@ -23,7 +23,7 @@ graph LR
     root(["sw30labs Wiki"])
     cat_ai_security["AI Security & Pentesting<br/>9 repos · 12 articles"]
     root --> cat_ai_security
-    cat_oscal_compliance["OSCAL & Compliance<br/>9 repos · 1 articles"]
+    cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
     cat_agentic_frameworks["Agentic Frameworks<br/>9 repos · 4 articles"]
     root --> cat_agentic_frameworks
@@ -97,7 +97,7 @@ graph LR
 
 ## OSCAL & Compliance
 
-Category page: [[oscal-compliance]] — 9 repos, 1 articles.
+Category page: [[oscal-compliance]] — 10 repos, 1 articles.
 
 ```mermaid
 graph LR
@@ -116,6 +116,8 @@ graph LR
     p_oscal_compliance --> r_oscal_cac_playgd
     r_oscal_digital_twin_playground("OSCAL Digital Twin Playground")
     p_oscal_compliance --> r_oscal_digital_twin_playground
+    r_oscal_presence_gate("OSCAL Presence Gate")
+    p_oscal_compliance --> r_oscal_presence_gate
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
     p_oscal_compliance --> r_oscal_skills_guardrails
     r_oscal_zero_trust_lens("OSCAL Zero Trust Lens")
