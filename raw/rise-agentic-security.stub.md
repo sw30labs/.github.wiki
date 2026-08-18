@@ -14,5 +14,5 @@ tags: [compliance, langgraph, security]
 From billable hours to outcome-driven trust. AI agents enable consultancies to shift from time-based pricing to results-based compensation, requiring new governance models.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, langgraph, security]

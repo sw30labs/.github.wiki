@@ -14,5 +14,5 @@ tags: [compliance, langgraph, security]
 State-sponsored actors weaponized AI for autonomous cyberattacks. Enterprise security must evolve from reactive incident response to proactive agent governance with vendor ecosystem collaboration.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, langgraph, security]

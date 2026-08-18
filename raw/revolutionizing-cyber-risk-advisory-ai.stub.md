@@ -14,5 +14,5 @@ tags: [compliance, llm, security]
 Innovative AI-powered strategy to revolutionize traditional Cyber Risk Advisory practice by leveraging GPT model to accelerate proposal preparation, improve quality, and increase profitability.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, llm, security]

@@ -14,5 +14,5 @@ tags: [compliance, llm, security]
 Proposes a dedicated Natural Language Layer in the OSI model to address security and governance challenges of dynamic prompting in AI systems, preventing prompt injection vulnerabilities.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, llm, security]

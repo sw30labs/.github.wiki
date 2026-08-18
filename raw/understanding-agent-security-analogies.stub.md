@@ -14,5 +14,5 @@ tags: [compliance, nist, security, zero-trust]
 Aviation and banking analogies clarify AI agent governance: build with certified components, manage identity with least privilege, secure credentials, define policies, evaluate continuously, enforce with oversight, and deploy circuit breakers.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, nist, security, zero-trust]

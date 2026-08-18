@@ -81,6 +81,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[local-inference-dgx]] | wiki/local-inference-dgx/local-inference-dgx.md | wiki |
 | bonsai-ternary-27b-dgx | raw/bonsai-ternary-27b-dgx.stub.md | stub |
 | screen-lens-dgx | raw/screen-lens-dgx.stub.md | stub |
+| ai-os-1 | raw/ai-os-1.stub.md | stub |
 
 ## Developer Tools
 
@@ -95,6 +96,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | word-to-markdown-converter | raw/word-to-markdown-converter.stub.md | stub |
 | animated-gif-creator | raw/animated-gif-creator.stub.md | stub |
 | nemotron-parse-spark | raw/nemotron-parse-spark.stub.md | stub |
+| cleanroom | raw/cleanroom.stub.md | stub |
 
 ## Published Articles
 

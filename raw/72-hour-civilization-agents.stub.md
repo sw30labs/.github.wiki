@@ -14,5 +14,5 @@ tags: [compliance, langgraph, security]
 Autonomous agents operate on distributed, decentralized infrastructure at machine speed without human oversight. The security playbook shifts from preventing access to governing autonomy.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, langgraph, security]

@@ -573,3 +573,33 @@ diff a/Log.md b/Log.md	(rejected hunks)
 - Sitemap.md + Sitemap-Stacks.md regenerated (pages added)
 - Run environment: cloud session — thin clones (blob-filtered) for date detection, full depth-1 clones only for changed repos; org repo list via web listing (API org endpoint blocked in sandbox)
 - Known issues carried: 23 article pages >90d freshness threshold (static content, expected); 13 article stubs without stacks (informational)
+
+## 2026-08-18 — wiki-curator update run
+
+**Stubs created (2):**
+- `ai-os-1` (local-inference-dgx; stacks dgx, agentic) — research corpus, not a runtime, for a model-aware distributed inference OS on N ≥ 2 DGX Sparks with DwarfStar as the engine. No `src/` on purpose; `PAPER.md` is the source of truth. Frozen JSON schemas, append-only forum over a Tier-0 ontology (13 closed relation verbs, Challenge forks a Claim), closed C1–C5 confidence rubric, pruned inner-loop keepers, independent critic scores. First multi-box repo in the category.
+- `cleanroom` (developer-tools; stacks langgraph, agentic, cli, mlx, dgx) — agentic file-hygiene pipeline, four-agent LangGraph run (Analyze → Recommend → Remediate → QA) over one file of any format, writing a `*.cleaned.*` sibling. Deterministic phases need no LLM; semantic/rewrite/judge degrade gracefully. Explicit verifiable / partial / best-effort / out-of-scope split. `provider: omlx | dgx` seam, loopback-only dashboard.
+
+**Stubs refreshed (4):**
+- `tars-ai` — last_commit 2026-07-06 → 2026-07-31. **Architectural change:** LangGraph removed entirely (dependency gone, no `StateGraph` in tree); three-node graph replaced by a command registry + `ConversationOrchestrator`. Multi-character crew with per-character voice descriptions, background-thread TTS, TUI, session persistence, 59 unit tests. Framework field and `stacks:` corrected (dropped `langgraph`).
+- `screenlens` — last_commit 2026-07-13 → 2026-08-11. **Re-converged to dual-platform:** one shared OpenAI-compatible client now serves both vLLM/CUDA (Linux ARM64) and oMLX/MPS (Apple Silicon); provider-neutral `--backend`/`--inference-*` flags added, `--omlx-*` kept compatible. Split vision/text model roles with a capability guard, documented+guarded `deepseek-v4` BOS-degeneration failure mode (`InferenceDegenerateError`), web command deck, resume/caching/batching efficiency passes. `stacks:` += dgx.
+- `skillspector-trial` — last_commit 2026-07-03 → 2026-08-07. Optional AI Analyst added: loopback Node bridge (:8787) + three-pass local oMLX review (Triage / Adjudicate / Verdict); six-view command deck; 74 → 193 tests plus real-Chrome e2e. `stacks:` += mlx.
+- `venture-pathfinder` — last_commit 2026-05-31 → 2026-08-08. Loopback command deck on :8766 (Situation Room, Project Registry, Venture Radar, Pattern Matrix, Sparring Room, Operations, Self-Improvement), background jobs with browser polling, `ingest --prune` to reconcile Neo4j to the current profile set, Fabric/Understand-Anything attribution recorded.
+
+**Wiki pages:**
+- `local-inference-dgx.md` — 2→3 repos; +4 AI-OS-1 claims; **new "Resolved questions" section** answering the July open question about dual-platform convergence (ScreenLens shipped the seam; the fork still exists); 2 new open questions
+- `developer-tools.md` — 8→9 repos; +5 Cleanroom claims; +2 open questions (shared smuggling detector, metadata-strip dependency); Related += local-inference-dgx, ai-security-pentesting
+- `local-inference-mlx.md` — TARS-AI LangGraph removal + multi-character claims; ScreenLens re-convergence, model-role split, and BOS-degeneration guard claims; +2 open questions
+- `ai-security-pentesting.md` — +3 Skillspector AI Analyst / test-growth claims; +2 open questions; Related += developer-tools, local-inference-mlx
+- `agentic-frameworks.md` — +3 Venture Pathfinder command-deck claims, +1 AI-OS-1 forum-ontology claim; +3 open questions (hand-rolled command decks, graphs that no longer earn their dependency, Challenge-forks-a-Claim for this wiki); Related += local-inference-dgx, developer-tools
+- `Home.md` — 57→59 repos; AI-OS-1 and cleanroom rows; refreshed descriptions for tars-ai, screen-lens-mlx, skillspector-trial, venture-pathfinder; stack counts refreshed (agentic 26, langgraph 24, mlx 20, cli 19, compliance 11, converter 10, dgx 9, oscal 9, pentest 8, rag 4, mcp 2) and re-sorted by count
+- `Index.md` — +2 stub rows (ai-os-1 under DGX, cleanroom under Developer Tools)
+
+**Lint fixes:**
+- 11 article stubs pointed at `[[ai-security]]`, which is not a resolvable target (the page id is `ai-security-pentesting`). Repointed. Remaining dangling link: `wiki-vs-rag.stub.md → [[wiki-curator]]` — left alone, there is no wiki page for the curator itself.
+
+**Other:**
+- Articles: 34 sources ↔ 34 pages matched via `source_file`; no new articles since 2026-07-29; timeline untouched per the stability rule; `articles-published` stub last_commit unchanged
+- Sitemap.md + Sitemap-Stacks.md regenerated (pages added)
+- Run environment: cloud session — fresh temp workspace, thin blob-filtered clones for date detection, full depth-1 clones for the 6 new/changed repos; org repo list via the web listing (API org endpoint blocked in sandbox), unioned with stub `remote_url`s to recover 2 repos the paginated listing dropped
+- Known issues carried: 22 article pages past the 90-day freshness threshold (static content, expected); 13 article stubs without `stacks:` (informational)

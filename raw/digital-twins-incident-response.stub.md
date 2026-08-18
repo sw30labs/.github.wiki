@@ -14,5 +14,5 @@ tags: [digital-twin, llm, security]
 Using AI-powered digital twins to simulate cybersecurity incidents before they occur, enabling organizations to improve incident response capabilities and minimize threat impact.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [digital-twin, llm, security]

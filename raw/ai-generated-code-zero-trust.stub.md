@@ -14,5 +14,5 @@ tags: [llm, security, zero-trust]
 Security risks of AI-generated code and strategies to mitigate them through rigorous testing, peer review, and adherence to zero trust principles in software development.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [llm, security, zero-trust]

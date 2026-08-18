@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-07-29
+updated: 2026-08-18
 freshness: fresh
 ---
 
@@ -29,9 +29,9 @@ graph LR
     root --> cat_agentic_frameworks
     cat_local_inference_mlx["Local Inference & MLX<br/>19 repos · 5 articles"]
     root --> cat_local_inference_mlx
-    cat_local_inference_dgx["Local Inference & DGX Spark<br/>2 repos · 0 articles"]
+    cat_local_inference_dgx["Local Inference & DGX Spark<br/>3 repos · 0 articles"]
     root --> cat_local_inference_dgx
-    cat_developer_tools["Developer Tools<br/>9 repos · 0 articles"]
+    cat_developer_tools["Developer Tools<br/>10 repos · 0 articles"]
     root --> cat_developer_tools
     idx[/Index/]
     log[/Log/]
@@ -220,11 +220,13 @@ graph LR
 
 ## Local Inference & DGX Spark
 
-Category page: [[local-inference-dgx]] — 2 repos, 0 articles.
+Category page: [[local-inference-dgx]] — 3 repos, 0 articles.
 
 ```mermaid
 graph LR
     p_local_inference_dgx["Local Inference & DGX Spark"]
+    r_ai_os_1("AI-OS-1")
+    p_local_inference_dgx --> r_ai_os_1
     r_bonsai_ternary_27b_dgx("Ternary Bonsai 27B on DGX Spark")
     p_local_inference_dgx --> r_bonsai_ternary_27b_dgx
     r_screen_lens_dgx("ScreenLens-DGX")
@@ -233,7 +235,7 @@ graph LR
 
 ## Developer Tools
 
-Category page: [[developer-tools]] — 9 repos, 0 articles.
+Category page: [[developer-tools]] — 10 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -246,6 +248,8 @@ graph LR
     p_developer_tools --> r_autogen_doc_generator
     r_autogen_mermaid_generator("AutogenMermaidGenerator")
     p_developer_tools --> r_autogen_mermaid_generator
+    r_cleanroom("Cleanroom")
+    p_developer_tools --> r_cleanroom
     r_gitnexus_fleet("GitNexus Fleet")
     p_developer_tools --> r_gitnexus_fleet
     r_nemotron_parse_spark("Nemotron Parse on DGX Spark")

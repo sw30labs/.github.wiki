@@ -14,5 +14,5 @@ tags: [compliance, llm, security]
 Explores emerging security threats from malicious actors targeting valuable datasets used for LLM training, including knowledge bases, proprietary methodologies, and client deliverables.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, llm, security]

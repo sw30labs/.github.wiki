@@ -14,5 +14,5 @@ tags: [compliance, langgraph, pentesting, security]
 AI agents have crossed capability inflection points in coding and mathematics. Traditional threat models collapse when attackers deploy autonomous swarms. Defense requires cryptographic identity and circuit breakers.
 
 ## Entities and topics
-- [[ai-security]]
+- [[ai-security-pentesting]]
 - Tags: [compliance, langgraph, pentesting, security]
