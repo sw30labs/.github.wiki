@@ -10,7 +10,7 @@ freshness: fresh
 # Local Inference & MLX
 
 ## Summary
-Nineteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), speculative-decoding acceleration (DFlash × MLX), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base, LTX 2.3 MLX, LongCat Video Avatar), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), song and audio generation (Stable Audio 3, ACE-Step 1.5), and speech recognition (MLX-YouTubeScribe). DeepSeek-VL2 PDF OCR provides GPU-based local inference on NVIDIA CUDA.
+Eighteen repositories forming a comprehensive local AI toolkit. The majority target Apple Silicon via MLX — inference serving (MLX Local Server), speculative-decoding acceleration (DFlash × MLX), model benchmarking (QwenBench), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), image generation (Bonsai Image 4B), video generation (Lance 3B Video, Sulphur 2 Base, LTX 2.3 MLX, LongCat Video Avatar), speech synthesis (TARS-AI, Audiobook Generator, Supertonic 3 TTS), song and audio generation (Stable Audio 3, ACE-Step 1.5), and speech recognition (MLX-YouTubeScribe).
 
 ## Key claims
 - MLX Local Inference Server emulates 5 API surfaces (OpenAI Chat, OpenAI Responses, Azure OpenAI Chat, Azure OpenAI Responses, Anthropic Messages) as a drop-in local replacement with full tool/function calling support. [^src:local-mlx-responsesAPI-server]
@@ -27,7 +27,6 @@ Nineteen repositories forming a comprehensive local AI toolkit. The majority tar
 - Audiobook Generator converts books to audiobooks using Qwen3-TTS with parallel generation, LangGraph workflow, QA verification via faster-whisper STT, and checkpoint-based resumption. [^src:audiobook-generator]
 - Qwen3 VL OCR Script batch-captions images using a local 30B vision-language model with auto-download. [^src:qwen3-vl-python-ocr-script-mlx]
 - MLX-YouTubeScribe transcribes YouTube videos/playlists offline using Whisper via MLX with optional Voxtral backend and speaker diarization. [^src:mlx-youtubescribe]
-- DeepSeek-VL2 PDF OCR extracts text from PDFs using the DeepSeek-VL2 Mixture-of-Experts vision-language model on NVIDIA CUDA, supporting both single-file and batch processing with multi-GPU pipeline parallelism. [^src:deepseekvl2-pdf-ocr]
 
 - Bonsai Image Ternary 4B uses a 2-bit ternary-quantized 4B image generation model via the PrismML runtime on Apple Silicon; requires full Xcode Metal toolchain (not just CLT). [^src:bonsai-image-ternary-4b-mlx-2bit]
 - Lance 3B Video BF16 wraps the `xocialize/lance-mlx` runtime to support both text-to-video (`TextToVideoPipeline`) and video Q&A/captioning (`UnderstandingPipeline.generate_video`) locally on Apple Silicon. [^src:lance-3b-video-bf16]
@@ -69,7 +68,6 @@ Nineteen repositories forming a comprehensive local AI toolkit. The majority tar
 [^src:audiobook-generator]: raw/audiobook-generator.stub.md
 [^src:qwen3-vl-python-ocr-script-mlx]: raw/qwen3-vl-python-ocr-script-mlx.stub.md
 [^src:mlx-youtubescribe]: raw/mlx-youtubescribe.stub.md
-[^src:deepseekvl2-pdf-ocr]: raw/deepseekvl2-pdf-ocr.stub.md
 [^src:bonsai-image-ternary-4b-mlx-2bit]: raw/bonsai-image-ternary-4b-mlx-2bit.stub.md
 [^src:lance-3b-video-bf16]: raw/lance-3b-video-bf16.stub.md
 [^src:stable-audio-3]: raw/stable-audio-3.stub.md

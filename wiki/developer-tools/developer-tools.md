@@ -10,17 +10,13 @@ freshness: fresh
 # Developer Tools
 
 ## Summary
-The Developer Tools category spans 9 repositories covering code intelligence (GitNexus Fleet), AI-powered documentation and diagram generation (AutoGen Doc Generator, AutoGen Mermaid Generator), document format conversion (OllamaPDF2Markdown, Word-to-Markdown Converter, Nemotron Parse on DGX Spark), repository packaging (RepoBundle), media utilities (Animated GIF Creator), and file hygiene (Cleanroom). The AutoGen-based tools share a common pyautogen 0.3.1 foundation; the format converters address the recurring need to move content between formats for LLM ingestion pipelines and now span Apple-Silicon (Ollama) and NVIDIA-Blackwell (Nemotron Parse) backends. Cleanroom is the first repo here to be *agentic* about a single file rather than batch-converting many.
+The Developer Tools category spans 5 live repositories covering code intelligence (GitNexus Fleet), document parsing (Nemotron Parse on DGX Spark), repository packaging (RepoBundle), media utilities (Animated GIF Creator), and file hygiene (Cleanroom). Four former members — the two AutoGen generators, OllamaPDF2Markdown, and Word-to-Markdown Converter — were archived on GitHub during 2025 and are no longer tracked here; the whole pyautogen 0.3.1 generation of this category is now retired. What remains of the format-conversion thread is Nemotron Parse on the NVIDIA side. Cleanroom is the first repo here to be *agentic* about a single file rather than batch-converting many.
 
 ## Key claims
 - GitNexus Fleet indexes repositories into KuzuDB graph databases capturing functions, classes, files, call graphs, imports, and community structure. [^src:gitnexus-fleet]
 - The tool runs in three phases: parallel cloning (5 workers), parallel indexing (3 workers via GitNexus), and MCP server + HTTP dashboard startup. [^src:gitnexus-fleet]
 - Queries are served via MCP (stdio protocol) supporting query, impact analysis, context retrieval, and Cypher graph queries. [^src:gitnexus-fleet]
-- AutoGen Doc Generator uses pyautogen 0.3.1 GroupChat with specialized agents (code analyst, documentation writer, quality reviewer) to auto-generate comprehensive documentation from any codebase. [^src:autogen-doc-generator]
-- AutoGen Mermaid Generator uses a similar GroupChat pattern with a coder agent, manager agent, and Autogen manager to generate Mermaid diagrams from source code with quality-gated iterations. [^src:autogen-mermaid-generator]
-- OllamaPDF2Markdown converts PDF pages to images then processes them through Ollama multimodal models (Mistral Small 3.1 24B) with intermediate saves every 5 pages for crash resilience. [^src:ollama-pdf2markdown]
 - RepoBundle serializes an entire Git repository (text + binary files) into a single human-readable text file using only Python stdlib — no external dependencies. A Raycast-inspired desktop GUI (`scripts/gui.py`) was added in April 2026, wrapping the CLI export/import workflows in a tkinter interface. [^src:repobundle]
-- Word-to-Markdown Converter preserves heading hierarchy, bullet lists, and table structures when converting .docx to Markdown. [^src:word-to-markdown-converter]
 - Animated GIF Creator supports both image-folder-to-GIF and MOV-to-GIF workflows with automatic resizing and configurable frame duration. [^src:animated-gif-creator]
 - Nemotron Parse on DGX Spark wraps NVIDIA's <1 B-parameter document-understanding model (ViT-H C-RADIO encoder → mBART decoder) on Grace Blackwell GB10, exposing both transformers and vLLM backends through a single postprocessing path. [^src:nemotron-parse-spark]
 - The Nemotron v1.2 prompt requires exactly four directive tokens after `</s><s>`; the harness pins them in `DEFAULT_PROMPT` and guards the constants with a `TestPromptConstants` test, since dropping any one silently degrades output structure. [^src:nemotron-parse-spark]
@@ -33,16 +29,14 @@ The Developer Tools category spans 9 repositories covering code intelligence (Gi
 
 ## Open questions
 - Could GitNexus Fleet's graph indices feed into the org wiki for automated cross-repo dependency mapping?
-- Could AutoGen Doc Generator + AutoGen Mermaid Generator be composed into a single documentation pipeline?
-- Is OllamaPDF2Markdown superseded by the Qwen-based OCR tools in local-inference-mlx for Apple Silicon users — and by Nemotron Parse on the NVIDIA side?
-- How do Nemotron Parse's bounding-box + class outputs compare with DeepSeek-VL2 and Qwen3-VL on the same arXiv / NIST sample set?
+- How do Nemotron Parse's bounding-box + class outputs compare with Qwen3-VL on the same arXiv / NIST sample set? (The DeepSeek-VL2 comparison arm was archived.)
 - Cleanroom and Skillspector both detect invisible-Unicode and ASCII smuggling with their own rule code. Should one of them own that detector?
 - Cleanroom flags container metadata but does not strip it, pending exiftool/c2patool. Does that land as a dependency, or as a `pdf`-style optional extra?
 
 ## Related
-- [[local-inference-mlx]] (complementary local AI tooling; OllamaPDF2Markdown overlaps with Qwen VL OCR; Cleanroom's default `omlx` provider lives here)
+- [[local-inference-mlx]] (complementary local AI tooling; Cleanroom's default `omlx` provider lives here)
 - [[local-inference-dgx]] (Cleanroom's `dgx` provider targets the shared vLLM host)
-- [[agentic-frameworks]] (AutoGen tools share agent orchestration patterns; Cleanroom is the category's LangGraph entry)
+- [[agentic-frameworks]] (Cleanroom is this category's LangGraph entry)
 - [[ai-security-pentesting]] (Cleanroom and Skillspector overlap on provenance-mark and smuggling detection)
 
 ## Articles
@@ -52,11 +46,7 @@ The Developer Tools category spans 9 repositories covering code intelligence (Gi
 
 ## Sources
 [^src:gitnexus-fleet]: raw/gitnexus-fleet.stub.md
-[^src:autogen-doc-generator]: raw/autogen-doc-generator.stub.md
-[^src:autogen-mermaid-generator]: raw/autogen-mermaid-generator.stub.md
-[^src:ollama-pdf2markdown]: raw/ollama-pdf2markdown.stub.md
 [^src:repobundle]: raw/repobundle.stub.md
-[^src:word-to-markdown-converter]: raw/word-to-markdown-converter.stub.md
 [^src:animated-gif-creator]: raw/animated-gif-creator.stub.md
 [^src:nemotron-parse-spark]: raw/nemotron-parse-spark.stub.md
 [^src:cleanroom]: raw/cleanroom.stub.md

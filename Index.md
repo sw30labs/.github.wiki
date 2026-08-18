@@ -11,7 +11,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | pentest-regulatory-intel | raw/pentest-regulatory-intel.stub.md | stub |
 | strixresearch | raw/strixresearch.stub.md | stub |
 | agentic-ai-pentesting | raw/agentic-ai-pentesting.stub.md | stub |
-| nvd-extractor | raw/nvd-extractor.stub.md | stub |
 | skillspector-trial | raw/skillspector-trial.stub.md | stub |
 | strix-omlx | raw/strix-omlx.stub.md | stub |
 | tslit-dspy-ar | raw/tslit-dspy-ar.stub.md | stub |
@@ -43,7 +42,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | n8n2langraph | raw/n8n2langraph.stub.md | stub |
 | sst-autoresearch | raw/sst-autoresearch.stub.md | stub |
 | ralph-dgx | raw/ralph-dgx.stub.md | stub |
-| autogen-requirements-agent | raw/autogen-requirements-agent.stub.md | stub |
 | wiki-vs-rag | raw/wiki-vs-rag.stub.md | stub |
 | langgraph-checkpoints-vs-stores | raw/langgraph-checkpoints-vs-stores.stub.md | stub |
 | venture-pathfinder | raw/venture-pathfinder.stub.md | stub |
@@ -67,7 +65,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | stable-audio-3 | raw/stable-audio-3.stub.md | stub |
 | sulphur-2-base | raw/sulphur-2-base.stub.md | stub |
 | supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
-| deepseekvl2-pdf-ocr | raw/deepseekvl2-pdf-ocr.stub.md | stub |
 | dflash-mlx-trial | raw/dflash-mlx-trial.stub.md | stub |
 | sttbench | raw/sttbench.stub.md | stub |
 | ace-step-1-5-mlx | raw/ace-step-1-5-mlx.stub.md | stub |
@@ -89,11 +86,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 |------|------|------|
 | [[developer-tools]] | wiki/developer-tools/developer-tools.md | wiki |
 | gitnexus-fleet | raw/gitnexus-fleet.stub.md | stub |
-| autogen-doc-generator | raw/autogen-doc-generator.stub.md | stub |
-| autogen-mermaid-generator | raw/autogen-mermaid-generator.stub.md | stub |
-| ollama-pdf2markdown | raw/ollama-pdf2markdown.stub.md | stub |
 | repobundle | raw/repobundle.stub.md | stub |
-| word-to-markdown-converter | raw/word-to-markdown-converter.stub.md | stub |
 | animated-gif-creator | raw/animated-gif-creator.stub.md | stub |
 | nemotron-parse-spark | raw/nemotron-parse-spark.stub.md | stub |
 | cleanroom | raw/cleanroom.stub.md | stub |

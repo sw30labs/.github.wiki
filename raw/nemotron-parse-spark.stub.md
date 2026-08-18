@@ -37,6 +37,4 @@ python, ocr, llm, cli, benchmark, converter
 
 ## Entities and topics
 - [[developer-tools]]
-- [[ollama-pdf2markdown]] — alternative local PDF→Markdown pipeline (Ollama vision models, CPU/Apple Silicon)
-- [[deepseekvl2-pdf-ocr]] — another vision-LM PDF OCR path
 - [[qwen3-vl-python-ocr-script-mlx]] — MLX/Apple-Silicon counterpart to this NVIDIA-Blackwell harness

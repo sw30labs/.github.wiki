@@ -21,17 +21,17 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>9 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>8 repos · 12 articles"]
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
-    cat_agentic_frameworks["Agentic Frameworks<br/>9 repos · 4 articles"]
+    cat_agentic_frameworks["Agentic Frameworks<br/>8 repos · 4 articles"]
     root --> cat_agentic_frameworks
-    cat_local_inference_mlx["Local Inference & MLX<br/>19 repos · 5 articles"]
+    cat_local_inference_mlx["Local Inference & MLX<br/>18 repos · 5 articles"]
     root --> cat_local_inference_mlx
     cat_local_inference_dgx["Local Inference & DGX Spark<br/>3 repos · 0 articles"]
     root --> cat_local_inference_dgx
-    cat_developer_tools["Developer Tools<br/>10 repos · 0 articles"]
+    cat_developer_tools["Developer Tools<br/>6 repos · 0 articles"]
     root --> cat_developer_tools
     idx[/Index/]
     log[/Log/]
@@ -46,15 +46,13 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 9 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 8 repos, 12 articles.
 
 ```mermaid
 graph LR
     p_ai_security["AI Security & Pentesting"]
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
     p_ai_security --> r_agentic_ai_pentesting
-    r_nvd_extractor("NVD-Extractor")
-    p_ai_security --> r_nvd_extractor
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     p_ai_security --> r_pentest_regulatory_intel
     r_skillspector_trial("Skillspector")
@@ -128,15 +126,13 @@ graph LR
 
 ## Agentic Frameworks
 
-Category page: [[agentic-frameworks]] — 9 repos, 4 articles.
+Category page: [[agentic-frameworks]] — 8 repos, 4 articles.
 
 ```mermaid
 graph LR
     p_agentic_frameworks["Agentic Frameworks"]
     r_agent_stack("The Agent Stack")
     p_agentic_frameworks --> r_agent_stack
-    r_autogen_requirements_agent("AutogenRequirementsAgent")
-    p_agentic_frameworks --> r_autogen_requirements_agent
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     p_agentic_frameworks --> r_deepagent_azure_cli
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
@@ -163,7 +159,7 @@ graph LR
 
 ## Local Inference & MLX
 
-Category page: [[local-inference-mlx]] — 19 repos, 5 articles.
+Category page: [[local-inference-mlx]] — 18 repos, 5 articles.
 
 ```mermaid
 graph LR
@@ -174,8 +170,6 @@ graph LR
     p_local_inference_mlx --> r_audiobook_generator
     r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
     p_local_inference_mlx --> r_bonsai_image_ternary_4b_mlx_2bit
-    r_deepseekvl2_pdf_ocr("deepseekvl2-PDF-OCR-private")
-    p_local_inference_mlx --> r_deepseekvl2_pdf_ocr
     r_dflash_mlx_trial("DFlash × MLX")
     p_local_inference_mlx --> r_dflash_mlx_trial
     r_lance_3b_video_bf16("Lance 3B Video BF16 Local")
@@ -235,7 +229,7 @@ graph LR
 
 ## Developer Tools
 
-Category page: [[developer-tools]] — 10 repos, 0 articles.
+Category page: [[developer-tools]] — 6 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -244,22 +238,14 @@ graph LR
     p_developer_tools --> r_animated_gif_creator
     r_articles_published("Published Articles Collection")
     p_developer_tools --> r_articles_published
-    r_autogen_doc_generator("AutogenDocGenerator")
-    p_developer_tools --> r_autogen_doc_generator
-    r_autogen_mermaid_generator("AutogenMermaidGenerator")
-    p_developer_tools --> r_autogen_mermaid_generator
     r_cleanroom("Cleanroom")
     p_developer_tools --> r_cleanroom
     r_gitnexus_fleet("GitNexus Fleet")
     p_developer_tools --> r_gitnexus_fleet
     r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
     p_developer_tools --> r_nemotron_parse_spark
-    r_ollama_pdf2markdown("OllamaPDF2Markdown")
-    p_developer_tools --> r_ollama_pdf2markdown
     r_repobundle("RepoBundle")
     p_developer_tools --> r_repobundle
-    r_word_to_markdown_converter("Word-to-Markdown-Converter")
-    p_developer_tools --> r_word_to_markdown_converter
 ```
 
 ## Legend

@@ -46,7 +46,6 @@ No CI workflows yet. `Makefile` with `make test`; pytest configured in `pyprojec
 
 ## Entities and topics
 - [[skillspector-trial]] — sibling static-analysis-plus-local-model reviewer; overlapping invisible-Unicode / ASCII-smuggling detection
-- [[word-to-markdown-converter]] — adjacent single-file document hygiene
 - [[local-mlx-responsesAPI-server]] — the oMLX backend it targets by default
 - [[driftlab]] — same dual-launcher (`setup_and_run.sh` / `setup_and_run_dgx.sh`) pattern
 - Tags: [python, langgraph, mlx, cuda, vllm, cli, security]

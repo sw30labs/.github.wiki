@@ -603,3 +603,43 @@ diff a/Log.md b/Log.md	(rejected hunks)
 - Sitemap.md + Sitemap-Stacks.md regenerated (pages added)
 - Run environment: cloud session — fresh temp workspace, thin blob-filtered clones for date detection, full depth-1 clones for the 6 new/changed repos; org repo list via the web listing (API org endpoint blocked in sandbox), unioned with stub `remote_url`s to recover 2 repos the paginated listing dropped
 - Known issues carried: 22 article pages past the 90-day freshness threshold (static content, expected); 13 article stubs without `stacks:` (informational)
+
+## 2026-08-18 — archived-repo purge (follow-up to the update run above)
+
+**Policy change:** archived GitHub repos are no longer tracked in the wiki.
+Discovery previously used `type=public`, which includes archived repos, so
+every run had been documenting retired work as if it were live. Going forward
+the curator reads the "Public archive" pill from the org listing and excludes
+those repos from discovery, stub creation, and refresh.
+
+**Stubs deleted (7)** — all archived on GitHub during 2025:
+
+| Stub | Category | Archived |
+|---|---|---|
+| `autogen-doc-generator` | developer-tools | 2025-05-20 |
+| `autogen-mermaid-generator` | developer-tools | 2025-05-20 |
+| `autogen-requirements-agent` | agentic-frameworks | 2025-05-27 |
+| `word-to-markdown-converter` | developer-tools | 2025-07-07 |
+| `ollama-pdf2markdown` | developer-tools | 2025-07-23 |
+| `deepseekvl2-pdf-ocr` | local-inference-mlx | 2025-07-24 |
+| `nvd-extractor` | ai-security | 2025-09-22 |
+
+**Wiki pages:**
+- `developer-tools.md` — 9→5 live repos; summary rewritten (the whole pyautogen 0.3.1 generation is retired; Nemotron Parse is what remains of the format-conversion thread); 4 claims and 4 source defs removed; 2 open questions dropped as moot; the DeepSeek-VL2 comparison arm noted as archived in a third
+- `agentic-frameworks.md` — 9→8 repos; summary rewritten (LangGraph is now the sole dominant framework — the AutoGen generation is gone); AutoRequirementsAgent claim + source removed
+- `ai-security-pentesting.md` — NVD Extractor claim + source removed
+- `local-inference-mlx.md` — 19→18 repos; DeepSeek-VL2 PDF OCR claim, source, and summary sentence removed
+- `Home.md` — 59→52 live repos, with the 7 archived called out in the header; 6 repo rows removed; stack counts recomputed (langgraph 24, agentic 23, mlx 20, cli 18, compliance 11, dgx 9, oscal 9, pentest 7, converter 6, rag 4, mcp 2 — converter took the biggest hit, 10→6)
+- `Index.md` — 7 stub rows removed
+- `nemotron-parse-spark` and `cleanroom` stubs — cross-references to deleted stubs removed
+
+**Verification:** no broken wikilinks introduced, no dangling `[^src:]` citations,
+no orphaned source definitions, no orphan stubs, no unindexed pages. The only
+dangling link in the wiki remains the pre-existing `wiki-vs-rag.stub.md → [[wiki-curator]]`.
+
+**Method note:** the archived list came from the "Public archive" pills on the
+org listing pages, cross-checked against individual repo pages. Per-repo checks
+are unreliable on their own — two non-archived repos (`stable-audio-3`,
+`animated-GIF-Creator`) returned a fabricated archive notice dated *today*,
+while every genuine archive carried a distinct 2025 date. Trust the org listing;
+treat a per-repo "archived today" claim as suspect unless the listing agrees.

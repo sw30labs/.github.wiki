@@ -23,15 +23,15 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| Agentic | 26 |
 | LangGraph / LangChain | 24 |
+| Agentic | 23 |
 | Apple MLX | 20 |
-| CLI / Tooling | 19 |
+| CLI / Tooling | 18 |
 | Compliance | 11 |
-| Converter | 10 |
 | NVIDIA DGX Spark | 9 |
 | OSCAL | 9 |
-| Pentest | 8 |
+| Pentest | 7 |
+| Converter | 6 |
 | RAG | 4 |
 | MCP | 2 |
 | _Unclassified_ | 1 |
@@ -116,7 +116,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 26 repos (10 primary, 16 secondary).
+`agentic` — 23 repos (7 primary, 16 secondary).
 
 ```mermaid
 graph LR
@@ -129,12 +129,6 @@ graph LR
     s_agentic -.-> r_ai_os_1
     r_audiobook_generator("Audiobook Generator")
     s_agentic -.-> r_audiobook_generator
-    r_autogen_doc_generator("AutogenDocGenerator")
-    s_agentic --> r_autogen_doc_generator
-    r_autogen_mermaid_generator("AutogenMermaidGenerator")
-    s_agentic --> r_autogen_mermaid_generator
-    r_autogen_requirements_agent("AutogenRequirementsAgent")
-    s_agentic --> r_autogen_requirements_agent
     r_cleanroom("Cleanroom")
     s_agentic -.-> r_cleanroom
     r_deepagent_azure_cli("DeepAgent Azure CLI")
@@ -179,15 +173,13 @@ graph LR
 
 ## Pentest
 
-`pentest` — 8 repos (7 primary, 1 secondary).
+`pentest` — 7 repos (6 primary, 1 secondary).
 
 ```mermaid
 graph LR
     s_pentest(["Pentest"])
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
     s_pentest --> r_agentic_ai_pentesting
-    r_nvd_extractor("NVD-Extractor")
-    s_pentest --> r_nvd_extractor
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_pentest --> r_pentest_regulatory_intel
     r_strix_omlx("strix-omlx")
@@ -332,38 +324,30 @@ graph LR
 
 ## Converter
 
-`converter` — 10 repos (4 primary, 6 secondary).
+`converter` — 6 repos (1 primary, 5 secondary).
 
 ```mermaid
 graph LR
     s_converter(["Converter"])
     r_animated_gif_creator("animated-GIF-Creator")
     s_converter -.-> r_animated_gif_creator
-    r_autogen_mermaid_generator("AutogenMermaidGenerator")
-    s_converter -.-> r_autogen_mermaid_generator
-    r_deepseekvl2_pdf_ocr("deepseekvl2-PDF-OCR-private")
-    s_converter --> r_deepseekvl2_pdf_ocr
     r_mlx_youtubescribe("MLX-YouTubeScribe")
     s_converter -.-> r_mlx_youtubescribe
     r_n8n2langraph("N8n2LangGraph Converter")
     s_converter -.-> r_n8n2langraph
     r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
     s_converter --> r_nemotron_parse_spark
-    r_ollama_pdf2markdown("OllamaPDF2Markdown")
-    s_converter --> r_ollama_pdf2markdown
     r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
     s_converter -.-> r_qwen3_vl_python_ocr_script_mlx
     r_sttbench("STTbench")
     s_converter -.-> r_sttbench
-    r_word_to_markdown_converter("Word-to-Markdown-Converter")
-    s_converter --> r_word_to_markdown_converter
     classDef secondary stroke-dasharray: 5 3;
-    class r_animated_gif_creator,r_autogen_mermaid_generator,r_mlx_youtubescribe,r_n8n2langraph,r_qwen3_vl_python_ocr_script_mlx,r_sttbench secondary;
+    class r_animated_gif_creator,r_mlx_youtubescribe,r_n8n2langraph,r_qwen3_vl_python_ocr_script_mlx,r_sttbench secondary;
 ```
 
 ## CLI / Tooling
 
-`cli` — 19 repos (3 primary, 16 secondary).
+`cli` — 18 repos (3 primary, 15 secondary).
 
 ```mermaid
 graph LR
@@ -388,8 +372,6 @@ graph LR
     s_cli -.-> r_ltx_2_3_mlx
     r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
     s_cli -.-> r_nemotron_parse_spark
-    r_nvd_extractor("NVD-Extractor")
-    s_cli -.-> r_nvd_extractor
     r_oscal_presence_gate("OSCAL Presence Gate")
     s_cli -.-> r_oscal_presence_gate
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
@@ -407,7 +389,7 @@ graph LR
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_cli -.-> r_supertonic_3_mlx
     classDef secondary stroke-dasharray: 5 3;
-    class r_ace_step_1_5_mlx,r_bonsai_image_ternary_4b_mlx_2bit,r_bonsai_ternary_27b_dgx,r_cleanroom,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_longcat_video_avatar_1_5_mlx,r_ltx_2_3_mlx,r_nemotron_parse_spark,r_nvd_extractor,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_sttbench,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_ace_step_1_5_mlx,r_bonsai_image_ternary_4b_mlx_2bit,r_bonsai_ternary_27b_dgx,r_cleanroom,r_deepagent_azure_cli,r_lance_3b_video_bf16,r_longcat_video_avatar_1_5_mlx,r_ltx_2_3_mlx,r_nemotron_parse_spark,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_sttbench,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## NVIDIA DGX Spark
