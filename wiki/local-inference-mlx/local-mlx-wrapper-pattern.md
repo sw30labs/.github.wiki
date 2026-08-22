@@ -4,26 +4,24 @@ title: Local MLX Wrapper Pattern
 tags: [mlx, apple-silicon, local-inference, cli, python]
 category: local-inference-mlx
 created: 2026-05-29
-updated: 2026-07-09
+updated: 2026-08-22
 freshness: fresh
 ---
 
 # Local MLX Wrapper Pattern
 
 ## Summary
-A recurring project template used across five sw30labs repos to wrap upstream HuggingFace/GitHub
+A recurring project template used across four live sw30labs repos to wrap upstream HuggingFace/GitHub
 MLX models with a zero-build installer, CLI, and browser GUI — without vendoring model weights or
 modifying the upstream runtime. Each wrapper is a thin shell (install + launch) around a pinned
-runtime checkout, deployable with two commands on any Apple Silicon Mac.
+runtime checkout, deployable with two commands on any Apple Silicon Mac. Four further wrappers built
+on this shell (Bonsai Image 4B, Lance 3B Video, LTX 2.3, Stable Audio 3) were archived on 2026-08-18
+and are no longer tracked — the pattern outlived them.
 
 ## Repos using this pattern
-- [[bonsai-image-ternary-4b-mlx-2bit]] — image generation (PrismML Bonsai 4B ternary)
-- [[lance-3b-video-bf16]] — text-to-video + video Q&A (Lance 3B via lance-mlx)
 - [[sulphur-2-base]] — video generation (Sulphur 2 via ltx-2-mlx)
 - [[supertonic-3-mlx]] — TTS (Supertonic 3 via supertonic_mlx graph executor)
-- [[stable-audio-3]] — audio/music generation (Stability AI; Gradio variant, not this exact shell)
 - [[ace-step-1-5-mlx]] — text-to-song with vocals (ACE Studio/StepFun ACE-Step 1.5)
-- [[ltx-2-3-mlx]] — text/image/audio-to-video (Lightricks LTX 2.3 via ltx-2-mlx)
 - [[longcat-video-avatar-1-5-mlx]] — talking-avatar video (LongCat 1.5 via longcat-avatar-mlx)
 
 ## Canonical directory layout
@@ -77,19 +75,13 @@ runtime checkout, deployable with two commands on any Apple Silicon Mac.
 | sulphur-2-base | 8786 |
 | supertonic-3-mlx | 8795 |
 | ace-step-1-5-mlx | 8789 |
-| ltx-2-3-mlx | 8788 |
 | longcat-video-avatar-1-5-mlx | 8796 |
-| lance-3b-video-bf16 | (see gui.sh) |
-| bonsai-image-ternary-4b-mlx-2bit | (see gui.sh) |
 
 ## Variations
 
 | Variation | Repos | Notes |
 |-----------|-------|-------|
-| **PrismML runtime** | bonsai | Requires full Xcode Metal toolchain (`xcrun metal`), not just CLT |
-| **Gradio instead of stdlib server** | stable-audio-3 | Uses `run_gradio.py`; same install.sh shell, different GUI layer |
 | **JSON graph + NPZ weights** | supertonic-3-mlx | Non-standard model format; graph executor vendored from HF Space |
-| **Dual pipeline** | lance-3b-video-bf16 | `TextToVideoPipeline` + `UnderstandingPipeline` exposed via same GUI |
 | **Prompt enhancer** | sulphur-2-base | Optional second model (`--download-prompt-enhancer`) for prompt upscaling |
 
 ## When ingesting a new wrapper repo
@@ -107,4 +99,3 @@ Notable variation: <any deviation from canon>.
 ## Related
 - [[local-inference-mlx]] — parent category page
 - [[tars-ai]] — older local MLX project; predates this pattern, uses LangGraph + mlx-lm directly
-- [[audiobook-generator]] — another MLX pipeline; LangGraph-orchestrated, not this shell pattern

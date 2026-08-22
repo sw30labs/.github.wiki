@@ -27,6 +27,4 @@ No CI workflows. `install.sh` / `gui.sh` bootstrap.
 
 ## Entities and topics
 - [[local-mlx-wrapper-pattern]] — canonical shell this repo follows
-- [[ltx-2-3-mlx]] — sibling local video generation
-- [[lance-3b-video-bf16]] — sibling local video model
 - Tags: [mlx, apple-silicon, video, local-inference, cli]

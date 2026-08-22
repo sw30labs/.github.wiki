@@ -1,22 +1,21 @@
 ---
 id: agentic-frameworks
 title: Agentic Frameworks
-tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark, vllm, cuda]
+tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark, vllm, cuda, fastapi]
 created: 2026-04-11
-updated: 2026-08-18
+updated: 2026-08-22
 freshness: fresh
 ---
 
 # Agentic Frameworks
 
 ## Summary
-Eight repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through workflow conversion (N8n2LangGraph), coding assistants (DeepAgent Azure CLI on Azure/MLX, RalphDGX on DGX Spark/vLLM), voice analysis research loops (SST-AutoResearch), portfolio intelligence (Venture Pathfinder), and a head-to-head benchmark of agentic-RAG vs three retrieval baselines (Wiki-vs-RAG). LangGraph is now the sole dominant orchestration framework: the AutoGen generation of this category (AutoRequirementsAgent) was archived on GitHub in 2025 and is no longer tracked. Tool-loop budgets and Karpathy-style autoresearch loops appear repeatedly.
+Eight repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through coding assistants (DeepAgent Azure CLI on Azure/MLX, RalphDGX on DGX Spark/vLLM), voice-analysis research loops (SST-AutoResearch), a head-to-head benchmark of agentic-RAG against three retrieval baselines (Wiki-vs-RAG), a runnable checkpoints-vs-stores reference, live in-process observability for graphs and Ralph loops (loopscope), and feed-fusion situational awareness over a Neo4j entity graph (The Singularity Atlas). LangGraph is the sole dominant orchestration framework here. Two members left in August 2026 — N8n2LangGraph and Venture Pathfinder were archived on 2026-08-18 and are no longer tracked. Tool-loop budgets, Karpathy-style autoresearch loops, and hand-rolled loopback command decks recur across the set.
 
 ## Key claims
 - Agent Stack decomposes agentic systems into 10 layers, reframing the LLM as a fallible component within a larger deterministic system. [^src:agent-stack]
 - DeepAgent Azure CLI provides a full coding agent (file R/W, shell, glob, grep, sub-agents) wired to Azure OpenAI with Textual TUI, reasoning effort control (low/medium/high), and SQLite session persistence. [^src:deepagent-azure-cli]
 - DeepAgent Azure CLI can run fully offline using a local MLX server that emulates the Azure OpenAI API. [^src:deepagent-azure-cli]
-- N8n2LangGraph converts n8n workflow JSON into standalone LangGraph Python scripts, with optional reflection loops and LLM-assisted translation for unsupported nodes. [^src:n8n2langraph]
 - SST-AutoResearch implements a Karpathy-style autoresearch loop where the LLM drives hypothesis → design → execute → evaluate → reflect cycles over speaker voice dynamics (Takens' embedding, Lyapunov exponents, recurrence analysis). [^src:sst-autoresearch]
 - RalphDGX wraps the DeepAgents Code CLI (`dcode`) in a Ralph/tenacity goal loop on DGX Spark: an install → patch → overlay harness that retargets DeepAgents at a local vLLM server (Qwen3-Coder-Next-FP8, :8000/v1), with a doctor/install/test/run lifecycle and cloud fallback. [^src:ralph-dgx]
 - Wiki-vs-RAG benchmarks four agent patterns over the sw30labs wiki corpus (single-shot RAG, agentic-RAG with ≤8-turn tool loop, wiki navigation with precomputed sitemap, and QMD local hybrid retriever) with Claude Sonnet 4.6 as the agent and Claude Opus 4.7 as the LLM-judge. [^src:wiki-vs-rag]
@@ -25,19 +24,28 @@ Eight repositories demonstrating diverse agentic AI patterns — from a mental m
 
 - LangGraph Checkpoints vs Stores is a runnable, offline reference that distinguishes thread-scoped checkpoints (resume, time travel, interrupts, fault tolerance) from cross-thread stores (durable user memory), with every quoted output captured from a real CI-gated run and no LLM calls. [^src:langgraph-checkpoints-vs-stores]
 - Chapters 2–3 of the checkpoints-vs-stores reference take the same graphs to production persistence — kill-and-resume across processes, a one-graph backend matrix over memory/SQLite/Postgres/Redis with CI against real service containers — and to human-in-the-loop interrupts and time travel. [^src:langgraph-checkpoints-vs-stores]
-- Venture Pathfinder scans local git repos and research assets into per-project profiles in a Neo4j graph, then uses a LangGraph engine and a Fabric-inspired Pattern Engine (driven by a local OMLX model) to surface recurring patterns and white-space venture paths across a body of work. [^src:venture-pathfinder]
-- Venture Pathfinder gained a loopback-only command deck (`pathfinder dashboard`, :8766) in August 2026 — Situation Room, Project Registry, Venture Radar, Pattern Matrix, Sparring Room, Operations, Self-Improvement — reading the same profiles and reports as the CLI, so neither interface requires migrating off the other. [^src:venture-pathfinder]
-- Long profiling, synthesis, reflection, and sparring runs execute as background jobs the browser polls, which is the org's standing answer to local-model latency: don't block the UI on a slow local model, stream progress at it. [^src:venture-pathfinder]
-- `pathfinder ingest --prune` reconciles Neo4j to the current `data/profiles/` set, dropping projects left behind by older scans — the graph is treated as derived state, not as the record. [^src:venture-pathfinder]
 - AI-OS-1 pushes the "corpus is the source of truth" stance further than any agentic repo here: its forum is an append-only graph of Claims, Decisions, and Challenges over 13 closed relation verbs, where a Challenge forks a Claim rather than deleting it, and confidence is a closed C1–C5 rubric no mechanism can climb without a lab. [^src:ai-os-1]
 
+- loopscope is a local live dashboard for LangGraph state graphs and Ralph loops that runs inside the agent's own process, serves `127.0.0.1:7788`, and pushes over a websocket from a thread-safe ring buffer — no collector, no database, no accounts. [^src:loopscope]
+- The hook is additive rather than wrapping: `attach()` publishes the topology and appends a callback handler to an existing LangChain config, so forgetting the hook leaves the agent running and only the dashboard empty. `raise_error=False` plus swallowed exceptions in `publish()` enforce the rule that a broken dashboard must never take down the run it is watching. [^src:loopscope]
+- `RalphLoop` gives retry-until-done first-class termination — `done()`, `max_iters`, `max_seconds`, or **stall**, when the driving signal has not improved for `stall_after` passes, which is the failure mode a Ralph loop actually has. `it.done()` sets a flag instead of raising, because an exception thrown in a `for` body never reaches the generator that yielded it. [^src:loopscope]
+- Node identity comes from `metadata["langgraph_node"]` filtered to runs tagged `graph:step:N`; without that filter routers and chains inside a node double-count as node executions. Edge traversal is inferred from execution order — exact for sequential graphs, approximate under parallel fan-out. [^src:loopscope]
+- Runs can be recorded to JSONL and replayed at arbitrary speed (`python -m loopscope.replay runs/tonight.jsonl --speed 8`), which is the answer to overnight loops that converge while nobody is watching. [^src:loopscope]
+
+- The Singularity Atlas fuses public AI-buildout feeds — models, fabs, capital, robots, launches — into one local situational-awareness dashboard: a 3D globe, eight vector panels (Capability, Compute, Capital, Embodiment, Agency, Security, Space, Culture), a composite 0–100 Singularity Index with a Slow Takeoff → Point of Inflexion → Singularity dial, and a daily brief. No API keys, no account, nothing uploaded. [^src:singularity-atlas]
+- Ingest runs on APScheduler *inside* the dashboard process every 15 minutes rather than under cron, so it stops when uvicorn does; a LangGraph pipeline writes stories and entities into Neo4j. [^src:singularity-atlas]
+- The LLM is optional by construction: qwen3 on local Ollama writes *The Daily Loop*, and every panel degrades to heuristics when Ollama is offline — the same "local model or nothing, but never a hard dependency" stance as the MLX tools. [^src:singularity-atlas]
+- A convergence radar surfaces entities crossing two or more streams inside 72 hours. The repo credits the idea to worldmonitor's cross-stream correlation and retargets it from country instability to AI-buildout signal. [^src:singularity-atlas]
+- Licence scope is drawn explicitly around third-party content: the Apache-2.0 grant covers repository code only, and `ref/` — a local *Accelerando* copy and the *Innermost Loop* archive — is gitignored and never redistributed. The 2026-08-19 commit stopped publishing *Accelerando* outright. [^src:singularity-atlas]
+
 ## Open questions
-- Could N8n2LangGraph be used to convert workflows into DeepAgent Azure CLI custom tools?
 - Could Wiki-vs-RAG's tool-loop harness be repurposed to benchmark DeepAgent Azure CLI's agent loop against the same corpus?
 - Does the Wiki-vs-RAG result generalize to corpora that aren't already organized as a Karpathy-style wiki?
-- Four repos now ship a loopback "command deck" (Skillspector, Venture Pathfinder, ScreenLens, Cleanroom), each hand-rolled. Is there a shared deck worth extracting, or is the duplication the point?
+- Five repos now ship a loopback "command deck" (Skillspector, ScreenLens, Cleanroom, STRIDE-Lite, The Singularity Atlas), plus loopscope's dashboard — each hand-rolled, each on its own port. Is there a shared deck worth extracting, or is the duplication the point?
 - TARS-AI removed LangGraph once its nodes were all HTTP calls. Where else here is the graph doing real orchestration versus decorating a linear pipeline?
 - AI-OS-1's forum ontology and this wiki's own stub/claim/citation model solve nearly the same problem. Should the wiki adopt Challenge-forks-a-Claim instead of the current `contradicts:` tag?
+- loopscope reads a Ralph loop's convergence signal from inside the process. RalphDGX drives its loop from logs and exit codes — is it the first repo here that should be hooking loopscope instead?
+- The Singularity Atlas and Venture Pathfinder both built a Neo4j entity graph over scanned sources. Pathfinder is archived; did its `ingest --prune` "graph is derived state, not the record" discipline survive anywhere?
 
 ## Related
 - [[ai-security-pentesting]] (Agent Stack mental model, DeepAgent Azure context)
@@ -65,7 +73,6 @@ Eight repositories demonstrating diverse agentic AI patterns — from a mental m
 ## Sources
 [^src:agent-stack]: raw/agent-stack.stub.md
 [^src:deepagent-azure-cli]: raw/deepagent-azure-cli.stub.md
-[^src:n8n2langraph]: raw/n8n2langraph.stub.md
 [^src:sst-autoresearch]: raw/sst-autoresearch.stub.md
 [^src:ralph-dgx]: raw/ralph-dgx.stub.md
 [^src:wiki-vs-rag]: raw/wiki-vs-rag.stub.md
@@ -74,6 +81,7 @@ Eight repositories demonstrating diverse agentic AI patterns — from a mental m
 [^src:one-person-conglomerate-reality]: raw/one-person-conglomerate-reality.stub.md
 [^src:best-ai-unrestricted-access]: raw/best-ai-unrestricted-access.stub.md
 [^src:langgraph-checkpoints-vs-stores]: raw/langgraph-checkpoints-vs-stores.stub.md
-[^src:venture-pathfinder]: raw/venture-pathfinder.stub.md
 [^src:ai-os-1]: raw/ai-os-1.stub.md
+[^src:loopscope]: raw/loopscope.stub.md
+[^src:singularity-atlas]: raw/singularity-atlas.stub.md
 [^src:articles-published]: raw/articles-published.stub.md

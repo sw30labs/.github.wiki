@@ -15,6 +15,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | strix-omlx | raw/strix-omlx.stub.md | stub |
 | tslit-dspy-ar | raw/tslit-dspy-ar.stub.md | stub |
 | tslit-dspy-dgx | raw/tslit-dspy-dgx.stub.md | stub |
+| stride-lite | raw/stride-lite.stub.md | stub |
 
 ## OSCAL & Compliance
 
@@ -39,12 +40,12 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[agentic-frameworks]] | wiki/agentic-frameworks/agentic-frameworks.md | wiki |
 | agent-stack | raw/agent-stack.stub.md | stub |
 | deepagent-azure-cli | raw/deepagent-azure-cli.stub.md | stub |
-| n8n2langraph | raw/n8n2langraph.stub.md | stub |
 | sst-autoresearch | raw/sst-autoresearch.stub.md | stub |
 | ralph-dgx | raw/ralph-dgx.stub.md | stub |
 | wiki-vs-rag | raw/wiki-vs-rag.stub.md | stub |
 | langgraph-checkpoints-vs-stores | raw/langgraph-checkpoints-vs-stores.stub.md | stub |
-| venture-pathfinder | raw/venture-pathfinder.stub.md | stub |
+| loopscope | raw/loopscope.stub.md | stub |
+| singularity-atlas | raw/singularity-atlas.stub.md | stub |
 
 ## Local Inference & MLX
 
@@ -57,18 +58,12 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | qwenbench-mlx | raw/qwenbench-mlx.stub.md | stub |
 | mlx-distillation-explained | raw/mlx-distillation-explained.stub.md | stub |
 | local-mlx-responsesAPI-server | raw/local-mlx-responsesAPI-server.stub.md | stub |
-| audiobook-generator | raw/audiobook-generator.stub.md | stub |
 | qwen3-vl-python-ocr-script-mlx | raw/qwen3-vl-python-ocr-script-mlx.stub.md | stub |
 | mlx-youtubescribe | raw/mlx-youtubescribe.stub.md | stub |
-| bonsai-image-ternary-4b-mlx-2bit | raw/bonsai-image-ternary-4b-mlx-2bit.stub.md | stub |
-| lance-3b-video-bf16 | raw/lance-3b-video-bf16.stub.md | stub |
-| stable-audio-3 | raw/stable-audio-3.stub.md | stub |
 | sulphur-2-base | raw/sulphur-2-base.stub.md | stub |
 | supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
-| dflash-mlx-trial | raw/dflash-mlx-trial.stub.md | stub |
 | sttbench | raw/sttbench.stub.md | stub |
 | ace-step-1-5-mlx | raw/ace-step-1-5-mlx.stub.md | stub |
-| ltx-2-3-mlx | raw/ltx-2-3-mlx.stub.md | stub |
 | longcat-video-avatar-1-5-mlx | raw/longcat-video-avatar-1-5-mlx.stub.md | stub |
 
 ## Local Inference & DGX Spark
@@ -76,7 +71,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | Page | Path | Type |
 |------|------|------|
 | [[local-inference-dgx]] | wiki/local-inference-dgx/local-inference-dgx.md | wiki |
-| bonsai-ternary-27b-dgx | raw/bonsai-ternary-27b-dgx.stub.md | stub |
 | screen-lens-dgx | raw/screen-lens-dgx.stub.md | stub |
 | ai-os-1 | raw/ai-os-1.stub.md | stub |
 
@@ -87,8 +81,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[developer-tools]] | wiki/developer-tools/developer-tools.md | wiki |
 | gitnexus-fleet | raw/gitnexus-fleet.stub.md | stub |
 | repobundle | raw/repobundle.stub.md | stub |
-| animated-gif-creator | raw/animated-gif-creator.stub.md | stub |
-| nemotron-parse-spark | raw/nemotron-parse-spark.stub.md | stub |
 | cleanroom | raw/cleanroom.stub.md | stub |
 
 ## Published Articles

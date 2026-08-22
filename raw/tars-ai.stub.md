@@ -49,7 +49,6 @@ No CI workflows. 59 unit tests under `tests/` (commands, orchestrator, persisten
 python, mlx, apple-silicon, local-inference, tts, llm
 
 ## Cross-references
-- [[audiobook-generator]] — shared TTS domain
 - [[local-mlx-responsesAPI-server]] — the OMLX-style local OpenAI-compatible backend TARS-AI depends on
 - [[strix-omlx]] — sibling project driving a local OMLX server via the OpenAI protocol; source of the shared env-var convention
 - [[screenlens]] — sibling consumer of the same oMLX seam

@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-08-18
+updated: 2026-08-22
 freshness: fresh
 ---
 
@@ -21,17 +21,17 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>8 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>9 repos · 12 articles"]
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
     cat_agentic_frameworks["Agentic Frameworks<br/>8 repos · 4 articles"]
     root --> cat_agentic_frameworks
-    cat_local_inference_mlx["Local Inference & MLX<br/>18 repos · 5 articles"]
+    cat_local_inference_mlx["Local Inference & MLX<br/>12 repos · 5 articles"]
     root --> cat_local_inference_mlx
-    cat_local_inference_dgx["Local Inference & DGX Spark<br/>3 repos · 0 articles"]
+    cat_local_inference_dgx["Local Inference & DGX Spark<br/>2 repos · 0 articles"]
     root --> cat_local_inference_dgx
-    cat_developer_tools["Developer Tools<br/>6 repos · 0 articles"]
+    cat_developer_tools["Developer Tools<br/>4 repos · 0 articles"]
     root --> cat_developer_tools
     idx[/Index/]
     log[/Log/]
@@ -46,7 +46,7 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 8 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 9 repos, 12 articles.
 
 ```mermaid
 graph LR
@@ -57,6 +57,8 @@ graph LR
     p_ai_security --> r_pentest_regulatory_intel
     r_skillspector_trial("Skillspector")
     p_ai_security --> r_skillspector_trial
+    r_stride_lite("STRIDE-Lite")
+    p_ai_security --> r_stride_lite
     r_strix_omlx("strix-omlx")
     p_ai_security --> r_strix_omlx
     r_strixresearch("Strix Research")
@@ -137,14 +139,14 @@ graph LR
     p_agentic_frameworks --> r_deepagent_azure_cli
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
     p_agentic_frameworks --> r_langgraph_checkpoints_vs_stores
-    r_n8n2langraph("N8n2LangGraph Converter")
-    p_agentic_frameworks --> r_n8n2langraph
+    r_loopscope("loopscope")
+    p_agentic_frameworks --> r_loopscope
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
     p_agentic_frameworks --> r_ralph_dgx
+    r_singularity_atlas("The Singularity Atlas")
+    p_agentic_frameworks --> r_singularity_atlas
     r_sst_autoresearch("SST-AutoResearch")
     p_agentic_frameworks --> r_sst_autoresearch
-    r_venture_pathfinder("Venture Pathfinder")
-    p_agentic_frameworks --> r_venture_pathfinder
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     p_agentic_frameworks --> r_wiki_vs_rag
     a_72_hour_civilization_agents[/"The 72-Hour Civilization: How Auton…"/]
@@ -159,27 +161,17 @@ graph LR
 
 ## Local Inference & MLX
 
-Category page: [[local-inference-mlx]] — 18 repos, 5 articles.
+Category page: [[local-inference-mlx]] — 12 repos, 5 articles.
 
 ```mermaid
 graph LR
     p_local_inference_mlx["Local Inference & MLX"]
     r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
     p_local_inference_mlx --> r_ace_step_1_5_mlx
-    r_audiobook_generator("Audiobook Generator")
-    p_local_inference_mlx --> r_audiobook_generator
-    r_bonsai_image_ternary_4b_mlx_2bit("Bonsai Image Ternary 4B MLX 2-bit")
-    p_local_inference_mlx --> r_bonsai_image_ternary_4b_mlx_2bit
-    r_dflash_mlx_trial("DFlash × MLX")
-    p_local_inference_mlx --> r_dflash_mlx_trial
-    r_lance_3b_video_bf16("Lance 3B Video BF16 Local")
-    p_local_inference_mlx --> r_lance_3b_video_bf16
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
     p_local_inference_mlx --> r_local_mlx_responsesAPI_server
     r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
     p_local_inference_mlx --> r_longcat_video_avatar_1_5_mlx
-    r_ltx_2_3_mlx("LTX 2.3 MLX")
-    p_local_inference_mlx --> r_ltx_2_3_mlx
     r_mlx_distillation_explained("MLX Distillation Explained")
     p_local_inference_mlx --> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
@@ -190,8 +182,6 @@ graph LR
     p_local_inference_mlx --> r_qwenbench_mlx
     r_screenlens("ScreenLens")
     p_local_inference_mlx --> r_screenlens
-    r_stable_audio_3("Stable Audio 3")
-    p_local_inference_mlx --> r_stable_audio_3
     r_sttbench("STTbench")
     p_local_inference_mlx --> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
@@ -214,36 +204,30 @@ graph LR
 
 ## Local Inference & DGX Spark
 
-Category page: [[local-inference-dgx]] — 3 repos, 0 articles.
+Category page: [[local-inference-dgx]] — 2 repos, 0 articles.
 
 ```mermaid
 graph LR
     p_local_inference_dgx["Local Inference & DGX Spark"]
     r_ai_os_1("AI-OS-1")
     p_local_inference_dgx --> r_ai_os_1
-    r_bonsai_ternary_27b_dgx("Ternary Bonsai 27B on DGX Spark")
-    p_local_inference_dgx --> r_bonsai_ternary_27b_dgx
     r_screen_lens_dgx("ScreenLens-DGX")
     p_local_inference_dgx --> r_screen_lens_dgx
 ```
 
 ## Developer Tools
 
-Category page: [[developer-tools]] — 6 repos, 0 articles.
+Category page: [[developer-tools]] — 4 repos, 0 articles.
 
 ```mermaid
 graph LR
     p_developer_tools["Developer Tools"]
-    r_animated_gif_creator("animated-GIF-Creator")
-    p_developer_tools --> r_animated_gif_creator
     r_articles_published("Published Articles Collection")
     p_developer_tools --> r_articles_published
     r_cleanroom("Cleanroom")
     p_developer_tools --> r_cleanroom
     r_gitnexus_fleet("GitNexus Fleet")
     p_developer_tools --> r_gitnexus_fleet
-    r_nemotron_parse_spark("Nemotron Parse on DGX Spark")
-    p_developer_tools --> r_nemotron_parse_spark
     r_repobundle("RepoBundle")
     p_developer_tools --> r_repobundle
 ```

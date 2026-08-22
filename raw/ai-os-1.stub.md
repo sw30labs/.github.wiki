@@ -44,7 +44,6 @@ Closed C1–C5 rubric (paper §10.1). New mechanisms start at C2 and cannot reac
 None — the corpus is prose, schemas, and JSON. `CITATION.cff` supports academic citation. Apache-2.0; the vendored diagram-design skill is MIT (Cathryn Lavery).
 
 ## Entities and topics
-- [[bonsai-ternary-27b-dgx]] — sibling DGX Spark workload characterization
 - [[driftlab-dgx]] — DGX-side companion of a dual-platform pair
 - [[ralph-dgx]] — the Ralph outer loop the research plane assumes
 - [[sst-autoresearch]] — Karpathy-style auto-research loop of the same family

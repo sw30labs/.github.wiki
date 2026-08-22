@@ -44,5 +44,4 @@ python-dotenv, langchain, youtube_transcript_api, mlx, mlx-audio, yt-dlp, numpy,
 python, mlx, apple-silicon, local-inference, stt, audio, langgraph
 
 ## Cross-references
-- [[audiobook-generator]] — shared audio pipeline
 - [[screenlens]] — shared media processing

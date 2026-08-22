@@ -27,5 +27,4 @@ No CI workflows. `install.sh` / `gui.sh` bootstrap.
 
 ## Entities and topics
 - [[local-mlx-wrapper-pattern]] — canonical shell this repo follows
-- [[stable-audio-3]] — sibling local audio generation
 - Tags: [mlx, apple-silicon, audio, local-inference, cli]

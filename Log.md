@@ -643,3 +643,59 @@ are unreliable on their own — two non-archived repos (`stable-audio-3`,
 `animated-GIF-Creator`) returned a fabricated archive notice dated *today*,
 while every genuine archive carried a distinct 2025 date. Trust the org listing;
 treat a per-repo "archived today" claim as suspect unless the listing agrees.
+
+## 2026-08-22 — wiki-curator update run
+
+**Stubs created (3):**
+- `loopscope` (agentic-frameworks; stacks langgraph, agentic, cli) — local live dashboard for LangGraph graphs and Ralph loops, in-process on :7788, ring buffer over a websocket, JSONL record/replay. The design invariant is non-invasiveness: `attach()` appends a callback handler to an existing config rather than wrapping nodes, `raise_error=False` and `publish()` swallows its own exceptions, so a broken dashboard cannot take down the run. `RalphLoop` makes **stall** a first-class terminator alongside `done()`/`max_iters`/`max_seconds`. Measurement limits (node identity via `graph:step:N` filtering, edge traversal inferred from execution order, truncated+redacted state deltas) documented rather than hidden.
+- `stride-lite` (ai-security; stacks langgraph, agentic, pentest, compliance, mlx) — STRIDE/DREAD threat models + ATT&CK-templated kill-chain scenarios + a linked-note Vault with a phase × lane Campaign Score and deterministic HTML/SVG export. v2.1 adds buy-side agent-runtime templates (MNPI exfil, MCP abuse, shadow agents, poisoned copilot). Unusually candid limits section: the three scenario QA nodes auto-approve, the default CVE feed is one sample record, mistyped ATT&CK T-IDs are flagged not rewritten. Demo data is synthetic by construction (ACME `APP-*`, project-native `SL-xx` controls); Contingency Atlas explicitly carved out as separate and non-public.
+- `singularity-atlas` (agentic-frameworks; stacks langgraph, agentic, rag, cli) — feed-fusion situational awareness for the AI build-out: globe, eight vector panels, composite 0–100 Singularity Index with a Stross epoch dial, convergence radar (entities crossing ≥2 streams in 72h), and a locally-written Daily Loop. LangGraph → Neo4j, APScheduler *in-process* rather than cron so ingest stops when uvicorn does, LLM optional with heuristic fallback throughout. Draws an explicit third-party-content boundary: Apache-2.0 covers repo code only, `ref/` gitignored and never redistributed; tip commit (2026-08-19) is "Stop publishing Accelerando".
+
+**Stubs refreshed:** none — `detect_changes.py` reported 0 `updated_repos`; every tracked repo's tip commit still matches its stub's `last_commit_date`.
+
+**Archived-repo purge (11).** All archived on GitHub 2026-08-18, confirmed by two independent signals (org listing pill *and* the repository's own archive banner):
+
+| Stub | Category |
+|---|---|
+| `venture-pathfinder` | agentic-frameworks |
+| `n8n2langraph` | agentic-frameworks |
+| `bonsai-ternary-27b-dgx` | local-inference-dgx |
+| `dflash-mlx-trial` | local-inference-mlx |
+| `bonsai-image-ternary-4b-mlx-2bit` | local-inference-mlx |
+| `ltx-2-3-mlx` | local-inference-mlx |
+| `stable-audio-3` | local-inference-mlx |
+| `lance-3b-video-bf16` | local-inference-mlx |
+| `audiobook-generator` | local-inference-mlx |
+| `animated-gif-creator` | developer-tools |
+| `nemotron-parse-spark` | developer-tools |
+
+**Wiki pages:**
+- `local-inference-mlx.md` — 18→12 repos; summary rewritten (the media-wrapper thread lost its image-generation, text-to-video, audio-generation, audiobook and speculative-decoding arms in one day); 6 claims + 6 source defs removed; Sulphur 2 Base reframed as the last surviving `ltx-2-mlx` consumer; the deepseek-v4 BOS-guard open question dropped its Venture Pathfinder arm
+- `local-mlx-wrapper-pattern.md` — 8→4 repos using the pattern; ports table 7→4 rows; variations table lost the PrismML, Gradio and dual-pipeline rows; summary now records that the pattern outlived four of its wrappers
+- `agentic-frameworks.md` — 8 repos held steady (−2 archived, +2 new); summary rewritten; 10 new claims across loopscope and The Singularity Atlas; N8n2LangGraph open question dropped as moot; command-deck question recounted 4→5 and re-listed; 2 new open questions (should ralph-dgx hook loopscope; did Pathfinder's "graph is derived state, not the record" discipline survive anywhere)
+- `ai-security-pentesting.md` — +5 STRIDE-Lite claims; summary extended to name threat modeling; +2 open questions (rubber-stamp QA nodes as a home for the deterministic-finding-then-local-model-ruling pattern; one agent-runtime technique catalog or three)
+- `developer-tools.md` — 5→3 repos; summary rewritten (format-conversion and media-utility threads now both retired; what remains treats repositories and files as first-class objects); 4 claims + 2 source defs removed; Nemotron/DeepSeek-VL2 comparison question dropped as moot; Cleanroom's loopback-posture claim re-anchored from Venture Pathfinder to STRIDE-Lite
+- `local-inference-dgx.md` — 3→2 repos; summary rewritten; 2 claims + 1 source def removed; the MLX-media-wrapper DGX-sibling question noted as possibly answering itself by attrition
+- `Home.md` — 52→44 live repos, 7→18 archived; 3 rows added, 11 removed; stack counts recomputed and re-sorted (agentic 24, langgraph 24, mlx 16, cli 13, compliance 12, oscal 9, pentest 8, dgx 7, rag 5, converter 3, mcp 2 — mlx took the biggest hit, 20→16)
+- `Index.md` — 11 stub rows removed, 3 added
+
+**Lint fixes:**
+- `Home.md` carried an orphan row for `deepseekvl2-PDF-OCR-private`, whose stub was deleted in the 2026-08-18 purge but whose table row was never removed — the header said 52 while the tables held 53. Removed; the two now agree.
+- 6 `[[wikilink]]` cross-references to purged stubs removed from 5 surviving stubs (`ai-os-1`, `longcat-video-avatar-1-5-mlx` ×2, `ace-step-1-5-mlx`, `mlx-youtubescribe`, `tars-ai`).
+
+**Method note — the previous run's archive call was wrong, and this is why.**
+The 2026-08-18 entry recorded `stable-audio-3` and `animated-GIF-Creator` as *false positives*: their repository pages showed an archive banner dated that same day, the org listing showed them live, and the run concluded the banner was fabricated. Today both signals agree they are archived, dated 2026-08-18. The org listing was the unreliable half: fetching
+`https://github.com/orgs/sw30labs/repositories?type=public` still returns a **stale cached snapshot** — 59 repos, newest row 2026-07-29, missing `AI-OS-1` and `cleanroom` (ingested 2026-08-18) as well as all three repos ingested today. Adding a `sort` parameter returns the live page: 64 repos over 3 pages, internally consistent with its own header count.
+
+Revised guidance, superseding "trust the org listing":
+- The org listing is authoritative for **repo names** (union across pages matched the header exactly, 30+30+4=64) but its **status pills are not** — three fetches of the same listing disagreed with each other, and `?type=archived` returned only 9 of the ≥16 genuinely archived repos.
+- The **per-repo archive banner is the reliable signal** when asked as a strict yes/no with a control. This run validated the probe against two knowns before trusting it: `NVD-Extractor` (archived, returned YES with its true 2025-09-22 date) and `articles-published` (live, returned NO). Both correct.
+- The "archived *today* = hallucination" heuristic is too blunt. It fails exactly when the owner archives a batch on the day a run happens, which is what happened on 2026-08-18. Prefer agreement between two independent signals over any single date heuristic.
+- 5 repos remain **contested** and were deliberately left in place: `STTbench`, `longcat-video-avatar-1-5-mlx`, `ace-step-1-5-mlx`, `sst-autoresearch`, `qwenbench-mlx`. The org listing marks them archived; their own repository pages show no archive banner. Re-check next run.
+
+**Other:**
+- Articles: 34 sources ↔ 34 pages matched via `source_file`; no new articles since 2026-07-29; timeline untouched per the stability rule; `articles-published` stub `last_commit_date` unchanged
+- Sitemap.md + Sitemap-Stacks.md regenerated (pages added and removed)
+- Verification: no broken wikilinks introduced, no dangling `[^src:]` citations, no source defs pointing at missing stub files, no orphan stubs, no unindexed pages, taxonomy valid (0 missing/bad categories, 0 bad stacks). `detect_changes.py` reports a fully reconciled tree. The only dangling link in the wiki remains the pre-existing `wiki-vs-rag.stub.md → [[wiki-curator]]`.
+- Run environment: cloud session — fresh temp workspace, thin blob-filtered clones for date detection, full depth-1 clones for the 3 new repos; archived repos' clones deleted after the purge so they stop registering as new
+- Known issues carried: 22 article pages past the 90-day freshness threshold (static content, expected); 13 article stubs without `stacks:` (informational)
