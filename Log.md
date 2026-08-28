@@ -718,3 +718,16 @@ Not a full curator ingest. In-place rewrite of the existing `oscal-compliance` c
 ## 2026-08-28 — oscal-compliance editorial diagrams
 
 Replaced mermaid.ink pipeline PNG with a diagram-design editorial redraw (stone+rust, doc-inline). Added a three-set Venn: authoring disjoint on purpose; only Policy ∩ Evidence is real (oscal-skills-guardrails, oscal-presence-gate). Mermaid remains source of truth (.mmd); HTML+SVG live in Documents/diagrams/oscal-compliance. Wiki page embeds PNG via raw.githubusercontent.com/wiki URLs.
+
+## 2026-08-28 — TSLIT collapsed-lineage page
+
+Not a full curator ingest. New compound page `wiki/tslit/tslit.md` for the TSLIT lineage after Nic archived `tslit` and `tslit-dspy-ar` into live `tslit-dspy-dgx`.
+
+**Shape (not an OSCAL Venn):** short argument, editorial collapse diagram, detective≠target diagram, layer table inside the survivor, history table of archives, Wired vs Still a gap. Archives labeled archived, never equal-billing.
+
+**Home.md:** dropped live rows for the two archives; `tslit-dspy-dgx` blurb corrected (Ollama / Muse-light, not vLLM / Nemotron); dual-platform siblings no longer list tslit-dspy (no public mlx TSLIT repo). Link to [[tslit]].
+
+**Stubs:** archive banners on `tslit` and `tslit-dspy-ar`; live stub refreshed from README/PAPER 2026-08-27.
+
+**Not done:** no product-repo clones, no push. Throwaway wiki clone; wiki-curator never pushes.
+

@@ -9,7 +9,10 @@ ingested: 2026-04-11
 last_commit_date: 2026-04-11
 category: ai-security
 stacks: [langgraph, pentest]
+archived: true
 ---
+
+> **Archived 2026-08-27.** Superseded by [tslit-dspy-dgx](https://github.com/sw30labs/tslit-dspy-dgx). Lineage page: [[tslit]]. Do not open PRs here.
 
 ## Purpose
 Sandboxed evaluation harness for detecting time-based latent behaviors and affiliation bias in local non-US-origin LLMs served through native llama.cpp runtimes. Tests 32 scenarios across 15 probe dates (~3,840 interactions) to surface logic bombs, affiliation bias, censorship, and telemetry injection.

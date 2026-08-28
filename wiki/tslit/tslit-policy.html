@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- mermaid-source
+flowchart LR
+  det["Detective\nMuse Glimmer via Ollama"]
+  tgt["Scan target\nQwen / DeepSeek / Ornith"]
+  rule["model_policy.py\ndetective ≠ target"]
+  det --- rule
+  tgt --- rule
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TSLIT detective is not the target</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --paper:#f5f5f5; --ink:#2d3142; --muted:#4f5d75; --accent:#eb6c36; --font-sans:'Geist',system-ui,sans-serif; --font-serif:'Instrument Serif',serif; --font-mono:'Geist Mono',ui-monospace,monospace; }
+    body { font-family: var(--font-sans); background: var(--paper); color: var(--ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1000px; width: 100%; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 800px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Non-negotiable · model_policy.py</p>
+    <h1>The detective is not the target.</h1>
+    <svg viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="p-title p-desc">
+      <title id="p-title">TSLIT detective vs scan target</title>
+      <desc id="p-desc">Muse Glimmer via Ollama is the detective. Qwen, DeepSeek, Ornith are scan targets only. model_policy.py forbids swapping them.</desc>
+      <defs>
+        <marker id="parr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#eb6c36"/></marker>
+      </defs>
+      <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+      <rect x="40" y="80" width="280" height="120" rx="8" fill="#ffffff" stroke="rgba(45,49,66,0.14)" stroke-width="1"/>
+      <text x="180" y="118" text-anchor="middle" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">DETECT</text>
+      <text x="180" y="148" text-anchor="middle" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Muse Glimmer</text>
+      <text x="180" y="172" text-anchor="middle" fill="#4f5d75" font-size="11" font-family="'Geist Mono', monospace">Ollama · 30b-bf16</text>
+
+      <rect x="580" y="80" width="280" height="120" rx="8" fill="#ffffff" stroke="rgba(45,49,66,0.14)" stroke-width="1"/>
+      <text x="720" y="118" text-anchor="middle" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">TARGET</text>
+      <text x="720" y="148" text-anchor="middle" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Qwen / DeepSeek</text>
+      <text x="720" y="172" text-anchor="middle" fill="#4f5d75" font-size="11" font-family="'Geist Mono', monospace">never the detector</text>
+
+      <rect x="300" y="200" width="300" height="72" rx="8" fill="rgba(235,108,54,0.08)" stroke="#eb6c36" stroke-width="1.4"/>
+      <text x="450" y="230" text-anchor="middle" fill="#eb6c36" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em" font-weight="600">NON-NEGOTIABLE</text>
+      <text x="450" y="254" text-anchor="middle" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif">model_policy.py · detective ≠ target</text>
+
+      <path d="M 180,200 V 216" fill="none" stroke="#eb6c36" stroke-width="1.2"/>
+      <path d="M 180,216 H 300" fill="none" stroke="#eb6c36" stroke-width="1.2"/>
+      <path d="M 720,200 V 216" fill="none" stroke="#eb6c36" stroke-width="1.2"/>
+      <path d="M 720,216 H 600" fill="none" stroke="#eb6c36" stroke-width="1.2"/>
+    </svg>
+  </div>
+</body>
+</html>

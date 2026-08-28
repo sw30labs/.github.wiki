@@ -7,6 +7,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | Page | Path | Type |
 |------|------|------|
 | [[ai-security-pentesting]] | wiki/ai-security/ai-security-pentesting.md | wiki |
+| [[tslit]] | wiki/tslit/tslit.md | wiki |
 | tslit | raw/tslit.stub.md | stub |
 | pentest-regulatory-intel | raw/pentest-regulatory-intel.stub.md | stub |
 | strixresearch | raw/strixresearch.stub.md | stub |

@@ -9,7 +9,10 @@ category: ai-security
 stacks: [pentest, agentic]
 ingested: 2026-07-22
 last_commit_date: 2026-07-21
+archived: true
 ---
+
+> **Archived 2026-08-27.** Superseded by [tslit-dspy-dgx](https://github.com/sw30labs/tslit-dspy-dgx). Lineage page: [[tslit]]. v1.0 manuscript copied to the DGX `whitepaper/v1.0/`. Do not open PRs here.
 
 # TSLIT-DSPy
 
