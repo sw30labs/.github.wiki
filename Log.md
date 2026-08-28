@@ -714,3 +714,7 @@ Not a full curator ingest. In-place rewrite of the existing `oscal-compliance` c
 **Index.md / Sitemap:** untouched. Page title unchanged; Index has no description line to bump. Sitemap not regenerated.
 
 **Not done:** no product-repo clones, no other category factory-roll, no push. Throwaway wiki clone; wiki-curator never pushes.
+
+## 2026-08-28 — oscal-compliance editorial diagrams
+
+Replaced mermaid.ink pipeline PNG with a diagram-design editorial redraw (stone+rust, doc-inline). Added a three-set Venn: authoring disjoint on purpose; only Policy ∩ Evidence is real (oscal-skills-guardrails, oscal-presence-gate). Mermaid remains source of truth (.mmd); HTML+SVG live in Documents/diagrams/oscal-compliance. Wiki page embeds PNG via raw.githubusercontent.com/wiki URLs.

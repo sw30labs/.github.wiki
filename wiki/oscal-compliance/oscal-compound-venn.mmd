@@ -1,0 +1,15 @@
+flowchart TB
+  authoring["OSCAL-as-authoring"]
+  policy["OSCAL-as-policy"]
+  evidence["OSCAL-as-evidence"]
+  lab["oscal-agent-lab"] --> authoring
+  ztl["oscal-zero-trust-lens"] --> authoring
+  cac["oscal-cac-playgd"] --> authoring
+  guard["oscal-agent-guardrails"] --> policy
+  sg["oscal-skills-guardrails"] --> policy
+  sg --> evidence
+  pres["oscal-presence-gate"] --> policy
+  pres --> evidence
+  twin["oscal-digital-twin-playground"] --> evidence
+  dl["driftlab-mlx / driftlab-dgx"] --> evidence
+  intel["genai-regulatory-intel"] -.-> outside["off-spine"]
