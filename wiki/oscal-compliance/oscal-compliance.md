@@ -37,32 +37,27 @@ Ten repositories. They are one control plane at different layers, not a drawer o
 
 ## Layer by layer
 
-Authoring is the policy brain. [[oscal-agent-lab]] builds a FAISS index over 1,196 NIST 800-53 controls and exposes four agents — Q&A, diff, profile generation, validate. [^src:oscal-agent-lab] [[oscal-zero-trust-lens]] classifies SP 800-53 Rev 5 into 7 Zero Trust dimensions and computes coverage against an SSP. [^src:oscal-zero-trust-lens] [[oscal-cac-playgd]] reviews OSCAL diffs PR-style with a risk delta (increase / decrease / neutral) and recommendations. [^src:oscal-cac-playgd] Those five original labs share LangGraph and target Python 3.10+. [^src:oscal-agent-guardrails] [^src:oscal-digital-twin-playground] [^src:oscal-zero-trust-lens] [^src:oscal-agent-lab] [^src:oscal-cac-playgd]
+Same spine as the pipeline. Scan the last column.
 
-Runtime WHAT is [[oscal-agent-guardrails]]: an OSCAL profile as the policy brain; unknown tools are denied by default (allow / deny / needs_approval) — the tool is never invoked unless the profile allows it. [^src:oscal-agent-guardrails]
+| | Layer | Repos | Job | OSCAL as | Non-negotiable |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | **Authoring**<br>*policy brain* | [[oscal-agent-lab]] [^src:oscal-agent-lab]<br>[[oscal-zero-trust-lens]] [^src:oscal-zero-trust-lens]<br>[[oscal-cac-playgd]] [^src:oscal-cac-playgd] | FAISS over 1,196 NIST 800-53 controls (Q&A, diff, profile, validate). SP 800-53 Rev 5 → 7 Zero Trust dimensions vs an SSP. PR-style OSCAL diffs with a risk delta. | catalog / profile / SSP | Humans write what the rest of the plane consumes. |
+| 2 | **WHERE**<br>*ahead of the enforcer* | [[oscal-presence-gate]] [^src:oscal-presence-gate] | Presence verifier before policy. OAuth carries identity, not presence. Stale / absent / unsigned / integrity-failed collapses to unknown. EO 14117 / DOJ DSP. CISA Restricted Transactions (20 controls) + PRES overlay, NIST OSCAL v1.1.3. | profile in, assessment-results observation out | Unknown fails closed for covered data. |
+| 3 | **WHAT**<br>*runtime PEP* | [[oscal-agent-guardrails]] [^src:oscal-agent-guardrails] | OSCAL profile as the policy brain. allow / deny / needs_approval. | profile as policy | Unknown tools are never invoked. |
+| 4 | **Skills**<br>*admission* | [[oscal-skills-guardrails]] [^src:oscal-skills-guardrails] | Same fail-closed pattern, tools → Agent Skills. Dual evidence: static Skillspector + local LLM rubric. Digest-locked. CI emits assessment-results. SG-1…SG-9 mapped to 800-53. | profile + assessment-results | A skill can score 100/A statically and still be denied on meaning. |
+| 5 | **Evidence**<br>*intended vs actual* | [[oscal-digital-twin-playground]] [^src:oscal-digital-twin-playground]<br>[[driftlab]] [^src:driftlab] / [[driftlab-dgx]] [^src:driftlab-dgx] | Twin: SSP vs live YAML → assessment-results + POA&M. DriftLab: live traces vs certified baseline, sandboxed micro-experiments, CA-7. DL-8 meters token / iteration / CPU / wall-clock budgets the baseline already declared. mlx and dgx share the 2.1.0 deterministic path. | assessment-results / POA&M | The LLM is advisory. It never sets a severity or a verdict. |
+| — | **Off-spine** | [[genai-regulatory-intel]] [^src:genai-regulatory-intel] | 4-agent Research → Validate → Reflect → Persist across 16 financial jurisdictions. SQLite + ChromaDB. | *does not emit OSCAL* | Feeds *what* the policy should care about. Stops there. |
 
-Skills admission carries the same whitelist / fail-closed pattern from tools to Agent Skills. [[oscal-skills-guardrails]] drives dual-evidence admission from a single OSCAL profile (SG-1…SG-9, 800-53 mapped): static Skillspector scan plus a local LLM rubric judge, digest-locked integrity, and OSCAL assessment-results as CI build evidence. A skill can score 100/A statically and still be denied on meaning. [^src:oscal-skills-guardrails]
+The five original labs share LangGraph and target Python 3.10+.
 
-Drift and evidence split design-time from runtime, both as assessment-results. [[oscal-digital-twin-playground]] diffs SSP intended against live YAML actual and emits assessment-results plus POA&M fragments. [^src:oscal-digital-twin-playground] DriftLab observes live agent traces against a certified OSCAL baseline, runs sandboxed micro-experiments to prove behavioral drift, keeps the LLM advisory-only (it never sets a severity or verdict), and emits CA-7 assessment-results. [^src:driftlab] DL-8 (SC-6/CA-7) is the runtime meter for budgets the baseline already declared — tokens, iterations, CPU, wall-clock — compiled fail-closed; a stdlib sensor meters spend onto a separate telemetry plane while hard enforcement stays with the platform (cgroup v2, OMLX gateway quotas). [^src:driftlab] [[driftlab]] (`driftlab-mlx`, Apple Silicon / OMLX) and [[driftlab-dgx]] are dual-platform siblings on the same 2.1.0 deterministic path; only the optional advisory narrative layer is retargeted at the host's shared local vLLM stack. [^src:driftlab-dgx]
+### Edges
 
-Runtime WHERE is [[oscal-presence-gate]]: a presence verifier *ahead* of the enforcer. OAuth delegation propagates identity, not presence; stale, absent, unsigned, or integrity-failed location assertions collapse to unknown, and unknown fails closed for covered data (EO 14117 / DOJ Data Security Program). Runtime policy — blocked countries, PT1H attestation window, PT8H delegation TTL — loads from OSCAL files; every decision is an assessment-results observation with the delegation-custody record embedded. The repo ships an unofficial OSCAL encoding of the CISA Security Requirements for Restricted Transactions (Sections I–II, 20 controls) plus a five-control PRES overlay, validated against vendored official NIST OSCAL v1.1.3 schemas. [^src:oscal-presence-gate]
-
-[[genai-regulatory-intel]] is a 4-agent Research → Validate → Reflect → Persist LangGraph state machine with OpenAI Responses API web search that autonomously tracks GenAI regulation across 16 financial jurisdictions; structured data lives in SQLite + ChromaDB. It feeds the policy question; it is not on the OSCAL data-model spine. [^src:genai-regulatory-intel]
-
-Compound edges that are real:
-
-- Guardrails → skills-guardrails: the same whitelist / fail-closed pattern, tools → skills.
-- Guardrails / skills / presence: OSCAL-as-policy (deny by default).
-- Digital-twin + DriftLab: OSCAL-as-evidence (assessment-results). Twin is design-time config drift; DriftLab is runtime behavior drift.
-- Presence-gate sits in front of the enforcer: WHERE then WHAT.
-- DriftLab DL-8 meters the resource budgets the baseline declared.
-
-## What is still unwired
-
-Pattern exists; integration does not. Do not treat these as done.
-
-- [[oscal-digital-twin-playground]] and [[oscal-zero-trust-lens]] findings do not automatically feed [[oscal-cac-playgd]] remediation.
-- [[oscal-agent-guardrails]] is not yet dropped in as the shared runtime PEP for the other tools.
+| Wired | Still a gap |
+| --- | --- |
+| Guardrails pattern copied to skills (tools → skills, same deny-by-default) | Twin / Zero-Trust findings do not auto-feed [[oscal-cac-playgd]] remediation |
+| Presence sits *ahead* of the enforcer (WHERE then WHAT) | [[oscal-agent-guardrails]] is not yet the shared runtime PEP for the other tools |
+| Twin (config drift) and DriftLab (behavior drift) both emit assessment-results | |
+| DriftLab DL-8 meters budgets the baseline already declared | |
 
 ## Family
 
