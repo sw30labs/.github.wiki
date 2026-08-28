@@ -1,15 +1,13 @@
----
+<!--
 id: oscal-compliance
 title: OSCAL & Compliance
 tags: [oscal, nist, security, compliance, langgraph, langchain, zero-trust, digital-twin, rag, faiss, vllm, cuda]
 created: 2026-04-11
 updated: 2026-08-28
 freshness: fresh
----
+-->
 
 # OSCAL & Compliance
-
-## The argument
 
 Ten repositories. They are one control plane at different layers, not a drawer of toys. OSCAL is the shared data model: catalogs and profiles at authoring time, the policy brain at runtime (deny by default), and assessment-results when intended state and live behavior disagree. [[genai-regulatory-intel]] sits adjacent — it feeds *what* the policy should care about and does not emit OSCAL. [^src:genai-regulatory-intel]
 
@@ -17,7 +15,27 @@ Ten repositories. They are one control plane at different layers, not a drawer o
 
 ![OSCAL compound pipeline — authoring fans into WHERE-then-WHAT and skills admission, both landing in drift/evidence](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-pipeline.png)
 
-*Editorial redraw (diagram-design, not mermaid.ink). [[genai-regulatory-intel]] feeds authoring off-spine. Authoring fans into the request path (WHERE then WHAT) and skills admission in parallel; both land in drift/evidence. Mermaid source: [oscal-compound-pipeline.mmd](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-pipeline.mmd). SVG: [oscal-compound-pipeline.svg](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-pipeline.svg).*
+*[[genai-regulatory-intel]] feeds authoring off-spine. Authoring fans into the request path (WHERE then WHAT) and skills admission in parallel; both land in drift/evidence.*
+
+## Three uses of OSCAL
+
+![Three uses of OSCAL — authoring is disjoint; Policy ∩ Evidence is skills-guardrails and presence-gate](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-venn.png)
+
+*Authoring is disjoint on purpose. The only real overlap is Policy ∩ Evidence: [[oscal-skills-guardrails]] (admission + CI assessment-results) and [[oscal-presence-gate]] (fail-closed WHERE + observations). [[genai-regulatory-intel]] stays outside.*
+
+**OSCAL-as-authoring** — write and review the artifacts the rest of the plane consumes.
+
+[[oscal-agent-lab]] · [[oscal-zero-trust-lens]] · [[oscal-cac-playgd]]
+
+**OSCAL-as-policy** — deny by default; unknown is not a maybe.
+
+[[oscal-agent-guardrails]] · [[oscal-skills-guardrails]] · [[oscal-presence-gate]]
+
+**OSCAL-as-evidence** — intended vs actual, as assessment-results.
+
+[[oscal-digital-twin-playground]] · [[driftlab]] · [[driftlab-dgx]] · [[oscal-skills-guardrails]] · [[oscal-presence-gate]]
+
+## Layer by layer
 
 Authoring is the policy brain. [[oscal-agent-lab]] builds a FAISS index over 1,196 NIST 800-53 controls and exposes four agents — Q&A, diff, profile generation, validate. [^src:oscal-agent-lab] [[oscal-zero-trust-lens]] classifies SP 800-53 Rev 5 into 7 Zero Trust dimensions and computes coverage against an SSP. [^src:oscal-zero-trust-lens] [[oscal-cac-playgd]] reviews OSCAL diffs PR-style with a risk delta (increase / decrease / neutral) and recommendations. [^src:oscal-cac-playgd] Those five original labs share LangGraph and target Python 3.10+. [^src:oscal-agent-guardrails] [^src:oscal-digital-twin-playground] [^src:oscal-zero-trust-lens] [^src:oscal-agent-lab] [^src:oscal-cac-playgd]
 
@@ -38,26 +56,6 @@ Compound edges that are real:
 - Digital-twin + DriftLab: OSCAL-as-evidence (assessment-results). Twin is design-time config drift; DriftLab is runtime behavior drift.
 - Presence-gate sits in front of the enforcer: WHERE then WHAT.
 - DriftLab DL-8 meters the resource budgets the baseline declared.
-
-## Three uses of OSCAL
-
-![Three uses of OSCAL — authoring is disjoint; Policy ∩ Evidence is skills-guardrails and presence-gate](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-venn.png)
-
-*Authoring is disjoint on purpose. The only real overlap is Policy ∩ Evidence: [[oscal-skills-guardrails]] (admission + CI assessment-results) and [[oscal-presence-gate]] (fail-closed WHERE + observations). [[genai-regulatory-intel]] stays outside and does not emit OSCAL. Mermaid source: [oscal-compound-venn.mmd](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-venn.mmd). SVG: [oscal-compound-venn.svg](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-venn.svg).*
-
-**OSCAL-as-authoring** — write and review the artifacts the rest of the plane consumes.
-
-[[oscal-agent-lab]] · [[oscal-zero-trust-lens]] · [[oscal-cac-playgd]]
-
-**OSCAL-as-policy** — deny by default; unknown is not a maybe.
-
-[[oscal-agent-guardrails]] · [[oscal-skills-guardrails]] · [[oscal-presence-gate]]
-
-**OSCAL-as-evidence** — intended vs actual, as assessment-results.
-
-[[oscal-digital-twin-playground]] · [[driftlab]] · [[driftlab-dgx]] · [[oscal-skills-guardrails]] · [[oscal-presence-gate]]
-
-**Outside:** [[genai-regulatory-intel]] feeds *what* the policy should care about. It does not emit OSCAL.
 
 ## What is still unwired
 
