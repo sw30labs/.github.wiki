@@ -15,9 +15,9 @@ Ten repositories. They are one control plane at different layers, not a drawer o
 
 ## How they compound
 
-![OSCAL compound pipeline — authoring, runtime WHAT, skills admission, drift/evidence, runtime WHERE](oscal-compound-pipeline.png)
+![OSCAL compound pipeline — authoring, runtime WHAT, skills admission, drift/evidence, runtime WHERE](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-pipeline.png)
 
-*Top to bottom. [[genai-regulatory-intel]] feeds authoring off-spine. Authoring fans into the request path (WHERE then WHAT) and skills admission in parallel; both land in drift/evidence. Source of truth: [oscal-compound-pipeline.mmd](oscal-compound-pipeline.mmd).*
+*Top to bottom. [[genai-regulatory-intel]] feeds authoring off-spine. Authoring fans into the request path (WHERE then WHAT) and skills admission in parallel; both land in drift/evidence. Source of truth: [oscal-compound-pipeline.mmd](https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/oscal-compliance/oscal-compound-pipeline.mmd).*
 
 Authoring is the policy brain. [[oscal-agent-lab]] builds a FAISS index over 1,196 NIST 800-53 controls and exposes four agents — Q&A, diff, profile generation, validate. [^src:oscal-agent-lab] [[oscal-zero-trust-lens]] classifies SP 800-53 Rev 5 into 7 Zero Trust dimensions and computes coverage against an SSP. [^src:oscal-zero-trust-lens] [[oscal-cac-playgd]] reviews OSCAL diffs PR-style with a risk delta (increase / decrease / neutral) and recommendations. [^src:oscal-cac-playgd] Those five original labs share LangGraph and target Python 3.10+. [^src:oscal-agent-guardrails] [^src:oscal-digital-twin-playground] [^src:oscal-zero-trust-lens] [^src:oscal-agent-lab] [^src:oscal-cac-playgd]
 
