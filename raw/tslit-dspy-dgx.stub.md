@@ -26,7 +26,6 @@ dspy, python-dotenv, Ollama at 127.0.0.1:11434. Python >=3.12; package 0.2.0; 10
 No CI workflows in-repo.
 
 ## Entities and topics
-- [[tslit-dspy-ar]] — the upstream DSPy analyzer this ports
-- [[tslit]] — v0.1 origin
+- [[tslit]] — collapsed lineage page (archived siblings as history)
 - [[driftlab-dgx]] — same DGX host conventions and shared local vLLM stack
 - Tags: [python, security, llm, dspy, ollama, cuda, pentesting]

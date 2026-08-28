@@ -21,8 +21,6 @@ and are no longer tracked — the pattern outlived them.
 ## Repos using this pattern
 - [[sulphur-2-base]] — video generation (Sulphur 2 via ltx-2-mlx)
 - [[supertonic-3-mlx]] — TTS (Supertonic 3 via supertonic_mlx graph executor)
-- [[ace-step-1-5-mlx]] — text-to-song with vocals (ACE Studio/StepFun ACE-Step 1.5)
-- [[longcat-video-avatar-1-5-mlx]] — talking-avatar video (LongCat 1.5 via longcat-avatar-mlx)
 
 ## Canonical directory layout
 

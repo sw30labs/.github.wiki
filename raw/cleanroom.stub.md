@@ -8,7 +8,7 @@ framework: LangGraph (+ OpenAI-compatible oMLX / vLLM backends)
 category: developer-tools
 stacks: [langgraph, agentic, cli, mlx, dgx]
 ingested: 2026-08-18
-last_commit_date: 2026-08-13
+last_commit_date: 2026-08-27
 ---
 
 # Cleanroom

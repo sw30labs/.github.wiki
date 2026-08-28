@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-08-22
+updated: 2026-08-28
 freshness: fresh
 ---
 
@@ -23,42 +23,38 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| Agentic | 24 |
-| LangGraph / LangChain | 24 |
-| Apple MLX | 16 |
-| CLI / Tooling | 13 |
+| Agentic | 23 |
+| LangGraph / LangChain | 23 |
+| Apple MLX | 13 |
 | Compliance | 12 |
+| CLI / Tooling | 10 |
 | OSCAL | 9 |
-| Pentest | 8 |
-| NVIDIA DGX Spark | 7 |
+| NVIDIA DGX Spark | 8 |
+| Pentest | 7 |
 | RAG | 5 |
-| Converter | 3 |
+| Converter | 2 |
 | MCP | 2 |
 | _Unclassified_ | 1 |
 
 ## Apple MLX
 
-`mlx` — 16 repos (12 primary, 4 secondary).
+`mlx` — 13 repos (8 primary, 5 secondary).
 
 ```mermaid
 graph LR
     s_mlx(["Apple MLX"])
-    r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
-    s_mlx --> r_ace_step_1_5_mlx
     r_cleanroom("Cleanroom")
     s_mlx -.-> r_cleanroom
+    r_langgraph_stride("LangGraph_STRIDE")
+    s_mlx -.-> r_langgraph_stride
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
     s_mlx --> r_local_mlx_responsesAPI_server
-    r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
-    s_mlx --> r_longcat_video_avatar_1_5_mlx
     r_mlx_distillation_explained("MLX Distillation Explained")
     s_mlx --> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
     s_mlx --> r_mlx_youtubescribe
     r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
     s_mlx --> r_qwen3_vl_python_ocr_script_mlx
-    r_qwenbench_mlx("QwenBench MLX")
-    s_mlx --> r_qwenbench_mlx
     r_screenlens("ScreenLens")
     s_mlx --> r_screenlens
     r_skillspector_trial("Skillspector")
@@ -67,8 +63,6 @@ graph LR
     s_mlx -.-> r_stride_lite
     r_strix_omlx("strix-omlx")
     s_mlx -.-> r_strix_omlx
-    r_sttbench("STTbench")
-    s_mlx --> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
     s_mlx --> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")
@@ -76,7 +70,7 @@ graph LR
     r_tars_ai("TARS-AI")
     s_mlx --> r_tars_ai
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_skillspector_trial,r_stride_lite,r_strix_omlx secondary;
+    class r_cleanroom,r_langgraph_stride,r_skillspector_trial,r_stride_lite,r_strix_omlx secondary;
 ```
 
 ## OSCAL
@@ -108,7 +102,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 24 repos (7 primary, 17 secondary).
+`agentic` — 23 repos (6 primary, 17 secondary).
 
 ```mermaid
 graph LR
@@ -131,6 +125,8 @@ graph LR
     s_agentic --> r_genai_regulatory_intel
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
     s_agentic -.-> r_langgraph_checkpoints_vs_stores
+    r_langgraph_stride("LangGraph_STRIDE")
+    s_agentic -.-> r_langgraph_stride
     r_loopscope("loopscope")
     s_agentic -.-> r_loopscope
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
@@ -147,33 +143,31 @@ graph LR
     s_agentic -.-> r_singularity_atlas
     r_skillspector_trial("Skillspector")
     s_agentic --> r_skillspector_trial
-    r_sst_autoresearch("SST-AutoResearch")
-    s_agentic --> r_sst_autoresearch
     r_stride_lite("STRIDE-Lite")
     s_agentic -.-> r_stride_lite
     r_strix_omlx("strix-omlx")
     s_agentic -.-> r_strix_omlx
     r_tars_ai("TARS-AI")
     s_agentic -.-> r_tars_ai
-    r_tslit_dspy_ar("TSLIT-DSPy (AutoResearch)")
-    s_agentic -.-> r_tslit_dspy_ar
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     s_agentic -.-> r_tslit_dspy_dgx
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_agentic_ai_pentesting,r_ai_os_1,r_cleanroom,r_driftlab,r_driftlab_dgx,r_langgraph_checkpoints_vs_stores,r_loopscope,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_presence_gate,r_oscal_skills_guardrails,r_singularity_atlas,r_stride_lite,r_strix_omlx,r_tars_ai,r_tslit_dspy_ar,r_tslit_dspy_dgx secondary;
+    class r_agentic_ai_pentesting,r_ai_os_1,r_cleanroom,r_driftlab,r_driftlab_dgx,r_langgraph_checkpoints_vs_stores,r_langgraph_stride,r_loopscope,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_presence_gate,r_oscal_skills_guardrails,r_singularity_atlas,r_stride_lite,r_strix_omlx,r_tars_ai,r_tslit_dspy_dgx secondary;
 ```
 
 ## Pentest
 
-`pentest` — 8 repos (6 primary, 2 secondary).
+`pentest` — 7 repos (5 primary, 2 secondary).
 
 ```mermaid
 graph LR
     s_pentest(["Pentest"])
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
     s_pentest --> r_agentic_ai_pentesting
+    r_langgraph_stride("LangGraph_STRIDE")
+    s_pentest -.-> r_langgraph_stride
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_pentest --> r_pentest_regulatory_intel
     r_stride_lite("STRIDE-Lite")
@@ -182,14 +176,10 @@ graph LR
     s_pentest --> r_strix_omlx
     r_strixresearch("Strix Research")
     s_pentest --> r_strixresearch
-    r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
-    s_pentest -.-> r_tslit
-    r_tslit_dspy_ar("TSLIT-DSPy (AutoResearch)")
-    s_pentest --> r_tslit_dspy_ar
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     s_pentest --> r_tslit_dspy_dgx
     classDef secondary stroke-dasharray: 5 3;
-    class r_stride_lite,r_tslit secondary;
+    class r_langgraph_stride,r_stride_lite secondary;
 ```
 
 ## Compliance
@@ -265,7 +255,7 @@ graph LR
 
 ## LangGraph / LangChain
 
-`langgraph` — 24 repos (6 primary, 18 secondary).
+`langgraph` — 23 repos (6 primary, 17 secondary).
 
 ```mermaid
 graph LR
@@ -284,6 +274,8 @@ graph LR
     s_langgraph -.-> r_genai_regulatory_intel
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
     s_langgraph --> r_langgraph_checkpoints_vs_stores
+    r_langgraph_stride("LangGraph_STRIDE")
+    s_langgraph --> r_langgraph_stride
     r_loopscope("loopscope")
     s_langgraph --> r_loopscope
     r_mlx_distillation_explained("MLX Distillation Explained")
@@ -312,19 +304,15 @@ graph LR
     s_langgraph -.-> r_screenlens
     r_singularity_atlas("The Singularity Atlas")
     s_langgraph --> r_singularity_atlas
-    r_sst_autoresearch("SST-AutoResearch")
-    s_langgraph -.-> r_sst_autoresearch
     r_stride_lite("STRIDE-Lite")
     s_langgraph --> r_stride_lite
-    r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
-    s_langgraph --> r_tslit
     classDef secondary stroke-dasharray: 5 3;
-    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_presence_gate,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_screen_lens_dgx,r_screenlens,r_sst_autoresearch secondary;
+    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_presence_gate,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_screen_lens_dgx,r_screenlens secondary;
 ```
 
 ## Converter
 
-`converter` — 3 repos (0 primary, 3 secondary).
+`converter` — 2 repos (0 primary, 2 secondary).
 
 ```mermaid
 graph LR
@@ -333,27 +321,21 @@ graph LR
     s_converter -.-> r_mlx_youtubescribe
     r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
     s_converter -.-> r_qwen3_vl_python_ocr_script_mlx
-    r_sttbench("STTbench")
-    s_converter -.-> r_sttbench
     classDef secondary stroke-dasharray: 5 3;
-    class r_mlx_youtubescribe,r_qwen3_vl_python_ocr_script_mlx,r_sttbench secondary;
+    class r_mlx_youtubescribe,r_qwen3_vl_python_ocr_script_mlx secondary;
 ```
 
 ## CLI / Tooling
 
-`cli` — 13 repos (1 primary, 12 secondary).
+`cli` — 10 repos (1 primary, 9 secondary).
 
 ```mermaid
 graph LR
     s_cli(["CLI / Tooling"])
-    r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
-    s_cli -.-> r_ace_step_1_5_mlx
     r_cleanroom("Cleanroom")
     s_cli -.-> r_cleanroom
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     s_cli -.-> r_deepagent_azure_cli
-    r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
-    s_cli -.-> r_longcat_video_avatar_1_5_mlx
     r_loopscope("loopscope")
     s_cli -.-> r_loopscope
     r_oscal_presence_gate("OSCAL Presence Gate")
@@ -366,19 +348,17 @@ graph LR
     s_cli --> r_repobundle
     r_singularity_atlas("The Singularity Atlas")
     s_cli -.-> r_singularity_atlas
-    r_sttbench("STTbench")
-    s_cli -.-> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
     s_cli -.-> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_cli -.-> r_supertonic_3_mlx
     classDef secondary stroke-dasharray: 5 3;
-    class r_ace_step_1_5_mlx,r_cleanroom,r_deepagent_azure_cli,r_longcat_video_avatar_1_5_mlx,r_loopscope,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_sttbench,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_cleanroom,r_deepagent_azure_cli,r_loopscope,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## NVIDIA DGX Spark
 
-`dgx` — 7 repos (2 primary, 5 secondary).
+`dgx` — 8 repos (2 primary, 6 secondary).
 
 ```mermaid
 graph LR
@@ -389,6 +369,8 @@ graph LR
     s_dgx -.-> r_cleanroom
     r_driftlab_dgx("DriftLab DGX")
     s_dgx -.-> r_driftlab_dgx
+    r_langgraph_stride("LangGraph_STRIDE")
+    s_dgx -.-> r_langgraph_stride
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
     s_dgx -.-> r_ralph_dgx
     r_screen_lens_dgx("ScreenLens-DGX")
@@ -398,7 +380,7 @@ graph LR
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     s_dgx -.-> r_tslit_dspy_dgx
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_driftlab_dgx,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx secondary;
+    class r_cleanroom,r_driftlab_dgx,r_langgraph_stride,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx secondary;
 ```
 
 ## Unclassified

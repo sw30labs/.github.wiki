@@ -8,15 +8,14 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 |------|------|------|
 | [[ai-security-pentesting]] | wiki/ai-security/ai-security-pentesting.md | wiki |
 | [[tslit]] | wiki/tslit/tslit.md | wiki |
-| tslit | raw/tslit.stub.md | stub |
 | pentest-regulatory-intel | raw/pentest-regulatory-intel.stub.md | stub |
 | strixresearch | raw/strixresearch.stub.md | stub |
 | agentic-ai-pentesting | raw/agentic-ai-pentesting.stub.md | stub |
 | skillspector-trial | raw/skillspector-trial.stub.md | stub |
 | strix-omlx | raw/strix-omlx.stub.md | stub |
-| tslit-dspy-ar | raw/tslit-dspy-ar.stub.md | stub |
 | tslit-dspy-dgx | raw/tslit-dspy-dgx.stub.md | stub |
 | stride-lite | raw/stride-lite.stub.md | stub |
+| langgraph-stride | raw/langgraph-stride.stub.md | stub |
 
 ## OSCAL & Compliance
 
@@ -42,7 +41,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[singularity-atlas]] | wiki/singularity-atlas/singularity-atlas.md | wiki |
 | agent-stack | raw/agent-stack.stub.md | stub |
 | deepagent-azure-cli | raw/deepagent-azure-cli.stub.md | stub |
-| sst-autoresearch | raw/sst-autoresearch.stub.md | stub |
 | ralph-dgx | raw/ralph-dgx.stub.md | stub |
 | wiki-vs-rag | raw/wiki-vs-rag.stub.md | stub |
 | langgraph-checkpoints-vs-stores | raw/langgraph-checkpoints-vs-stores.stub.md | stub |
@@ -57,16 +55,12 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[local-mlx-wrapper-pattern]] | wiki/local-inference-mlx/local-mlx-wrapper-pattern.md | wiki |
 | tars-ai | raw/tars-ai.stub.md | stub |
 | screenlens | raw/screenlens.stub.md | stub |
-| qwenbench-mlx | raw/qwenbench-mlx.stub.md | stub |
 | mlx-distillation-explained | raw/mlx-distillation-explained.stub.md | stub |
 | local-mlx-responsesAPI-server | raw/local-mlx-responsesAPI-server.stub.md | stub |
 | qwen3-vl-python-ocr-script-mlx | raw/qwen3-vl-python-ocr-script-mlx.stub.md | stub |
 | mlx-youtubescribe | raw/mlx-youtubescribe.stub.md | stub |
 | sulphur-2-base | raw/sulphur-2-base.stub.md | stub |
 | supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
-| sttbench | raw/sttbench.stub.md | stub |
-| ace-step-1-5-mlx | raw/ace-step-1-5-mlx.stub.md | stub |
-| longcat-video-avatar-1-5-mlx | raw/longcat-video-avatar-1-5-mlx.stub.md | stub |
 
 ## Local Inference & DGX Spark
 

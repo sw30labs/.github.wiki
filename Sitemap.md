@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-08-22
+updated: 2026-08-28
 freshness: fresh
 ---
 
@@ -21,13 +21,13 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>9 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>8 repos · 12 articles"]
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
-    cat_agentic_frameworks["Agentic Frameworks<br/>8 repos · 4 articles"]
+    cat_agentic_frameworks["Agentic Frameworks<br/>7 repos · 4 articles"]
     root --> cat_agentic_frameworks
-    cat_local_inference_mlx["Local Inference & MLX<br/>12 repos · 5 articles"]
+    cat_local_inference_mlx["Local Inference & MLX<br/>8 repos · 5 articles"]
     root --> cat_local_inference_mlx
     cat_local_inference_dgx["Local Inference & DGX Spark<br/>2 repos · 0 articles"]
     root --> cat_local_inference_dgx
@@ -46,13 +46,15 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 9 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 8 repos, 12 articles.
 
 ```mermaid
 graph LR
     p_ai_security["AI Security & Pentesting"]
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
     p_ai_security --> r_agentic_ai_pentesting
+    r_langgraph_stride("LangGraph_STRIDE")
+    p_ai_security --> r_langgraph_stride
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     p_ai_security --> r_pentest_regulatory_intel
     r_skillspector_trial("Skillspector")
@@ -63,10 +65,6 @@ graph LR
     p_ai_security --> r_strix_omlx
     r_strixresearch("Strix Research")
     p_ai_security --> r_strixresearch
-    r_tslit("TSLIT (Time-Shift LLM Integrity Tes…")
-    p_ai_security --> r_tslit
-    r_tslit_dspy_ar("TSLIT-DSPy (AutoResearch)")
-    p_ai_security --> r_tslit_dspy_ar
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     p_ai_security --> r_tslit_dspy_dgx
     a_agentic_pentesting_layer7[/"Agentic AI Pentesting for Layer 7: …"/]
@@ -128,7 +126,7 @@ graph LR
 
 ## Agentic Frameworks
 
-Category page: [[agentic-frameworks]] — 8 repos, 4 articles.
+Category page: [[agentic-frameworks]] — 7 repos, 4 articles.
 
 ```mermaid
 graph LR
@@ -145,8 +143,6 @@ graph LR
     p_agentic_frameworks --> r_ralph_dgx
     r_singularity_atlas("The Singularity Atlas")
     p_agentic_frameworks --> r_singularity_atlas
-    r_sst_autoresearch("SST-AutoResearch")
-    p_agentic_frameworks --> r_sst_autoresearch
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     p_agentic_frameworks --> r_wiki_vs_rag
     a_72_hour_civilization_agents[/"The 72-Hour Civilization: How Auton…"/]
@@ -161,29 +157,21 @@ graph LR
 
 ## Local Inference & MLX
 
-Category page: [[local-inference-mlx]] — 12 repos, 5 articles.
+Category page: [[local-inference-mlx]] — 8 repos, 5 articles.
 
 ```mermaid
 graph LR
     p_local_inference_mlx["Local Inference & MLX"]
-    r_ace_step_1_5_mlx("ACE-Step 1.5 MLX")
-    p_local_inference_mlx --> r_ace_step_1_5_mlx
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
     p_local_inference_mlx --> r_local_mlx_responsesAPI_server
-    r_longcat_video_avatar_1_5_mlx("LongCat Video Avatar 1.5 MLX")
-    p_local_inference_mlx --> r_longcat_video_avatar_1_5_mlx
     r_mlx_distillation_explained("MLX Distillation Explained")
     p_local_inference_mlx --> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
     p_local_inference_mlx --> r_mlx_youtubescribe
     r_qwen3_vl_python_ocr_script_mlx("Qwen3 VL OCR Script (MLX)")
     p_local_inference_mlx --> r_qwen3_vl_python_ocr_script_mlx
-    r_qwenbench_mlx("QwenBench MLX")
-    p_local_inference_mlx --> r_qwenbench_mlx
     r_screenlens("ScreenLens")
     p_local_inference_mlx --> r_screenlens
-    r_sttbench("STTbench")
-    p_local_inference_mlx --> r_sttbench
     r_sulphur_2_base("Sulphur 2 Base Local")
     p_local_inference_mlx --> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")

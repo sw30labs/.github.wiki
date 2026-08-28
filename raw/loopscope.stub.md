@@ -8,7 +8,7 @@ framework: FastAPI + uvicorn + websockets (LangGraph optional)
 category: agentic-frameworks
 stacks: [langgraph, agentic, cli]
 ingested: 2026-08-22
-last_commit_date: 2026-08-21
+last_commit_date: 2026-08-23
 ---
 
 # loopscope

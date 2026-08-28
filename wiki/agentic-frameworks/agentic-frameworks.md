@@ -3,20 +3,20 @@ id: agentic-frameworks
 title: Agentic Frameworks
 tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark, vllm, cuda, fastapi]
 created: 2026-04-11
-updated: 2026-08-22
+updated: 2026-08-28
 freshness: fresh
 ---
 
 # Agentic Frameworks
 
 ## Summary
-Eight repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through coding assistants (DeepAgent Azure CLI on Azure/MLX, RalphDGX on DGX Spark/vLLM), voice-analysis research loops (SST-AutoResearch), a head-to-head benchmark of agentic-RAG against three retrieval baselines (Wiki-vs-RAG), a runnable checkpoints-vs-stores reference, live in-process observability for graphs and Ralph loops (loopscope), and feed-fusion situational awareness over a Neo4j entity graph (The Singularity Atlas). LangGraph is the sole dominant orchestration framework here. Two members left in August 2026 — N8n2LangGraph and Venture Pathfinder were archived on 2026-08-18 and are no longer tracked. Tool-loop budgets, Karpathy-style autoresearch loops, and hand-rolled loopback command decks recur across the set.
+Repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through coding assistants (DeepAgent Azure CLI on Azure/MLX, RalphDGX on DGX Spark/vLLM), a head-to-head benchmark of agentic-RAG against three retrieval baselines (Wiki-vs-RAG), a runnable checkpoints-vs-stores reference, live in-process observability for graphs and Ralph loops (loopscope), and feed-fusion situational awareness over a Neo4j entity graph (The Singularity Atlas). LangGraph is the sole dominant orchestration framework here. August 2026 archives removed N8n2LangGraph, Venture Pathfinder, and SST-AutoResearch from live inventory. Tool-loop budgets, Karpathy-style autoresearch loops, and hand-rolled loopback command decks recur across the set.
+
 
 ## Key claims
 - Agent Stack decomposes agentic systems into 10 layers, reframing the LLM as a fallible component within a larger deterministic system. [^src:agent-stack]
 - DeepAgent Azure CLI provides a full coding agent (file R/W, shell, glob, grep, sub-agents) wired to Azure OpenAI with Textual TUI, reasoning effort control (low/medium/high), and SQLite session persistence. [^src:deepagent-azure-cli]
 - DeepAgent Azure CLI can run fully offline using a local MLX server that emulates the Azure OpenAI API. [^src:deepagent-azure-cli]
-- SST-AutoResearch implements a Karpathy-style autoresearch loop where the LLM drives hypothesis → design → execute → evaluate → reflect cycles over speaker voice dynamics (Takens' embedding, Lyapunov exponents, recurrence analysis). [^src:sst-autoresearch]
 - RalphDGX wraps the DeepAgents Code CLI (`dcode`) in a Ralph/tenacity goal loop on DGX Spark: an install → patch → overlay harness that retargets DeepAgents at a local vLLM server (Qwen3-Coder-Next-FP8, :8000/v1), with a doctor/install/test/run lifecycle and cloud fallback. [^src:ralph-dgx]
 - Wiki-vs-RAG benchmarks four agent patterns over the sw30labs wiki corpus (single-shot RAG, agentic-RAG with ≤8-turn tool loop, wiki navigation with precomputed sitemap, and QMD local hybrid retriever) with Claude Sonnet 4.6 as the agent and Claude Opus 4.7 as the LLM-judge. [^src:wiki-vs-rag]
 - Agentic-RAG is the Pareto winner on the 30-query eval — same quality as wiki-nav (4.77 vs 4.69, Δ inside noise) at ~45% of the per-query cost; beats single-shot RAG 11–2 with 17 ties for 4.2× the spend. [^src:wiki-vs-rag]
@@ -75,7 +75,6 @@ Eight repositories demonstrating diverse agentic AI patterns — from a mental m
 ## Sources
 [^src:agent-stack]: raw/agent-stack.stub.md
 [^src:deepagent-azure-cli]: raw/deepagent-azure-cli.stub.md
-[^src:sst-autoresearch]: raw/sst-autoresearch.stub.md
 [^src:ralph-dgx]: raw/ralph-dgx.stub.md
 [^src:wiki-vs-rag]: raw/wiki-vs-rag.stub.md
 [^src:agentic-pipeline-code-optional]: raw/agentic-pipeline-code-optional.stub.md

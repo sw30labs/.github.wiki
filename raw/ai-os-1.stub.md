@@ -46,6 +46,5 @@ None — the corpus is prose, schemas, and JSON. `CITATION.cff` supports academi
 ## Entities and topics
 - [[driftlab-dgx]] — DGX-side companion of a dual-platform pair
 - [[ralph-dgx]] — the Ralph outer loop the research plane assumes
-- [[sst-autoresearch]] — Karpathy-style auto-research loop of the same family
 - [[wiki-vs-rag]] — related question of structured corpus vs retrieval
 - Tags: [cuda, vllm, local-inference, llm]

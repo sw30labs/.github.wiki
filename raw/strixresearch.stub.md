@@ -25,5 +25,4 @@ No CI workflows. No Docker.
 
 ## Entities and topics
 - [[agentic-ai-pentesting]] (shared autonomous pentesting domain)
-- [[tslit]] (related security testing)
 - Tags: [security, pentesting]

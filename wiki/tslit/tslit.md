@@ -67,6 +67,4 @@ What still lives *inside* the survivor. Scan the last column.
 
 ## Sources
 
-[^src:tslit]: raw/tslit.stub.md
-[^src:tslit-dspy-ar]: raw/tslit-dspy-ar.stub.md
 [^src:tslit-dspy-dgx]: raw/tslit-dspy-dgx.stub.md

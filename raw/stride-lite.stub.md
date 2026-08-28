@@ -78,6 +78,5 @@ capture script. Ships a `.grok/skills/attack-campaign-score` skill. In-browser A
 ## Entities and topics
 - [[skillspector-trial]] — the admission-side counterpart; same agent supply-chain threat surface
 - [[oscal-skills-guardrails]] — OSCAL-as-policy for the same class of agent risk
-- [[tslit]] — the other LLM-threat research line in this category
 - [[local-mlx-responsesAPI-server]] — the local OpenAI-compatible endpoint it can target
 - Tags: [python, langgraph, security, pentesting, compliance, mlx, cli]

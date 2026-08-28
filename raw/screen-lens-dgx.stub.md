@@ -27,5 +27,4 @@ No CI workflows in-repo. Docker compose for DGX Spark; Apache-2.0, v0.2.0.
 
 ## Entities and topics
 - [[screenlens]] — Apple Silicon / oMLX sibling (renamed `screen-lens-mlx` on GitHub)
-- [[qwenbench-mlx]] — Qwen model-family benchmarking on the Apple side
 - Tags: [python, langgraph, cuda, vllm, local-inference, chromadb, video, ocr, qwen]

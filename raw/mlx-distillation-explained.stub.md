@@ -41,4 +41,3 @@ mlx, mlx-lm, mlx-vlm, anthropic, python-dotenv, pyyaml, langgraph, langchain-cor
 python, mlx, apple-silicon, local-inference, lora, distillation, langgraph
 
 ## Cross-references
-- [[qwenbench-mlx]] — benchmarking MLX models

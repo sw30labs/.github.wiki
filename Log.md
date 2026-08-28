@@ -1,5 +1,19 @@
 # Change Log — sw30labs Wiki
 
+## 2026-08-28 — weekday curator check
+
+**Change detection:** 1 new live repo (`LangGraph_STRIDE`); 7 stubs whose remotes are now `Public archive` on the org listing; article sync clean (34/34); light date bumps for `cleanroom` and `loopscope`.
+
+**Archived purge (org listing authoritative; ends the 2026-08-18 contested set):**
+- Removed stubs: `sttbench`, `qwenbench-mlx`, `sst-autoresearch`, `ace-step-1-5-mlx`, `longcat-video-avatar-1-5-mlx`, `tslit`, `tslit-dspy-ar`.
+- Dropped Home rows + category claims/src defs for the five non-TSLIT archives.
+- TSLIT compound page `wiki/tslit/tslit.md` kept as collapsed-lineage story; archived siblings remain history there, not live inventory. Stub files for the archived trees deleted; citations on the compound and ai-security pages now point at the live `tslit-dspy-dgx` spine.
+
+**Ingest:** `langgraph-stride` → `ai-security` (obvious SCHEMA home next to STRIDE-Lite). Home + Index + ai-security claims updated. Stacks: langgraph, agentic, pentest, dgx, mlx.
+
+**Not pushed.** Bundle + apply-wiki-update.sh for Nic.
+
+
 All significant additions and updates to the knowledge base.
 
 ## 2026-07-04
