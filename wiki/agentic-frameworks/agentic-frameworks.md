@@ -48,6 +48,8 @@ Eight repositories demonstrating diverse agentic AI patterns — from a mental m
 - The Singularity Atlas and Venture Pathfinder both built a Neo4j entity graph over scanned sources. Pathfinder is archived; did its `ingest --prune` "graph is derived state, not the record" discipline survive anywhere?
 
 ## Related
+- [[singularity-atlas]] (product page — local live board vs public 24h snapshot)
+
 - [[ai-security-pentesting]] (Agent Stack mental model, DeepAgent Azure context)
 - [[local-inference-mlx]] (SST-AutoResearch and DeepAgent use MLX backends; TARS-AI left this category's framework behind)
 - [[oscal-compliance]] (shared LangGraph patterns)

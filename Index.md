@@ -39,6 +39,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | Page | Path | Type |
 |------|------|------|
 | [[agentic-frameworks]] | wiki/agentic-frameworks/agentic-frameworks.md | wiki |
+| [[singularity-atlas]] | wiki/singularity-atlas/singularity-atlas.md | wiki |
 | agent-stack | raw/agent-stack.stub.md | stub |
 | deepagent-azure-cli | raw/deepagent-azure-cli.stub.md | stub |
 | sst-autoresearch | raw/sst-autoresearch.stub.md | stub |

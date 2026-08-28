@@ -731,3 +731,8 @@ Not a full curator ingest. New compound page `wiki/tslit/tslit.md` for the TSLIT
 
 **Not done:** no product-repo clones, no push. Throwaway wiki clone; wiki-curator never pushes.
 
+## 2026-08-28 — Singularity Atlas product page
+
+New wiki page `wiki/singularity-atlas/singularity-atlas.md`. Argument: fourteen tabs → one board. Architecture PNG reused from the repo's diagram-design `docs/architecture.html` (same stone+rust pin). Layer table includes a planned public 24h GitHub Pages snapshot; that exporter is not in the repo yet. Licence fence on `ref/` called out so a daily publish cannot smuggle the Loop corpus.
+
+Sits on top of the TSLIT collapsed-lineage commit in this clone. Wiki-curator never pushes.

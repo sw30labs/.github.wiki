@@ -1,0 +1,12 @@
+flowchart LR
+  feeds["Public feeds\nno auth"]
+  lg["LangGraph ingest\nevery 15 min in-process"]
+  neo["Neo4j + local JSON"]
+  brief["Daily Loop\nOllama or heuristics"]
+  dash["FastAPI dashboard\nlocalhost:8055"]
+  pages["GitHub Pages snapshot\nlast 24h"]
+  feeds --> lg --> neo
+  neo --> brief
+  neo --> dash
+  brief --> dash
+  dash -.-> pages
