@@ -699,3 +699,18 @@ Revised guidance, superseding "trust the org listing":
 - Verification: no broken wikilinks introduced, no dangling `[^src:]` citations, no source defs pointing at missing stub files, no orphan stubs, no unindexed pages, taxonomy valid (0 missing/bad categories, 0 bad stacks). `detect_changes.py` reports a fully reconciled tree. The only dangling link in the wiki remains the pre-existing `wiki-vs-rag.stub.md → [[wiki-curator]]`.
 - Run environment: cloud session — fresh temp workspace, thin blob-filtered clones for date detection, full depth-1 clones for the 3 new repos; archived repos' clones deleted after the purge so they stop registering as new
 - Known issues carried: 22 article pages past the 90-day freshness threshold (static content, expected); 13 article stubs without `stacks:` (informational)
+
+## 2026-08-28 — oscal-compliance compound-system prototype
+
+Not a full curator ingest. In-place rewrite of the existing `oscal-compliance` category page as a compound-system argument (one control plane at five layers), not a second repo table.
+
+**Page:** `wiki/oscal-compliance/oscal-compliance.md` — frontmatter `id`/`title`/`tags` kept; `updated:` bumped to 2026-08-28. Key claims folded into the argument with the same `[^src:]` markers. Articles and source definitions preserved. Open questions rewritten as the two still-unwired edges (twin/ZT findings do not auto-feed cac-playgd; agent-guardrails is not yet the shared runtime PEP). Venn skipped — the three OSCAL uses (authoring / policy / evidence) have empty intersections, so the page uses labeled lists instead.
+
+**Diagram assets** (beside the page; GitHub wiki does not render mermaid):
+- `oscal-compound-pipeline.mmd` — source of truth, 9 nodes, left-to-right authoring → WHAT → skills → evidence → WHERE; genai-regulatory-intel dashed off-spine
+- `oscal-compound-pipeline.png` — rendered preview, embedded in the page
+- `oscal-compound-pipeline.svg` — same render, vector companion
+
+**Index.md / Sitemap:** untouched. Page title unchanged; Index has no description line to bump. Sitemap not regenerated.
+
+**Not done:** no product-repo clones, no other category factory-roll, no push. Throwaway wiki clone; wiki-curator never pushes.
