@@ -707,7 +707,7 @@ Not a full curator ingest. In-place rewrite of the existing `oscal-compliance` c
 **Page:** `wiki/oscal-compliance/oscal-compliance.md` — frontmatter `id`/`title`/`tags` kept; `updated:` bumped to 2026-08-28. Key claims folded into the argument with the same `[^src:]` markers. Articles and source definitions preserved. Open questions rewritten as the two still-unwired edges (twin/ZT findings do not auto-feed cac-playgd; agent-guardrails is not yet the shared runtime PEP). Venn skipped — the three OSCAL uses (authoring / policy / evidence) have empty intersections, so the page uses labeled lists instead.
 
 **Diagram assets** (beside the page; GitHub wiki does not render mermaid):
-- `oscal-compound-pipeline.mmd` — source of truth, 9 nodes, left-to-right authoring → WHAT → skills → evidence → WHERE; genai-regulatory-intel dashed off-spine
+- `oscal-compound-pipeline.mmd` — source of truth, 9 nodes, top-down: authoring fans into request path (WHERE then WHAT) and skills admission in parallel; both land in drift/evidence; genai-regulatory-intel dashed off-spine. First render was a 1904×121 LR pancake; redrawn TB 1053×928.
 - `oscal-compound-pipeline.png` — rendered preview, embedded in the page
 - `oscal-compound-pipeline.svg` — same render, vector companion
 

@@ -1,15 +1,18 @@
-flowchart LR
+flowchart TB
   intel["genai-regulatory-intel"]
 
   subgraph A["1. Authoring / policy brain"]
-    direction TB
+    direction LR
     lab["oscal-agent-lab"]
     ztl["oscal-zero-trust-lens"]
     cac["oscal-cac-playgd"]
   end
 
-  subgraph B["2. Runtime WHAT"]
+  subgraph RT["2. Request path — WHERE then WHAT"]
+    direction LR
+    pres["oscal-presence-gate"]
     guard["oscal-agent-guardrails"]
+    pres -->|"ahead of enforcer"| guard
   end
 
   subgraph C["3. Skills admission"]
@@ -17,17 +20,13 @@ flowchart LR
   end
 
   subgraph D["4. Drift / evidence"]
-    direction TB
+    direction LR
     twin["oscal-digital-twin-playground"]
     dl["driftlab-mlx / driftlab-dgx"]
   end
 
-  subgraph E["5. Runtime WHERE"]
-    pres["oscal-presence-gate"]
-  end
-
   intel -.-> A
-  A --> B
-  B --> C
+  A --> RT
+  A --> C
+  RT --> D
   C --> D
-  D --> E
