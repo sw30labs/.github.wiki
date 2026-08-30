@@ -1,5 +1,13 @@
 # Change Log — sw30labs Wiki
 
+## 2026-08-29 — miscellaneous research + videocortex
+
+New category `miscellaneous-research` (drawer, not compound) for live research instruments that do not belong in security, OSCAL, agents, or local inference.
+
+**Ingest:** `videocortex` (just made public) → first and only row. Encoding instrument around Meta TRIBE v2: stimulus in, predicted fMRI out, average subject. MIT wrapper; model is CC-BY-NC-4.0. Stacks: cli, neuroscience. New stack id `neuroscience` and tags `neuroscience`, `fmri` added to SCHEMA.
+
+Home 38→39 live. Index + SCHEMA + both sitemaps regenerated. No diagram — a one-repo drawer does not get a fake Venn.
+
 ## 2026-08-28 — weekday curator check
 
 **Change detection:** 1 new live repo (`LangGraph_STRIDE`); 7 stubs whose remotes are now `Public archive` on the org listing; article sync clean (34/34); light date bumps for `cleanroom` and `loopscope`.

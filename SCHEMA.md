@@ -1,7 +1,7 @@
 # Wiki Schema — sw30labs
 
 **Organization**: sw30labs
-**Purpose**: Central knowledge base for AI security, OSCAL compliance, agentic frameworks, local inference, and developer tools.
+**Purpose**: Central knowledge base for AI security, OSCAL compliance, agentic frameworks, local inference, developer tools, and miscellaneous research.
 
 Single source of truth for taxonomy. Both `detect_changes.py` and
 `generate_sitemap.py` read this file via `scripts/taxonomy.py`. Keep IDs
@@ -40,6 +40,11 @@ categories:
     name: Developer Tools
     dir: wiki/developer-tools/
     desc: Utilities, converters, scripts, general developer productivity.
+
+  - id: miscellaneous-research
+    name: Miscellaneous Research
+    dir: wiki/miscellaneous-research/
+    desc: One-off research instruments that do not sit in security, OSCAL, agents, or local inference.
 
 stacks:
   - id: mlx
@@ -85,13 +90,17 @@ stacks:
   - id: dgx
     name: NVIDIA DGX Spark
     desc: Runs on or targets NVIDIA DGX Spark (GB10 / CUDA / local vLLM).
+
+  - id: neuroscience
+    name: Neuroscience
+    desc: Brain encoding, fMRI, cortical mapping, in-silico neuroscience.
 ```
 
 ## Tag whitelist
 
 All content must be tagged with one or more of these controlled tags:
 
-`python`, `langgraph`, `langchain`, `mlx`, `apple-silicon`, `oscal`, `nist`, `security`, `compliance`, `pentesting`, `llm`, `local-inference`, `azure`, `openai`, `tts`, `stt`, `chromadb`, `faiss`, `pydantic`, `fastapi`, `streamlit`, `cli`, `docker`, `mcp`, `zero-trust`, `digital-twin`, `rag`, `lora`, `distillation`, `audio`, `video`, `ocr`, `benchmark`, `qwen`, `cuda`, `vllm`, `dspy`
+`python`, `langgraph`, `langchain`, `mlx`, `apple-silicon`, `oscal`, `nist`, `security`, `compliance`, `pentesting`, `llm`, `local-inference`, `azure`, `openai`, `tts`, `stt`, `chromadb`, `faiss`, `pydantic`, `fastapi`, `streamlit`, `cli`, `docker`, `mcp`, `zero-trust`, `digital-twin`, `rag`, `lora`, `distillation`, `audio`, `video`, `ocr`, `benchmark`, `qwen`, `cuda`, `vllm`, `dspy`, `neuroscience`, `fmri`
 
 ## Voice
 
@@ -126,6 +135,7 @@ wiki-repo/
 │   ├── local-inference-mlx/
 │   ├── local-inference-dgx/
 │   ├── developer-tools/
+│   ├── miscellaneous-research/
 │   └── articles/      # Published article summaries + timeline
 ```
 

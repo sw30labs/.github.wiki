@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-08-28
+updated: 2026-08-30
 freshness: fresh
 ---
 
@@ -27,13 +27,14 @@ list of stack IDs.
 | LangGraph / LangChain | 23 |
 | Apple MLX | 13 |
 | Compliance | 12 |
-| CLI / Tooling | 10 |
+| CLI / Tooling | 11 |
 | OSCAL | 9 |
 | NVIDIA DGX Spark | 8 |
 | Pentest | 7 |
 | RAG | 5 |
 | Converter | 2 |
 | MCP | 2 |
+| Neuroscience | 1 |
 | _Unclassified_ | 1 |
 
 ## Apple MLX
@@ -327,7 +328,7 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 10 repos (1 primary, 9 secondary).
+`cli` — 11 repos (2 primary, 9 secondary).
 
 ```mermaid
 graph LR
@@ -352,6 +353,8 @@ graph LR
     s_cli -.-> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")
     s_cli -.-> r_supertonic_3_mlx
+    r_videocortex("videocortex")
+    s_cli --> r_videocortex
     classDef secondary stroke-dasharray: 5 3;
     class r_cleanroom,r_deepagent_azure_cli,r_loopscope,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
@@ -381,6 +384,19 @@ graph LR
     s_dgx -.-> r_tslit_dspy_dgx
     classDef secondary stroke-dasharray: 5 3;
     class r_cleanroom,r_driftlab_dgx,r_langgraph_stride,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx secondary;
+```
+
+## Neuroscience
+
+`neuroscience` — 1 repos (0 primary, 1 secondary).
+
+```mermaid
+graph LR
+    s_neuroscience(["Neuroscience"])
+    r_videocortex("videocortex")
+    s_neuroscience -.-> r_videocortex
+    classDef secondary stroke-dasharray: 5 3;
+    class r_videocortex secondary;
 ```
 
 ## Unclassified

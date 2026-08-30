@@ -79,6 +79,13 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | repobundle | raw/repobundle.stub.md | stub |
 | cleanroom | raw/cleanroom.stub.md | stub |
 
+## Miscellaneous Research
+
+| Page | Path | Type |
+|------|------|------|
+| [[miscellaneous-research]] | wiki/miscellaneous-research/miscellaneous-research.md | wiki |
+| videocortex | raw/videocortex.stub.md | stub |
+
 ## Published Articles
 
 | Page | Path | Type |
