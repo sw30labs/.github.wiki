@@ -1,5 +1,14 @@
 # Change Log — sw30labs Wiki
 
+## 2026-08-30 — videocortex-spark (miscellaneous research)
+
+**Ingest:** `videocortex-spark` (transferred from `ai-agents-cybersecurity` and made public) → second row in the miscellaneous-research drawer, sibling of `videocortex`. TRIBE v2 encoding instrument on NVIDIA DGX Spark (GB10 / CUDA 13 / UMA). Stacks: cli, neuroscience, dgx.
+
+Spark-shaped facts captured: CUDA-12 wheel refuse, `/proc/meminfo` not nvidia-smi, circular `loadRun`/`show("runs")` re-entry on the command deck, `export` → self-contained `brain.html`, `sonify` on the shared colour-map scale. Honesty contract unchanged.
+
+Home 39→40 live; NVIDIA DGX Spark stack 7→8; dual-platform siblings list gains videocortex. Index + both sitemaps regenerated. Category stays a drawer — no compound page, no fake Venn.
+
+
 ## 2026-08-29 — miscellaneous research + videocortex
 
 New category `miscellaneous-research` (drawer, not compound) for live research instruments that do not belong in security, OSCAL, agents, or local inference.

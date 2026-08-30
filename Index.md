@@ -85,6 +85,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 |------|------|------|
 | [[miscellaneous-research]] | wiki/miscellaneous-research/miscellaneous-research.md | wiki |
 | videocortex | raw/videocortex.stub.md | stub |
+| videocortex-spark | raw/videocortex-spark.stub.md | stub |
 
 ## Published Articles
 

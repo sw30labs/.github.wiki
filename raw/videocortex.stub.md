@@ -42,6 +42,7 @@ Python ≥3.11 (upstream pin; 3.10 will not resolve). Renderer: numpy, nilearn, 
 No GitHub Actions. `./setup_and_run.sh` (venv + tests + synthetic sample; `--predict` / `--deck`). `make sample` reproduces the seeded occipital→temporal contact sheet without the 20 GB download. `pytest -m "not slow"` skips surface rasterisation.
 
 ## Entities and topics
+- [[videocortex-spark]] — DGX Spark / GB10 sibling (CUDA 13, UMA, export + sonify; same honesty contract)
 - [[screenlens]] — the org's other video-in instrument (captions / search, not cortex)
 - [[cleanroom]] — same loopback command-deck posture
 - Upstream: [TRIBE v2](https://github.com/facebookresearch/tribev2) (d'Ascoli et al., Meta FAIR Brain & AI, 2026; [arxiv:2605.04326](https://arxiv.org/abs/2605.04326))

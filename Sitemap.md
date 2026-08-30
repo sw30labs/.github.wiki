@@ -33,7 +33,7 @@ graph LR
     root --> cat_local_inference_dgx
     cat_developer_tools["Developer Tools<br/>4 repos · 0 articles"]
     root --> cat_developer_tools
-    cat_miscellaneous_research["Miscellaneous Research<br/>1 repos · 0 articles"]
+    cat_miscellaneous_research["Miscellaneous Research<br/>2 repos · 0 articles"]
     root --> cat_miscellaneous_research
     idx[/Index/]
     log[/Log/]
@@ -224,13 +224,15 @@ graph LR
 
 ## Miscellaneous Research
 
-Category page: [[miscellaneous-research]] — 1 repos, 0 articles.
+Category page: [[miscellaneous-research]] — 2 repos, 0 articles.
 
 ```mermaid
 graph LR
     p_miscellaneous_research["Miscellaneous Research"]
     r_videocortex("videocortex")
     p_miscellaneous_research --> r_videocortex
+    r_videocortex_spark("videocortex-spark")
+    p_miscellaneous_research --> r_videocortex_spark
 ```
 
 ## Legend

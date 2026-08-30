@@ -26,15 +26,15 @@ list of stack IDs.
 | Agentic | 23 |
 | LangGraph / LangChain | 23 |
 | Apple MLX | 13 |
+| CLI / Tooling | 12 |
 | Compliance | 12 |
-| CLI / Tooling | 11 |
+| NVIDIA DGX Spark | 9 |
 | OSCAL | 9 |
-| NVIDIA DGX Spark | 8 |
 | Pentest | 7 |
 | RAG | 5 |
 | Converter | 2 |
 | MCP | 2 |
-| Neuroscience | 1 |
+| Neuroscience | 2 |
 | _Unclassified_ | 1 |
 
 ## Apple MLX
@@ -328,7 +328,7 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 11 repos (2 primary, 9 secondary).
+`cli` — 12 repos (3 primary, 9 secondary).
 
 ```mermaid
 graph LR
@@ -355,13 +355,15 @@ graph LR
     s_cli -.-> r_supertonic_3_mlx
     r_videocortex("videocortex")
     s_cli --> r_videocortex
+    r_videocortex_spark("videocortex-spark")
+    s_cli --> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
     class r_cleanroom,r_deepagent_azure_cli,r_loopscope,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## NVIDIA DGX Spark
 
-`dgx` — 8 repos (2 primary, 6 secondary).
+`dgx` — 9 repos (2 primary, 7 secondary).
 
 ```mermaid
 graph LR
@@ -382,21 +384,25 @@ graph LR
     s_dgx -.-> r_screenlens
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     s_dgx -.-> r_tslit_dspy_dgx
+    r_videocortex_spark("videocortex-spark")
+    s_dgx -.-> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_driftlab_dgx,r_langgraph_stride,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx secondary;
+    class r_cleanroom,r_driftlab_dgx,r_langgraph_stride,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx,r_videocortex_spark secondary;
 ```
 
 ## Neuroscience
 
-`neuroscience` — 1 repos (0 primary, 1 secondary).
+`neuroscience` — 2 repos (0 primary, 2 secondary).
 
 ```mermaid
 graph LR
     s_neuroscience(["Neuroscience"])
     r_videocortex("videocortex")
     s_neuroscience -.-> r_videocortex
+    r_videocortex_spark("videocortex-spark")
+    s_neuroscience -.-> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_videocortex secondary;
+    class r_videocortex,r_videocortex_spark secondary;
 ```
 
 ## Unclassified
