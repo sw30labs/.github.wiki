@@ -3,7 +3,7 @@ id: agentic-frameworks
 title: Agentic Frameworks
 tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark, vllm, cuda, fastapi]
 created: 2026-04-11
-updated: 2026-08-28
+updated: 2026-09-02
 freshness: fresh
 ---
 
@@ -49,6 +49,7 @@ Repositories demonstrating diverse agentic AI patterns — from a mental model v
 
 ## Related
 - [[singularity-atlas]] (product page — local live board vs public 24h snapshot)
+- [[loopscope]] (product page — live local board for one agent run)
 
 - [[ai-security-pentesting]] (Agent Stack mental model, DeepAgent Azure context)
 - [[local-inference-mlx]] (SST-AutoResearch and DeepAgent use MLX backends; TARS-AI left this category's framework behind)

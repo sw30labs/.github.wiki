@@ -1,5 +1,15 @@
 # Change Log — sw30labs Wiki
 
+## 2026-09-02 — LoopScope product page
+
+Promoted `loopscope` from stub-only to a product page (`wiki/loopscope/loopscope.md`), same shape as The Singularity Atlas: HTML-comment metadata (no YAML fences), short argument, one editorial PNG, layer table, Wired vs Still a gap.
+
+**Repo refresh:** cloned `sw30labs/loopscope` (v0.1.0b1, last commit 2026-08-23). Stub `last_commit_date` already 2026-08-23; architecture line-count drift (`langgraph.py` 736→737) and new `topology.py` (76) recorded. Nightshift public README confirms the LoopScope hook on `:7788` — named as a live Ralph consumer in Related/Wired; not ingested, no Nightshift wiki page.
+
+**Diagram:** `wiki/loopscope/architecture.{mmd,html,svg,png}` — diagram-design @ `4da4dfb`, doc-inline + balanced + mixed + light (stone+rust). Wiki image URL after push: `https://raw.githubusercontent.com/wiki/sw30labs/.github/wiki/loopscope/architecture.png`.
+
+**Postlude:** Index wiki-row added; agentic-frameworks Related gained `[[loopscope]]`; Home category line gained the product wikilink. Atlas already linked `[[loopscope]]`. Sitemaps regenerated. Not pushed.
+
 ## 2026-08-30 — videocortex-spark (miscellaneous research)
 
 **Ingest:** `videocortex-spark` (transferred from `ai-agents-cybersecurity` and made public) → second row in the miscellaneous-research drawer, sibling of `videocortex`. TRIBE v2 encoding instrument on NVIDIA DGX Spark (GB10 / CUDA 13 / UMA). Stacks: cli, neuroscience, dgx.

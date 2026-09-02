@@ -40,7 +40,8 @@ your code ──► EventBus ──► websocket ──► dashboard
 - `server.py` (213) — uvicorn on its own thread with its own event loop, so `start()` returns
   immediately and publishing is safe from any thread (sync `.invoke()` on main, an async app
   on its own loop, a worker pool).
-- `langgraph.py` (736, the largest module) — callback handler and topology extraction.
+- `langgraph.py` (737, the largest module) — callback handler and topology extraction.
+- `topology.py` (76) — packs LangGraph and Ralph into one draw-shaped payload.
 - `ralph.py` (440) — `RalphLoop`, the `@ralph` decorator, phases, signals, stall detection.
 - `layout.py` (283) — layering, cycle-breaking, hub detection, orbit placement and colour
   assignment computed in Python; the browser only draws coordinates.
@@ -80,4 +81,5 @@ warning; the websocket accepts same-origin browsers and loopback clients only.
 - [[langgraph-checkpoints-vs-stores]] — the other runnable LangGraph reference here; both teach graph mechanics without LLM calls
 - [[ralph-dgx]] — a Ralph goal loop driven from logs and exit codes; the obvious candidate to hook
 - [[cleanroom]] — a four-agent LangGraph pipeline whose phases would render as a linear tape
+- Nightshift (public README) hooks LoopScope on `:7788` as a live Ralph consumer — not ingested
 - Tags: [python, langgraph, agentic, cli, fastapi, benchmark]

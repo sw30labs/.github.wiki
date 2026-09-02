@@ -1,0 +1,18 @@
+flowchart LR
+  agent["Agent run"]
+  hook["attach() hook"]
+  bus["EventBus ring"]
+  ws["websocket"]
+  dash["dashboard :7788"]
+  jsonl["JSONL replay"]
+  runs["agent still runs"]
+  ralph["RalphLoop"]
+
+  agent -->|"attach()"| hook
+  hook --> bus
+  bus --> ws
+  ws --> dash
+  agent -.->|"forget hook"| runs
+  ralph --> bus
+  bus -.-> jsonl
+  jsonl -.-> dash

@@ -39,6 +39,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 |------|------|------|
 | [[agentic-frameworks]] | wiki/agentic-frameworks/agentic-frameworks.md | wiki |
 | [[singularity-atlas]] | wiki/singularity-atlas/singularity-atlas.md | wiki |
+| [[loopscope]] | wiki/loopscope/loopscope.md | wiki |
 | agent-stack | raw/agent-stack.stub.md | stub |
 | deepagent-azure-cli | raw/deepagent-azure-cli.stub.md | stub |
 | ralph-dgx | raw/ralph-dgx.stub.md | stub |
