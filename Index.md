@@ -46,6 +46,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | wiki-vs-rag | raw/wiki-vs-rag.stub.md | stub |
 | langgraph-checkpoints-vs-stores | raw/langgraph-checkpoints-vs-stores.stub.md | stub |
 | loopscope | raw/loopscope.stub.md | stub |
+| nightshift | raw/nightshift.stub.md | stub |
 | singularity-atlas | raw/singularity-atlas.stub.md | stub |
 
 ## Local Inference & MLX
@@ -70,6 +71,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[local-inference-dgx]] | wiki/local-inference-dgx/local-inference-dgx.md | wiki |
 | screen-lens-dgx | raw/screen-lens-dgx.stub.md | stub |
 | ai-os-1 | raw/ai-os-1.stub.md | stub |
+| spark-serve | raw/spark-serve.stub.md | stub |
 
 ## Developer Tools
 
@@ -127,4 +129,6 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[skip-the-victory-lap]] | wiki/articles/skip-the-victory-lap.md | article |
 | [[the-human-agent-orchestrator]] | wiki/articles/the-human-agent-orchestrator.md | article |
 | [[wiki-vs-rag-qmd-followup]] | wiki/articles/wiki-vs-rag-qmd-followup.md | article |
+| [[custom-ai-silicon-splitting-two]] | wiki/articles/custom-ai-silicon-splitting-two.md | article |
+| [[you-dont-ship-the-skill-its-stricter-cousin]] | wiki/articles/you-dont-ship-the-skill-its-stricter-cousin.md | article |
 | articles-published | raw/articles-published.stub.md | stub |

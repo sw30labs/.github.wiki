@@ -3,7 +3,7 @@ id: articles-timeline
 title: Articles Timeline
 description: Chronological index of all published articles
 created: 2026-04-11
-updated: 2026-07-29
+updated: 2026-09-02
 ---
 
 # Articles Timeline
@@ -56,3 +56,9 @@ All articles from the sw30labs knowledge base, organized chronologically.
 - [[skip-the-victory-lap]] (2026-07-29) — `ai-security`
 - [[the-human-agent-orchestrator]] (2026-07-29) — `agentic-frameworks`
 - [[wiki-vs-rag-qmd-followup]] (2026-07-29) — `agentic-frameworks`
+
+## August 2026
+
+- [[you-dont-ship-the-skill-its-stricter-cousin]] (2026-08-11) — `agentic-frameworks`
+- [[custom-ai-silicon-splitting-two]] (2026-08-28) — `local-inference-mlx`
+

@@ -777,3 +777,24 @@ Not a full curator ingest. New compound page `wiki/tslit/tslit.md` for the TSLIT
 New wiki page `wiki/singularity-atlas/singularity-atlas.md`. Argument: fourteen tabs → one board. Architecture PNG reused from the repo's diagram-design `docs/architecture.html` (same stone+rust pin). Layer table includes a planned public 24h GitHub Pages snapshot; that exporter is not in the repo yet. Licence fence on `ref/` called out so a daily publish cannot smuggle the Loop corpus.
 
 Sits on top of the TSLIT collapsed-lineage commit in this clone. Wiki-curator never pushes.
+
+## 2026-09-02 — weekday check: ingest nightshift + spark-serve; sync 2 articles
+
+**QUIET?** No — four-bucket gate tripped on new repos and article sync.
+
+**New repos ingested**
+- `nightshift` → `agentic-frameworks` / stacks `[agentic, langgraph, cli]` — overnight Ralph loop (Spark DS4 writer + Mac oMLX critic), frozen 3-item brief, morning `night/YYYY-MM-DD` branch; prefers [[loopscope]]
+- `spark-serve` → `local-inference-dgx` / stacks `[dgx, cli]` — Mac CLI + SwiftUI to swap catalogued vLLM recipes on a live two-Spark :8000 endpoint (not cluster bring-up)
+
+**Articles synced** (source files new in articles-published)
+- `you-dont-ship-the-skill-its-stricter-cousin` (2026-08-11) → agentic-frameworks
+- `custom-ai-silicon-splitting-two` (2026-08-28) → local-inference-mlx
+
+**Not done this run**
+- No archived-repo purge (none of the 25 archives still had stubs)
+- No oscal-compliance / TSLIT topology change — no diagram redraw
+- Tip-date bumps alone on youtube-scribe-mlx / tslit-dspy-dgx / singularity-atlas left alone (weekday quiet policy)
+- Never pushed; bundle + apply-wiki-update.sh shipped for owner apply
+
+**Counts:** Home now 42 live / 36 articles. Org listing: 44 public non-archived excluding `.github` wait — 43 live non-`.github` from org scrape; Home tracks documented product repos.
+

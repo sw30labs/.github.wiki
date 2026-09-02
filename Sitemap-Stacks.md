@@ -23,12 +23,12 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| Agentic | 23 |
-| LangGraph / LangChain | 23 |
+| Agentic | 24 |
+| LangGraph / LangChain | 24 |
+| CLI / Tooling | 14 |
 | Apple MLX | 13 |
-| CLI / Tooling | 12 |
 | Compliance | 12 |
-| NVIDIA DGX Spark | 9 |
+| NVIDIA DGX Spark | 10 |
 | OSCAL | 9 |
 | Pentest | 7 |
 | RAG | 5 |
@@ -103,7 +103,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 23 repos (6 primary, 17 secondary).
+`agentic` — 24 repos (7 primary, 17 secondary).
 
 ```mermaid
 graph LR
@@ -130,6 +130,8 @@ graph LR
     s_agentic -.-> r_langgraph_stride
     r_loopscope("loopscope")
     s_agentic -.-> r_loopscope
+    r_nightshift("Nightshift")
+    s_agentic --> r_nightshift
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
     s_agentic -.-> r_oscal_agent_guardrails
     r_oscal_agent_lab("OSCAL Agent Lab")
@@ -256,7 +258,7 @@ graph LR
 
 ## LangGraph / LangChain
 
-`langgraph` — 23 repos (6 primary, 17 secondary).
+`langgraph` — 24 repos (6 primary, 18 secondary).
 
 ```mermaid
 graph LR
@@ -283,6 +285,8 @@ graph LR
     s_langgraph -.-> r_mlx_distillation_explained
     r_mlx_youtubescribe("MLX-YouTubeScribe")
     s_langgraph -.-> r_mlx_youtubescribe
+    r_nightshift("Nightshift")
+    s_langgraph -.-> r_nightshift
     r_oscal_agent_guardrails("OSCAL Agent Guardrails")
     s_langgraph -.-> r_oscal_agent_guardrails
     r_oscal_agent_lab("OSCAL Agent Lab")
@@ -308,7 +312,7 @@ graph LR
     r_stride_lite("STRIDE-Lite")
     s_langgraph --> r_stride_lite
     classDef secondary stroke-dasharray: 5 3;
-    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_presence_gate,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_screen_lens_dgx,r_screenlens secondary;
+    class r_agent_stack,r_deepagent_azure_cli,r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_mlx_distillation_explained,r_mlx_youtubescribe,r_nightshift,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_presence_gate,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_screen_lens_dgx,r_screenlens secondary;
 ```
 
 ## Converter
@@ -328,7 +332,7 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 12 repos (3 primary, 9 secondary).
+`cli` — 14 repos (3 primary, 11 secondary).
 
 ```mermaid
 graph LR
@@ -339,6 +343,8 @@ graph LR
     s_cli -.-> r_deepagent_azure_cli
     r_loopscope("loopscope")
     s_cli -.-> r_loopscope
+    r_nightshift("Nightshift")
+    s_cli -.-> r_nightshift
     r_oscal_presence_gate("OSCAL Presence Gate")
     s_cli -.-> r_oscal_presence_gate
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
@@ -349,6 +355,8 @@ graph LR
     s_cli --> r_repobundle
     r_singularity_atlas("The Singularity Atlas")
     s_cli -.-> r_singularity_atlas
+    r_spark_serve("spark-serve")
+    s_cli -.-> r_spark_serve
     r_sulphur_2_base("Sulphur 2 Base Local")
     s_cli -.-> r_sulphur_2_base
     r_supertonic_3_mlx("Supertonic 3 MLX")
@@ -358,12 +366,12 @@ graph LR
     r_videocortex_spark("videocortex-spark")
     s_cli --> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_deepagent_azure_cli,r_loopscope,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_cleanroom,r_deepagent_azure_cli,r_loopscope,r_nightshift,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_spark_serve,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## NVIDIA DGX Spark
 
-`dgx` — 9 repos (2 primary, 7 secondary).
+`dgx` — 10 repos (3 primary, 7 secondary).
 
 ```mermaid
 graph LR
@@ -382,6 +390,8 @@ graph LR
     s_dgx --> r_screen_lens_dgx
     r_screenlens("ScreenLens")
     s_dgx -.-> r_screenlens
+    r_spark_serve("spark-serve")
+    s_dgx --> r_spark_serve
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     s_dgx -.-> r_tslit_dspy_dgx
     r_videocortex_spark("videocortex-spark")

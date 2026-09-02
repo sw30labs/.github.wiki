@@ -3,7 +3,7 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-08-28
+updated: 2026-09-02
 freshness: fresh
 ---
 
@@ -44,6 +44,8 @@ Local AI toolkit for Apple Silicon via MLX — inference serving (MLX Local Serv
 - [[local-mlx-wrapper-pattern]] (the recurring shape these repos keep converging on)
 
 ## Articles
+- [[custom-ai-silicon-splitting-two|Custom AI Silicon Is Splitting in Two]] — 2026-08-28.
+  *Jalapeño freezes inference physics; Taalas HC1 freezes the model — ask what you are willing to give up.* [^src:articles-published §custom-ai-silicon-splitting-two]
 - [[timeline|Will ASICs Dethrone GPUs for LLM Inference?]] — 2024-07-12. [^src:asics-dethrone-gpus-llm]
 - [[timeline|ASICs vs. GPUs: The Grid Is the Boss]] — 2025-12-15. [^src:asics-vs-gpus-grid]
 - [[timeline|Custom Silicon Is Coming for GPUs]] — 2026-01-28. [^src:custom-silicon-gpt-story]
@@ -62,3 +64,4 @@ Local AI toolkit for Apple Silicon via MLX — inference serving (MLX Local Serv
 [^src:asics-vs-gpus-grid]: raw/asics-vs-gpus-grid.stub.md
 [^src:custom-silicon-gpt-story]: raw/custom-silicon-gpt-story.stub.md
 [^src:transforming-crypto-mining-hardware]: raw/transforming-crypto-mining-hardware.stub.md
+[^src:articles-published]: raw/articles-published.stub.md

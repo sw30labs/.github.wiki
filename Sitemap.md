@@ -25,11 +25,11 @@ graph LR
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
-    cat_agentic_frameworks["Agentic Frameworks<br/>7 repos · 4 articles"]
+    cat_agentic_frameworks["Agentic Frameworks<br/>8 repos · 4 articles"]
     root --> cat_agentic_frameworks
     cat_local_inference_mlx["Local Inference & MLX<br/>8 repos · 5 articles"]
     root --> cat_local_inference_mlx
-    cat_local_inference_dgx["Local Inference & DGX Spark<br/>2 repos · 0 articles"]
+    cat_local_inference_dgx["Local Inference & DGX Spark<br/>3 repos · 0 articles"]
     root --> cat_local_inference_dgx
     cat_developer_tools["Developer Tools<br/>4 repos · 0 articles"]
     root --> cat_developer_tools
@@ -128,7 +128,7 @@ graph LR
 
 ## Agentic Frameworks
 
-Category page: [[agentic-frameworks]] — 7 repos, 4 articles.
+Category page: [[agentic-frameworks]] — 8 repos, 4 articles.
 
 ```mermaid
 graph LR
@@ -141,6 +141,8 @@ graph LR
     p_agentic_frameworks --> r_langgraph_checkpoints_vs_stores
     r_loopscope("loopscope")
     p_agentic_frameworks --> r_loopscope
+    r_nightshift("Nightshift")
+    p_agentic_frameworks --> r_nightshift
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
     p_agentic_frameworks --> r_ralph_dgx
     r_singularity_atlas("The Singularity Atlas")
@@ -194,7 +196,7 @@ graph LR
 
 ## Local Inference & DGX Spark
 
-Category page: [[local-inference-dgx]] — 2 repos, 0 articles.
+Category page: [[local-inference-dgx]] — 3 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -203,6 +205,8 @@ graph LR
     p_local_inference_dgx --> r_ai_os_1
     r_screen_lens_dgx("ScreenLens-DGX")
     p_local_inference_dgx --> r_screen_lens_dgx
+    r_spark_serve("spark-serve")
+    p_local_inference_dgx --> r_spark_serve
 ```
 
 ## Developer Tools

@@ -6,7 +6,7 @@ remote_url: https://github.com/sw30labs/articles-published.git
 primary_language: Markdown
 framework: n/a
 ingested: 2026-04-11
-last_commit_date: 2026-07-29
+last_commit_date: 2026-08-30
 category: developer-tools
 stacks: []
 ---
