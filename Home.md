@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 42 live *(25 archived repos are not tracked)* | **Articles:** 36 | **Last updated:** 2026-09-02
+**Author:** Nicolas Cravino | **Repos:** 46 live *(25 archived repos are not tracked)* | **Articles:** 36 | **Last updated:** 2026-09-14
 
 ---
 
@@ -20,6 +20,7 @@ LLM integrity testing, regulatory intelligence for global pentest compliance, au
 | [strix-omlx](https://github.com/sw30labs/strix-omlx) | Points the Strix autonomous pentest agent at a local OMLX MLX server (abliterated MiniMax-M2) — fully local, LiteLLM routing; companion to strixresearch |
 | [STRIDE-Lite](https://github.com/sw30labs/STRIDE-Lite) | Local STRIDE/DREAD threat models, ATT&CK-templated kill-chain scenarios, and a linked-note Vault with a phase × lane Campaign Score — LangGraph, OpenAI-compatible or local oMLX |
 | [LangGraph_STRIDE](https://github.com/sw30labs/LangGraph_STRIDE) | Dual-platform LangGraph STRIDE/DREAD threat models plus CVE/CTI/scenario graphs — same codebase on DGX Spark (vLLM) and Apple Silicon (oMLX); Maintain studio + optional Neo4j |
+| [aegis-research](https://github.com/sw30labs/aegis-research) | AEGIS — research proposal for a locally operated governed security-assessment appliance (hardware + software + AI); architecture and experiment protocols only, no implementation yet |
 
 **Category page:** [[ai-security-pentesting]] · **TSLIT lineage:** [[tslit]]
 
@@ -100,13 +101,15 @@ CUDA counterpart to the MLX toolkit — local inference on NVIDIA DGX Spark (GB1
 
 ## Developer Tools
 
-CLI utilities, code intelligence, and infrastructure for managing repository fleets.
+CLI utilities, code intelligence, repository/file hygiene, and dual-Spark desk infrastructure (RoCE lab notes + PETG wall mounts).
 
 | Repository | Description |
 |---|---|
 | [gitnexus_fleet](https://github.com/sw30labs/gitnexus_fleet) | Clone, index (KuzuDB graph), and query entire GitHub orgs via MCP + web dashboard |
 | [RepoBundle](https://github.com/sw30labs/RepoBundle) | Export/import Git repos as single human-readable text files |
 | [cleanroom](https://github.com/sw30labs/cleanroom) | Agentic file-hygiene pipeline — Analyze → Recommend → Remediate → QA over one file via LangGraph, oMLX or DGX vLLM, honest about what it can and can't verify |
+| [dgx-spark-roce-lab](https://github.com/sw30labs/dgx-spark-roce-lab) | Dual DGX Spark RoCE/NCCL lab notes — measure→compare→pick on a one-cable N911 QSFP fabric (Netplan, winning NCCL config, dead ends) |
+| [twin-dgx-spark-petg-wall-mounts](https://github.com/sw30labs/twin-dgx-spark-petg-wall-mounts) | PETG wall shelves for two DGX Sparks + Noctua slim fans (Bambu H2S) — digital prototype; not yet printed or load-rated |
 
 **Category page:** [[developer-tools]]
 
@@ -114,12 +117,13 @@ CLI utilities, code intelligence, and infrastructure for managing repository fle
 
 ## Miscellaneous Research
 
-One-off research instruments that do not sit in security, OSCAL, agents, or local inference. Two encoding instruments: Mac and Spark.
+One-off research instruments that do not sit in security, OSCAL, agents, or local inference. Encoding instruments around Meta TRIBE v2 (Mac, Spark, and a closed hit-encode experiment).
 
 | Repository | Description |
 |---|---|
 | [videocortex](https://github.com/sw30labs/videocortex) | Drop a clip. See which cortical regions TRIBE v2's average subject would fire. Encoding, not decoding — local instrument around Meta TRIBE v2 (Metal, preflight, plates) |
 | [videocortex-spark](https://github.com/sw30labs/videocortex-spark) | Same instrument on NVIDIA DGX Spark (GB10 / CUDA 13). UMA from meminfo, CIRC-fixed runs view, plus `export` / `sonify` |
+| [cortex-hit-encode](https://github.com/sw30labs/cortex-hit-encode) | Closed experiment — hit vs matched non-hit encode separation with TRIBE v2 average-subject maps; thesis falsified (H0); reusable `che` instrument survives |
 
 **Category page:** [[miscellaneous-research]]
 
@@ -139,17 +143,18 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 42 live repositories, several architectural patterns recur
+Across all 46 live repositories, several architectural patterns recur
 (counts from the `stacks:` frontmatter of repo stubs, see [[Sitemap-Stacks]]):
 
-- **Agentic** — multi-agent orchestration / tool-using agents (24 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (25 repos)
 - **LangGraph / LangChain** — dominant orchestration framework (24 repos)
 - **Apple MLX** — on-device inference on Apple Silicon (16 repos)
-- **CLI / Tooling** — command-line utilities and workflow glue (13 repos)
-- **Compliance** — regulatory frameworks, controls mapping (12 repos)
+- **CLI / Tooling** — command-line utilities and workflow glue (15 repos)
+- **Compliance** — regulatory frameworks, controls mapping (13 repos)
 - **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (9 repos)
-- **Pentest** — offensive security, red-teaming, vulnerability discovery (8 repos)
-- **NVIDIA DGX Spark** — CUDA / local vLLM ports of the desk fleet (8 repos)
+- **Pentest** — offensive security, red-teaming, vulnerability discovery (9 repos)
+- **NVIDIA DGX Spark** — CUDA / local vLLM ports of the desk fleet (10 repos)
+- **Neuroscience** — cortical encoding instruments (TRIBE / fMRI) (3 repos)
 - **RAG** — retrieval-augmented generation, vector stores (5 repos)
 - **Converter** — file-format conversion, OCR, doc-to-markdown (3 repos)
 - **MCP** — Model Context Protocol servers / tooling (2 repos)

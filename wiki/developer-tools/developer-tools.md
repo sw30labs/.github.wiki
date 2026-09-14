@@ -3,14 +3,14 @@ id: developer-tools
 title: Developer Tools
 tags: [python, cli, mcp, llm, openai, langgraph, security, mlx, cuda]
 created: 2026-04-11
-updated: 2026-08-22
+updated: 2026-09-14
 freshness: fresh
 ---
 
 # Developer Tools
 
 ## Summary
-The Developer Tools category spans 3 live repositories: code intelligence (GitNexus Fleet), repository packaging (RepoBundle), and file hygiene (Cleanroom). The category has thinned twice. The pyautogen 0.3.1 generation — the two AutoGen generators, OllamaPDF2Markdown, Word-to-Markdown Converter — was archived through 2025; the 2026-08-18 sweep then took Nemotron Parse on DGX Spark and Animated GIF Creator, retiring the format-conversion and media-utility threads outright. What is left is not a utility drawer but three tools that treat repositories and files as first-class objects: index them, bundle them, clean them. Cleanroom is the only one that is *agentic* about a single file rather than batch-processing many.
+The Developer Tools category spans 5 live repositories: code intelligence (GitNexus Fleet), repository packaging (RepoBundle), file hygiene (Cleanroom), and dual-Spark desk infrastructure ([[dgx-spark-roce-lab]] lab notes + [[twin-dgx-spark-petg-wall-mounts]] PETG CAD). The category has thinned twice. The pyautogen 0.3.1 generation — the two AutoGen generators, OllamaPDF2Markdown, Word-to-Markdown Converter — was archived through 2025; the 2026-08-18 sweep then took Nemotron Parse on DGX Spark and Animated GIF Creator, retiring the format-conversion and media-utility threads outright. What remains treats repositories, files, and the physical/cluster desk as first-class objects: index them, bundle them, clean them, cable them, mount them. Cleanroom is the only one that is *agentic* about a single file rather than batch-processing many.
 
 ## Key claims
 - GitNexus Fleet indexes repositories into KuzuDB graph databases capturing functions, classes, files, call graphs, imports, and community structure. [^src:gitnexus-fleet]
@@ -23,14 +23,18 @@ The Developer Tools category spans 3 live repositories: code intelligence (GitNe
 - Cleanroom ships the org's provider seam as a first-class config: `provider: omlx | dgx` in `cleanroom.yaml`, with precedence explicit-args → env → YAML → defaults, unknown keys rejected loudly, and secrets confined to env vars. [^src:cleanroom]
 - Cleanroom's dashboard is loopback-only by construction — loopback binding *and* a loopback `Host` check — matching the local-only posture of Skillspector's bridge and STRIDE-Lite's GUI. [^src:cleanroom]
 
+- dgx-spark-roce-lab records a 2026-09-05 measure→compare→pick on a one-cable dual DGX Spark (N911 QSFP DAC): Netplan `40-cx7.yaml` fabric on `.100`/`.101`, MTU 9000, winning NCCL config and dead ends, plus a scoped sudoers drop-in. [^src:dgx-spark-roce-lab]
+- twin-dgx-spark-petg-wall-mounts is a Rev-1 digital prototype — PETG wall shelves for two Sparks and two Noctua NF-A12x15 fans on a Bambu H2S. Meshes passed geometry/slicing checks; they have not been printed, fitted, or load-rated. Exhaust faces the room so NVIDIA's 400 mm rear clearance uses room depth. [^src:twin-dgx-spark-petg-wall-mounts]
+
 ## Open questions
 - Could GitNexus Fleet's graph indices feed into the org wiki for automated cross-repo dependency mapping?
 - Cleanroom and Skillspector both detect invisible-Unicode and ASCII smuggling with their own rule code. Should one of them own that detector?
 - Cleanroom flags container metadata but does not strip it, pending exiftool/c2patool. Does that land as a dependency, or as a `pdf`-style optional extra?
+- Do the RoCE lab notes and PETG mounts stay in Developer Tools, or graduate into a desk-infra drawer once more hardware artifacts land?
 
 ## Related
 - [[local-inference-mlx]] (complementary local AI tooling; Cleanroom's default `omlx` provider lives here)
-- [[local-inference-dgx]] (Cleanroom's `dgx` provider targets the shared vLLM host; the category's own DGX repo, Nemotron Parse, is archived)
+- [[local-inference-dgx]] (Cleanroom's `dgx` provider targets the shared vLLM host; [[spark-serve]] assumes the RoCE fabric these lab notes document)
 - [[agentic-frameworks]] (Cleanroom is this category's LangGraph entry)
 - [[ai-security-pentesting]] (Cleanroom and Skillspector overlap on provenance-mark and smuggling detection)
 
@@ -45,3 +49,5 @@ The Developer Tools category spans 3 live repositories: code intelligence (GitNe
 [^src:cleanroom]: raw/cleanroom.stub.md
 [^src:zero-trust-ai-coding-boom]: raw/zero-trust-ai-coding-boom.stub.md
 [^src:articles-published]: raw/articles-published.stub.md
+[^src:dgx-spark-roce-lab]: raw/dgx-spark-roce-lab.stub.md
+[^src:twin-dgx-spark-petg-wall-mounts]: raw/twin-dgx-spark-petg-wall-mounts.stub.md

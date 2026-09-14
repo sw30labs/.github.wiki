@@ -1,5 +1,17 @@
 # Change Log — sw30labs Wiki
 
+## 2026-09-14 — weekday ingest: 4 new live repos
+
+**Change detection:** 4 new public non-archived repos with no stub (`aegis-research`, `cortex-hit-encode`, `dgx-spark-roce-lab`, `twin-dgx-spark-petg-wall-mounts`); 0 archive-purge candidates; article sync clean (36/36); compound topology unchanged (oscal-compliance live set + TSLIT survivor/`tslit`+`tslit-dspy-ar` history). Prior wiki tip `e235607` — no unapplied remote divergence.
+
+**Ingest:**
+- `aegis-research` → `ai-security` (stacks: pentest, agentic, compliance). Research proposal for a locally operated governed assessment appliance; architecture + protocols only.
+- `dgx-spark-roce-lab` → `developer-tools` (stacks: dgx, cli). Dual-Spark RoCE/NCCL lab notes (N911 QSFP, Netplan fabric).
+- `twin-dgx-spark-petg-wall-mounts` → `developer-tools` (stacks: dgx). PETG wall-mount CAD digital prototype for two Sparks.
+- `cortex-hit-encode` → `miscellaneous-research` (stacks: cli, neuroscience). Closed TRIBE hit-encode experiment; thesis falsified; `che` instrument kept. Category chosen from README (VideoCortex/TRIBE encoding sibling), not flagged.
+
+Home 42→46 live; DGX stack 8→10; Agentic 24→25; CLI 13→15; Compliance 12→13; Pentest 8→9; Neuroscience line added (3). Index + both sitemaps regenerated. No compound PNG redraw. Articles untouched. Not pushed.
+
 ## 2026-09-02 — LoopScope product page
 
 Promoted `loopscope` from stub-only to a product page (`wiki/loopscope/loopscope.md`), same shape as The Singularity Atlas: HTML-comment metadata (no YAML fences), short argument, one editorial PNG, layer table, Wired vs Still a gap.

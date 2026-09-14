@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-09-02
+updated: 2026-09-14
 freshness: fresh
 ---
 
@@ -21,7 +21,7 @@ Regenerated automatically by the wiki curator. Do not edit by hand.
 ```mermaid
 graph LR
     root(["sw30labs Wiki"])
-    cat_ai_security["AI Security & Pentesting<br/>8 repos · 12 articles"]
+    cat_ai_security["AI Security & Pentesting<br/>9 repos · 12 articles"]
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
@@ -31,9 +31,9 @@ graph LR
     root --> cat_local_inference_mlx
     cat_local_inference_dgx["Local Inference & DGX Spark<br/>3 repos · 0 articles"]
     root --> cat_local_inference_dgx
-    cat_developer_tools["Developer Tools<br/>4 repos · 0 articles"]
+    cat_developer_tools["Developer Tools<br/>6 repos · 0 articles"]
     root --> cat_developer_tools
-    cat_miscellaneous_research["Miscellaneous Research<br/>2 repos · 0 articles"]
+    cat_miscellaneous_research["Miscellaneous Research<br/>3 repos · 0 articles"]
     root --> cat_miscellaneous_research
     idx[/Index/]
     log[/Log/]
@@ -48,11 +48,13 @@ for the stacks view (grouped by tech stack rather than category).
 
 ## AI Security & Pentesting
 
-Category page: [[ai-security-pentesting]] — 8 repos, 12 articles.
+Category page: [[ai-security-pentesting]] — 9 repos, 12 articles.
 
 ```mermaid
 graph LR
     p_ai_security["AI Security & Pentesting"]
+    r_aegis_research("AEGIS")
+    p_ai_security --> r_aegis_research
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
     p_ai_security --> r_agentic_ai_pentesting
     r_langgraph_stride("LangGraph_STRIDE")
@@ -211,7 +213,7 @@ graph LR
 
 ## Developer Tools
 
-Category page: [[developer-tools]] — 4 repos, 0 articles.
+Category page: [[developer-tools]] — 6 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -220,19 +222,25 @@ graph LR
     p_developer_tools --> r_articles_published
     r_cleanroom("Cleanroom")
     p_developer_tools --> r_cleanroom
+    r_dgx_spark_roce_lab("dgx-spark-roce-lab")
+    p_developer_tools --> r_dgx_spark_roce_lab
     r_gitnexus_fleet("GitNexus Fleet")
     p_developer_tools --> r_gitnexus_fleet
     r_repobundle("RepoBundle")
     p_developer_tools --> r_repobundle
+    r_twin_dgx_spark_petg_wall_mounts("twin-dgx-spark-petg-wall-mounts")
+    p_developer_tools --> r_twin_dgx_spark_petg_wall_mounts
 ```
 
 ## Miscellaneous Research
 
-Category page: [[miscellaneous-research]] — 2 repos, 0 articles.
+Category page: [[miscellaneous-research]] — 3 repos, 0 articles.
 
 ```mermaid
 graph LR
     p_miscellaneous_research["Miscellaneous Research"]
+    r_cortex_hit_encode("cortex-hit-encode")
+    p_miscellaneous_research --> r_cortex_hit_encode
     r_videocortex("videocortex")
     p_miscellaneous_research --> r_videocortex
     r_videocortex_spark("videocortex-spark")

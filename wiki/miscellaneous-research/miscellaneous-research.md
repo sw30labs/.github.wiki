@@ -3,14 +3,14 @@ id: miscellaneous-research
 title: Miscellaneous Research
 tags: [python, apple-silicon, cuda, video, cli, neuroscience, fmri]
 created: 2026-08-29
-updated: 2026-08-30
+updated: 2026-09-14
 freshness: fresh
 ---
 
 # Miscellaneous Research
 
 ## Summary
-The drawer for live research instruments that do not belong in security, OSCAL, agents, or local inference. Two repositories: [[videocortex]] (Apple Silicon) and [[videocortex-spark]] (NVIDIA DGX Spark / GB10) — the same TRIBE v2 encoding instrument on two machines. Drop a clip, see which cortical regions the model's average subject would fire. This is not a holding pen for unfinished tools; it is the place for work that is real and public and just not in the rest of the taxonomy.
+The drawer for live research instruments that do not belong in security, OSCAL, agents, or local inference. Three repositories: [[videocortex]] (Apple Silicon) and [[videocortex-spark]] (NVIDIA DGX Spark / GB10) — the same TRIBE v2 encoding instrument on two machines — plus [[cortex-hit-encode]], a closed experiment that vendored the encode path to test hit vs matched non-hit separation and falsified the thesis. Drop a clip, see which cortical regions the model's average subject would fire. This is not a holding pen for unfinished tools; it is the place for work that is real and public and just not in the rest of the taxonomy.
 
 ## Key claims
 - videocortex is the encoding direction: stimulus in, predicted fMRI out, for TRIBE v2's **average subject**. It is not a decoder and it is not a mind-reader. [^src:videocortex]
@@ -25,9 +25,14 @@ The drawer for live research instruments that do not belong in security, OSCAL, 
 - Spark adds two verbs the Mac stub does not yet document: `export` (one-file WebGL `brain.html`, run-wide scale) and `sonify` (`|predicted BOLD|` as loudness, shared scale, Destrieux stand-in voices). Same honesty contract. [^src:videocortex-spark]
 - Encoding is not attention: visual cortex still fires for an unexpected walker in a counting-task clip. The Spark tree ships the recipe (`examples/encode-is-not-attention/`); do not vendor someone else's gorilla footage. [^src:videocortex-spark]
 
+- cortex-hit-encode is **CLOSED (2026-09-14)**: H1 (encode separation between hit-labeled tracks and matched non-hits) is not supported at the frozen `mean_auditory_roi_energy` endpoint across two pre-registered rounds; H0 stands. Point estimates sat on the wrong side of zero both times. [^src:cortex-hit-encode]
+- The experiment vendors VideoCortex's encode/render/doctor/fetch path as `che` / `cortex-hit-encode` and does not depend on a sibling checkout at runtime. TRIBE weights and media stay out of git. The instrument survives; there is no round 3 at this endpoint. [^src:cortex-hit-encode]
+- Binding non-goals: not a hit predictor, not a decoder, not mind-reading, not wired into artist-twin Compose. [^src:cortex-hit-encode]
+
 ## Open questions
 - Do `export` and `sonify` land back on the Mac tree, or do they stay Spark-only?
 - ScreenLens is video-in / captions-out. Is there a useful shared "video as stimulus" seam, or are they just both videos?
+- cortex-hit-encode closed at one auditory-ROI endpoint. Does a different TRIBE readout reopen a *different* experiment, or is hit-label acoustic signature simply absent?
 - The loopback command-deck pattern now appears in five public repos. Does it become a shared primitive, or stay copy-pasted?
 
 ## Related
@@ -42,3 +47,4 @@ None yet that are about this work.
 ## Sources
 [^src:videocortex]: raw/videocortex.stub.md
 [^src:videocortex-spark]: raw/videocortex-spark.stub.md
+[^src:cortex-hit-encode]: raw/cortex-hit-encode.stub.md

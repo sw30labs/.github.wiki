@@ -16,6 +16,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | tslit-dspy-dgx | raw/tslit-dspy-dgx.stub.md | stub |
 | stride-lite | raw/stride-lite.stub.md | stub |
 | langgraph-stride | raw/langgraph-stride.stub.md | stub |
+| aegis-research | raw/aegis-research.stub.md | stub |
 
 ## OSCAL & Compliance
 
@@ -81,6 +82,8 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | gitnexus-fleet | raw/gitnexus-fleet.stub.md | stub |
 | repobundle | raw/repobundle.stub.md | stub |
 | cleanroom | raw/cleanroom.stub.md | stub |
+| dgx-spark-roce-lab | raw/dgx-spark-roce-lab.stub.md | stub |
+| twin-dgx-spark-petg-wall-mounts | raw/twin-dgx-spark-petg-wall-mounts.stub.md | stub |
 
 ## Miscellaneous Research
 
@@ -89,6 +92,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[miscellaneous-research]] | wiki/miscellaneous-research/miscellaneous-research.md | wiki |
 | videocortex | raw/videocortex.stub.md | stub |
 | videocortex-spark | raw/videocortex-spark.stub.md | stub |
+| cortex-hit-encode | raw/cortex-hit-encode.stub.md | stub |
 
 ## Published Articles
 

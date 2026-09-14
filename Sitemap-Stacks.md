@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-09-02
+updated: 2026-09-14
 freshness: fresh
 ---
 
@@ -23,18 +23,18 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| Agentic | 24 |
+| Agentic | 25 |
 | LangGraph / LangChain | 24 |
-| CLI / Tooling | 14 |
+| CLI / Tooling | 16 |
 | Apple MLX | 13 |
-| Compliance | 12 |
-| NVIDIA DGX Spark | 10 |
+| Compliance | 13 |
+| NVIDIA DGX Spark | 12 |
 | OSCAL | 9 |
-| Pentest | 7 |
+| Pentest | 8 |
 | RAG | 5 |
+| Neuroscience | 3 |
 | Converter | 2 |
 | MCP | 2 |
-| Neuroscience | 2 |
 | _Unclassified_ | 1 |
 
 ## Apple MLX
@@ -103,11 +103,13 @@ graph LR
 
 ## Agentic
 
-`agentic` — 24 repos (7 primary, 17 secondary).
+`agentic` — 25 repos (7 primary, 18 secondary).
 
 ```mermaid
 graph LR
     s_agentic(["Agentic"])
+    r_aegis_research("AEGIS")
+    s_agentic -.-> r_aegis_research
     r_agent_stack("The Agent Stack")
     s_agentic --> r_agent_stack
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
@@ -157,16 +159,18 @@ graph LR
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_agentic_ai_pentesting,r_ai_os_1,r_cleanroom,r_driftlab,r_driftlab_dgx,r_langgraph_checkpoints_vs_stores,r_langgraph_stride,r_loopscope,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_presence_gate,r_oscal_skills_guardrails,r_singularity_atlas,r_stride_lite,r_strix_omlx,r_tars_ai,r_tslit_dspy_dgx secondary;
+    class r_aegis_research,r_agentic_ai_pentesting,r_ai_os_1,r_cleanroom,r_driftlab,r_driftlab_dgx,r_langgraph_checkpoints_vs_stores,r_langgraph_stride,r_loopscope,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_presence_gate,r_oscal_skills_guardrails,r_singularity_atlas,r_stride_lite,r_strix_omlx,r_tars_ai,r_tslit_dspy_dgx secondary;
 ```
 
 ## Pentest
 
-`pentest` — 7 repos (5 primary, 2 secondary).
+`pentest` — 8 repos (6 primary, 2 secondary).
 
 ```mermaid
 graph LR
     s_pentest(["Pentest"])
+    r_aegis_research("AEGIS")
+    s_pentest --> r_aegis_research
     r_agentic_ai_pentesting("Enterprise AI-assisted Application …")
     s_pentest --> r_agentic_ai_pentesting
     r_langgraph_stride("LangGraph_STRIDE")
@@ -187,11 +191,13 @@ graph LR
 
 ## Compliance
 
-`compliance` — 12 repos (0 primary, 12 secondary).
+`compliance` — 13 repos (0 primary, 13 secondary).
 
 ```mermaid
 graph LR
     s_compliance(["Compliance"])
+    r_aegis_research("AEGIS")
+    s_compliance -.-> r_aegis_research
     r_driftlab("DriftLab")
     s_compliance -.-> r_driftlab
     r_driftlab_dgx("DriftLab DGX")
@@ -217,7 +223,7 @@ graph LR
     r_stride_lite("STRIDE-Lite")
     s_compliance -.-> r_stride_lite
     classDef secondary stroke-dasharray: 5 3;
-    class r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_presence_gate,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_stride_lite secondary;
+    class r_aegis_research,r_driftlab,r_driftlab_dgx,r_genai_regulatory_intel,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_cac_playgd,r_oscal_digital_twin_playground,r_oscal_presence_gate,r_oscal_skills_guardrails,r_oscal_zero_trust_lens,r_pentest_regulatory_intel,r_stride_lite secondary;
 ```
 
 ## RAG
@@ -332,15 +338,19 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 14 repos (3 primary, 11 secondary).
+`cli` — 16 repos (4 primary, 12 secondary).
 
 ```mermaid
 graph LR
     s_cli(["CLI / Tooling"])
     r_cleanroom("Cleanroom")
     s_cli -.-> r_cleanroom
+    r_cortex_hit_encode("cortex-hit-encode")
+    s_cli --> r_cortex_hit_encode
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     s_cli -.-> r_deepagent_azure_cli
+    r_dgx_spark_roce_lab("dgx-spark-roce-lab")
+    s_cli -.-> r_dgx_spark_roce_lab
     r_loopscope("loopscope")
     s_cli -.-> r_loopscope
     r_nightshift("Nightshift")
@@ -366,12 +376,12 @@ graph LR
     r_videocortex_spark("videocortex-spark")
     s_cli --> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_deepagent_azure_cli,r_loopscope,r_nightshift,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_spark_serve,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_cleanroom,r_deepagent_azure_cli,r_dgx_spark_roce_lab,r_loopscope,r_nightshift,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_spark_serve,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## NVIDIA DGX Spark
 
-`dgx` — 10 repos (3 primary, 7 secondary).
+`dgx` — 12 repos (5 primary, 7 secondary).
 
 ```mermaid
 graph LR
@@ -380,6 +390,8 @@ graph LR
     s_dgx --> r_ai_os_1
     r_cleanroom("Cleanroom")
     s_dgx -.-> r_cleanroom
+    r_dgx_spark_roce_lab("dgx-spark-roce-lab")
+    s_dgx --> r_dgx_spark_roce_lab
     r_driftlab_dgx("DriftLab DGX")
     s_dgx -.-> r_driftlab_dgx
     r_langgraph_stride("LangGraph_STRIDE")
@@ -394,6 +406,8 @@ graph LR
     s_dgx --> r_spark_serve
     r_tslit_dspy_dgx("TSLIT-DSPy — DGX Spark Port")
     s_dgx -.-> r_tslit_dspy_dgx
+    r_twin_dgx_spark_petg_wall_mounts("twin-dgx-spark-petg-wall-mounts")
+    s_dgx --> r_twin_dgx_spark_petg_wall_mounts
     r_videocortex_spark("videocortex-spark")
     s_dgx -.-> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
@@ -402,17 +416,19 @@ graph LR
 
 ## Neuroscience
 
-`neuroscience` — 2 repos (0 primary, 2 secondary).
+`neuroscience` — 3 repos (0 primary, 3 secondary).
 
 ```mermaid
 graph LR
     s_neuroscience(["Neuroscience"])
+    r_cortex_hit_encode("cortex-hit-encode")
+    s_neuroscience -.-> r_cortex_hit_encode
     r_videocortex("videocortex")
     s_neuroscience -.-> r_videocortex
     r_videocortex_spark("videocortex-spark")
     s_neuroscience -.-> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_videocortex,r_videocortex_spark secondary;
+    class r_cortex_hit_encode,r_videocortex,r_videocortex_spark secondary;
 ```
 
 ## Unclassified
