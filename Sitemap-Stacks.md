@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-09-14
+updated: 2026-11-09
 freshness: fresh
 ---
 
@@ -23,12 +23,12 @@ list of stack IDs.
 
 | Stack | Repos |
 |-------|-------|
-| Agentic | 25 |
-| LangGraph / LangChain | 24 |
-| CLI / Tooling | 16 |
-| Apple MLX | 13 |
+| Agentic | 27 |
+| LangGraph / LangChain | 26 |
+| CLI / Tooling | 20 |
+| Apple MLX | 14 |
 | Compliance | 13 |
-| NVIDIA DGX Spark | 12 |
+| NVIDIA DGX Spark | 13 |
 | OSCAL | 9 |
 | Pentest | 8 |
 | RAG | 5 |
@@ -39,13 +39,15 @@ list of stack IDs.
 
 ## Apple MLX
 
-`mlx` — 13 repos (8 primary, 5 secondary).
+`mlx` — 14 repos (9 primary, 5 secondary).
 
 ```mermaid
 graph LR
     s_mlx(["Apple MLX"])
     r_cleanroom("Cleanroom")
     s_mlx -.-> r_cleanroom
+    r_clef_playground("Clef playground")
+    s_mlx --> r_clef_playground
     r_langgraph_stride("LangGraph_STRIDE")
     s_mlx -.-> r_langgraph_stride
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
@@ -103,7 +105,7 @@ graph LR
 
 ## Agentic
 
-`agentic` — 25 repos (7 primary, 18 secondary).
+`agentic` — 27 repos (7 primary, 20 secondary).
 
 ```mermaid
 graph LR
@@ -126,6 +128,8 @@ graph LR
     s_agentic -.-> r_driftlab_dgx
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_agentic --> r_genai_regulatory_intel
+    r_image_atlas("image-atlas")
+    s_agentic -.-> r_image_atlas
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
     s_agentic -.-> r_langgraph_checkpoints_vs_stores
     r_langgraph_stride("LangGraph_STRIDE")
@@ -142,6 +146,8 @@ graph LR
     s_agentic -.-> r_oscal_presence_gate
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
     s_agentic -.-> r_oscal_skills_guardrails
+    r_porterforcesai("PorterForcesAI")
+    s_agentic -.-> r_porterforcesai
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
     s_agentic --> r_ralph_dgx
     r_singularity_atlas("The Singularity Atlas")
@@ -159,7 +165,7 @@ graph LR
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     s_agentic --> r_wiki_vs_rag
     classDef secondary stroke-dasharray: 5 3;
-    class r_aegis_research,r_agentic_ai_pentesting,r_ai_os_1,r_cleanroom,r_driftlab,r_driftlab_dgx,r_langgraph_checkpoints_vs_stores,r_langgraph_stride,r_loopscope,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_presence_gate,r_oscal_skills_guardrails,r_singularity_atlas,r_stride_lite,r_strix_omlx,r_tars_ai,r_tslit_dspy_dgx secondary;
+    class r_aegis_research,r_agentic_ai_pentesting,r_ai_os_1,r_cleanroom,r_driftlab,r_driftlab_dgx,r_image_atlas,r_langgraph_checkpoints_vs_stores,r_langgraph_stride,r_loopscope,r_oscal_agent_guardrails,r_oscal_agent_lab,r_oscal_presence_gate,r_oscal_skills_guardrails,r_porterforcesai,r_singularity_atlas,r_stride_lite,r_strix_omlx,r_tars_ai,r_tslit_dspy_dgx secondary;
 ```
 
 ## Pentest
@@ -264,7 +270,7 @@ graph LR
 
 ## LangGraph / LangChain
 
-`langgraph` — 24 repos (6 primary, 18 secondary).
+`langgraph` — 26 repos (8 primary, 18 secondary).
 
 ```mermaid
 graph LR
@@ -281,6 +287,8 @@ graph LR
     s_langgraph -.-> r_driftlab_dgx
     r_genai_regulatory_intel("RegIntel-AgenticAI — GenAI Regulato…")
     s_langgraph -.-> r_genai_regulatory_intel
+    r_image_atlas("image-atlas")
+    s_langgraph --> r_image_atlas
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
     s_langgraph --> r_langgraph_checkpoints_vs_stores
     r_langgraph_stride("LangGraph_STRIDE")
@@ -309,6 +317,8 @@ graph LR
     s_langgraph -.-> r_oscal_zero_trust_lens
     r_pentest_regulatory_intel("RegIntel (Penetration Testing Regul…")
     s_langgraph -.-> r_pentest_regulatory_intel
+    r_porterforcesai("PorterForcesAI")
+    s_langgraph --> r_porterforcesai
     r_screen_lens_dgx("ScreenLens-DGX")
     s_langgraph -.-> r_screen_lens_dgx
     r_screenlens("ScreenLens")
@@ -338,11 +348,13 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 16 repos (4 primary, 12 secondary).
+`cli` — 20 repos (8 primary, 12 secondary).
 
 ```mermaid
 graph LR
     s_cli(["CLI / Tooling"])
+    r_basigstoke_view("BASINGSTOKE·VIEW")
+    s_cli --> r_basigstoke_view
     r_cleanroom("Cleanroom")
     s_cli -.-> r_cleanroom
     r_cortex_hit_encode("cortex-hit-encode")
@@ -359,12 +371,18 @@ graph LR
     s_cli -.-> r_oscal_presence_gate
     r_oscal_skills_guardrails("OSCAL Skills Guardrails")
     s_cli -.-> r_oscal_skills_guardrails
+    r_quadrdp("QuadRDP")
+    s_cli --> r_quadrdp
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
     s_cli -.-> r_ralph_dgx
     r_repobundle("RepoBundle")
     s_cli --> r_repobundle
+    r_repos_atlas("repos-atlas")
+    s_cli --> r_repos_atlas
     r_singularity_atlas("The Singularity Atlas")
     s_cli -.-> r_singularity_atlas
+    r_singularity_atlas_site("Singularity Atlas public site")
+    s_cli --> r_singularity_atlas_site
     r_spark_serve("spark-serve")
     s_cli -.-> r_spark_serve
     r_sulphur_2_base("Sulphur 2 Base Local")
@@ -381,7 +399,7 @@ graph LR
 
 ## NVIDIA DGX Spark
 
-`dgx` — 12 repos (5 primary, 7 secondary).
+`dgx` — 13 repos (5 primary, 8 secondary).
 
 ```mermaid
 graph LR
@@ -394,6 +412,8 @@ graph LR
     s_dgx --> r_dgx_spark_roce_lab
     r_driftlab_dgx("DriftLab DGX")
     s_dgx -.-> r_driftlab_dgx
+    r_image_atlas("image-atlas")
+    s_dgx -.-> r_image_atlas
     r_langgraph_stride("LangGraph_STRIDE")
     s_dgx -.-> r_langgraph_stride
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
@@ -411,7 +431,7 @@ graph LR
     r_videocortex_spark("videocortex-spark")
     s_dgx -.-> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_driftlab_dgx,r_langgraph_stride,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx,r_videocortex_spark secondary;
+    class r_cleanroom,r_driftlab_dgx,r_image_atlas,r_langgraph_stride,r_ralph_dgx,r_screenlens,r_tslit_dspy_dgx,r_videocortex_spark secondary;
 ```
 
 ## Neuroscience

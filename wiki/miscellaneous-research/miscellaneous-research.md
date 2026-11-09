@@ -3,14 +3,14 @@ id: miscellaneous-research
 title: Miscellaneous Research
 tags: [python, apple-silicon, cuda, video, cli, neuroscience, fmri]
 created: 2026-08-29
-updated: 2026-09-14
+updated: 2026-11-09
 freshness: fresh
 ---
 
 # Miscellaneous Research
 
 ## Summary
-The drawer for live research instruments that do not belong in security, OSCAL, agents, or local inference. Three repositories: [[videocortex]] (Apple Silicon) and [[videocortex-spark]] (NVIDIA DGX Spark / GB10) — the same TRIBE v2 encoding instrument on two machines — plus [[cortex-hit-encode]], a closed experiment that vendored the encode path to test hit vs matched non-hit separation and falsified the thesis. Drop a clip, see which cortical regions the model's average subject would fire. This is not a holding pen for unfinished tools; it is the place for work that is real and public and just not in the rest of the taxonomy.
+The drawer for live research instruments that do not belong in security, OSCAL, agents, or local inference. Four repositories: [[videocortex]] (Apple Silicon) and [[videocortex-spark]] (NVIDIA DGX Spark / GB10) — the same TRIBE v2 encoding instrument on two machines — plus [[cortex-hit-encode]], a closed experiment that vendored the encode path to test hit vs matched non-hit separation and falsified the thesis, and [[basigstoke-view]], a one-town spatial intelligence console. Drop a clip, see which cortical regions the model's average subject would fire — or open a custom canvas locked on Basingstoke. This is not a holding pen for unfinished tools; it is the place for work that is real and public and just not in the rest of the taxonomy.
 
 ## Key claims
 - videocortex is the encoding direction: stimulus in, predicted fMRI out, for TRIBE v2's **average subject**. It is not a decoder and it is not a mind-reader. [^src:videocortex]
@@ -28,6 +28,9 @@ The drawer for live research instruments that do not belong in security, OSCAL, 
 - cortex-hit-encode is **CLOSED (2026-09-14)**: H1 (encode separation between hit-labeled tracks and matched non-hits) is not supported at the frozen `mean_auditory_roi_energy` endpoint across two pre-registered rounds; H0 stands. Point estimates sat on the wrong side of zero both times. [^src:cortex-hit-encode]
 - The experiment vendors VideoCortex's encode/render/doctor/fetch path as `che` / `cortex-hit-encode` and does not depend on a sibling checkout at runtime. TRIBE weights and media stay out of git. The instrument survives; there is no round 3 at this endpoint. [^src:cortex-hit-encode]
 - Binding non-goals: not a hit predictor, not a decoder, not mind-reading, not wired into artist-twin Compose. [^src:cortex-hit-encode]
+
+- BASINGSTOKE·VIEW is a local intelligence console permanently pointed at one town (Basingstoke, Hampshire): custom canvas (no Cesium/Leaflet), real SRTM hillshade and marching-squares contours, OSGB36 grid refs, and keyless live feeds (OpenSky, USGS, Open-Meteo, CelesTrak/ISS). [^src:basigstoke-view]
+- The static server binds 127.0.0.1 and proxies only an allowlisted set of open-data hosts; zero npm runtime deps, zero API keys, zero tracking. [^src:basigstoke-view]
 
 ## Open questions
 - Do `export` and `sonify` land back on the Mac tree, or do they stay Spark-only?
@@ -48,3 +51,4 @@ None yet that are about this work.
 [^src:videocortex]: raw/videocortex.stub.md
 [^src:videocortex-spark]: raw/videocortex-spark.stub.md
 [^src:cortex-hit-encode]: raw/cortex-hit-encode.stub.md
+[^src:basigstoke-view]: raw/basigstoke-view.stub.md

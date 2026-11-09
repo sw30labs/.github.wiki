@@ -81,6 +81,7 @@ No CI workflows. 12 pytest modules under `tests/` with a `conftest.py` and an `i
 marker for tests needing the Neo4j container (skipped otherwise); `addopts = "-q"`.
 
 ## Entities and topics
+- [[singularity-atlas-site]] — static public 24h board
 - [[wiki-vs-rag]] — the org's other retrieval-shaped experiment over a curated corpus
 - [[loopscope]] — the other August 2026 addition to this category; both are local dashboards over a running process
 - [[gitnexus-fleet]] — the other graph-database project here (KuzuDB rather than Neo4j)

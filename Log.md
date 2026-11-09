@@ -810,3 +810,29 @@ Sits on top of the TSLIT collapsed-lineage commit in this clone. Wiki-curator ne
 
 **Counts:** Home now 42 live / 36 articles. Org listing: 44 public non-archived excluding `.github` wait — 43 live non-`.github` from org scrape; Home tracks documented product repos.
 
+
+## 2026-11-09 — ingest 7 public repos (owner-approved)
+
+Nic approved adding all seven stub-less live public repos detected by the weekday change-detection pass. Fresh wiki clone tip was still `0df5c61` (2026-09-14); prior Oct 13 / Oct 19 ingest bundles were never applied.
+
+**New stubs**
+- `basigstoke-view` → `miscellaneous-research` / stacks `[cli]` — one-town local intelligence console (Basingstoke)
+- `clef-playground` → `local-inference-mlx` / stacks `[mlx]` — Cloudflare Clef MLX playground + SystemOne API
+- `image-atlas` → `agentic-frameworks` / stacks `[langgraph, agentic, dgx]` — LICENSE-only tip; stub from GitHub description (music-atlas twin intent)
+- `PorterForcesAI` → `agentic-frameworks` / stacks `[langgraph, agentic]` — Porter Five Forces LangGraph board toolkit (slug `porterforcesai`)
+- `QuadRDP` → `developer-tools` / stacks `[cli]` — native macOS FreeRDP 2×2 workspace (slug `quadrdp`)
+- `repos-atlas` → `developer-tools` / stacks `[cli]` — dependency-free repo atlas HTML dashboard
+- `singularity-atlas-site` → `agentic-frameworks` / stacks `[cli]` — static public 24h board; cross-ref [[singularity-atlas]]
+
+**Page updates**
+- Home 46→53 live; category tables + stack counts; Index rows for all seven
+- Category claim/summary refreshes: agentic-frameworks, local-inference-mlx, developer-tools, miscellaneous-research
+- [[singularity-atlas]] product page: public-24h gap closed via [[singularity-atlas-site]] (HTML-comment metadata preserved; Wired/gap + layer 7 rewritten)
+
+**Notes / honesty**
+- `image-atlas` and `singularity-atlas-site` ship without README (description + tree only for the former; dated snapshot tree + static board for the latter)
+- `image-atlas` has no source beyond LICENSE — page says so
+- `singularity-atlas-site` tip publishes daily through 2026-11-09; no production hostname asserted beyond the repo itself
+- Articles not re-synced this run (owner asked for the 7 repos only)
+- Never pushed; never touched `sw30labs/.github` landing repo
+

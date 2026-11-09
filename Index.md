@@ -49,6 +49,9 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | loopscope | raw/loopscope.stub.md | stub |
 | nightshift | raw/nightshift.stub.md | stub |
 | singularity-atlas | raw/singularity-atlas.stub.md | stub |
+| singularity-atlas-site | raw/singularity-atlas-site.stub.md | stub |
+| porterforcesai | raw/porterforcesai.stub.md | stub |
+| image-atlas | raw/image-atlas.stub.md | stub |
 
 ## Local Inference & MLX
 
@@ -64,6 +67,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | mlx-youtubescribe | raw/mlx-youtubescribe.stub.md | stub |
 | sulphur-2-base | raw/sulphur-2-base.stub.md | stub |
 | supertonic-3-mlx | raw/supertonic-3-mlx.stub.md | stub |
+| clef-playground | raw/clef-playground.stub.md | stub |
 
 ## Local Inference & DGX Spark
 
@@ -84,6 +88,8 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | cleanroom | raw/cleanroom.stub.md | stub |
 | dgx-spark-roce-lab | raw/dgx-spark-roce-lab.stub.md | stub |
 | twin-dgx-spark-petg-wall-mounts | raw/twin-dgx-spark-petg-wall-mounts.stub.md | stub |
+| quadrdp | raw/quadrdp.stub.md | stub |
+| repos-atlas | raw/repos-atlas.stub.md | stub |
 
 ## Miscellaneous Research
 
@@ -93,6 +99,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | videocortex | raw/videocortex.stub.md | stub |
 | videocortex-spark | raw/videocortex-spark.stub.md | stub |
 | cortex-hit-encode | raw/cortex-hit-encode.stub.md | stub |
+| basigstoke-view | raw/basigstoke-view.stub.md | stub |
 
 ## Published Articles
 

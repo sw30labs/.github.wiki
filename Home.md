@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 46 live *(25 archived repos are not tracked)* | **Articles:** 36 | **Last updated:** 2026-09-14
+**Author:** Nicolas Cravino | **Repos:** 53 live *(25 archived repos are not tracked)* | **Articles:** 36 | **Last updated:** 2026-11-09
 
 ---
 
@@ -61,8 +61,11 @@ Design patterns, orchestration, workflow conversion, coding assistants, and rese
 | [loopscope](https://github.com/sw30labs/loopscope) | Local live dashboard for LangGraph graphs and Ralph loops — in-process hook, :7788, ring buffer over a websocket, JSONL record/replay; forget the hook and the agent still runs |
 | [nightshift](https://github.com/sw30labs/nightshift) | Overnight coding agent — Spark DS4 writer + Mac oMLX critic, frozen 3-item brief, morning `night/YYYY-MM-DD` branch + LoopScope replay |
 | [singularity-atlas](https://github.com/sw30labs/singularity-atlas) | The Singularity Atlas — fuses public AI-buildout feeds into a globe, eight vector panels, a 0–100 Singularity Index and a locally-written daily brief (LangGraph → Neo4j, optional Ollama) |
+| [singularity-atlas-site](https://github.com/sw30labs/singularity-atlas-site) | Static public 24h board for Singularity Atlas — dated snapshots, globe + vectors + brief; no Neo4j / no `ref/` |
+| [PorterForcesAI](https://github.com/sw30labs/PorterForcesAI) | PorterForcesAI 0.1 beta — local evidence-led Porter Five Forces board toolkit (LangGraph + Deep Agents + Ralph + deterministic economics) |
+| [image-atlas](https://github.com/sw30labs/image-atlas) | LangGraph image studio intent (Qwen-Image on Spark, PE rewriters, LoopScope + Ralph); public tip is LICENSE-only |
 
-**Category page:** [[agentic-frameworks]] · **Atlas:** [[singularity-atlas]] · **LoopScope:** [[loopscope]] · **Nightshift:** overnight Ralph
+**Category page:** [[agentic-frameworks]] · **Atlas:** [[singularity-atlas]] · **Public 24h:** [[singularity-atlas-site]] · **LoopScope:** [[loopscope]] · **Nightshift:** overnight Ralph
 
 ---
 
@@ -80,6 +83,7 @@ On-device AI toolkit for Apple Silicon — inference serving, benchmarking, dist
 | [MLX-YouTubeScribe](https://github.com/sw30labs/MLX-YouTubeScribe) | YouTube transcription using local Whisper models with Streamlit UI |
 | [sulphur-2-base](https://github.com/sw30labs/sulphur-2-base) | Local MLX video generation wrapper for Sulphur 2 via ltx-2-mlx runtime |
 | [supertonic-3-mlx](https://github.com/sw30labs/supertonic-3-mlx) | Local MLX TTS for Supertonic 3 — JSON graph topology + NPZ weights |
+| [clef-playground](https://github.com/sw30labs/clef-playground) | Cloudflare Clef on Apple Silicon — MLX playground + SystemOne-compatible decision API (`choice` / `noul` / `score`) |
 
 **Category page:** [[local-inference-mlx]]
 
@@ -110,6 +114,8 @@ CLI utilities, code intelligence, repository/file hygiene, and dual-Spark desk i
 | [cleanroom](https://github.com/sw30labs/cleanroom) | Agentic file-hygiene pipeline — Analyze → Recommend → Remediate → QA over one file via LangGraph, oMLX or DGX vLLM, honest about what it can and can't verify |
 | [dgx-spark-roce-lab](https://github.com/sw30labs/dgx-spark-roce-lab) | Dual DGX Spark RoCE/NCCL lab notes — measure→compare→pick on a one-cable N911 QSFP fabric (Netplan, winning NCCL config, dead ends) |
 | [twin-dgx-spark-petg-wall-mounts](https://github.com/sw30labs/twin-dgx-spark-petg-wall-mounts) | PETG wall shelves for two DGX Sparks + Noctua slim fans (Bambu H2S) — digital prototype; not yet printed or load-rated |
+| [QuadRDP](https://github.com/sw30labs/QuadRDP) | Native macOS FreeRDP 2×2 workspace — four inference-server desktops, Keychain passwords, Connect all |
+| [repos-atlas](https://github.com/sw30labs/repos-atlas) | Dependency-free local repo atlas — stdlib survey → one HTML dashboard; optional local-model Focus/Let-go |
 
 **Category page:** [[developer-tools]]
 
@@ -117,13 +123,14 @@ CLI utilities, code intelligence, repository/file hygiene, and dual-Spark desk i
 
 ## Miscellaneous Research
 
-One-off research instruments that do not sit in security, OSCAL, agents, or local inference. Encoding instruments around Meta TRIBE v2 (Mac, Spark, and a closed hit-encode experiment).
+One-off research instruments that do not sit in security, OSCAL, agents, or local inference. Encoding instruments around Meta TRIBE v2 (Mac, Spark, and a closed hit-encode experiment), plus a one-town spatial console (basigstoke-view).
 
 | Repository | Description |
 |---|---|
 | [videocortex](https://github.com/sw30labs/videocortex) | Drop a clip. See which cortical regions TRIBE v2's average subject would fire. Encoding, not decoding — local instrument around Meta TRIBE v2 (Metal, preflight, plates) |
 | [videocortex-spark](https://github.com/sw30labs/videocortex-spark) | Same instrument on NVIDIA DGX Spark (GB10 / CUDA 13). UMA from meminfo, CIRC-fixed runs view, plus `export` / `sonify` |
 | [cortex-hit-encode](https://github.com/sw30labs/cortex-hit-encode) | Closed experiment — hit vs matched non-hit encode separation with TRIBE v2 average-subject maps; thesis falsified (H0); reusable `che` instrument survives |
+| [basigstoke-view](https://github.com/sw30labs/basigstoke-view) | BASINGSTOKE·VIEW — local intelligence console for one town (custom canvas, SRTM, live OpenSky/USGS/ISS; zero keys) |
 
 **Category page:** [[miscellaneous-research]]
 
@@ -143,17 +150,17 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 46 live repositories, several architectural patterns recur
+Across all 53 live repositories, several architectural patterns recur
 (counts from the `stacks:` frontmatter of repo stubs, see [[Sitemap-Stacks]]):
 
-- **Agentic** — multi-agent orchestration / tool-using agents (25 repos)
-- **LangGraph / LangChain** — dominant orchestration framework (24 repos)
-- **Apple MLX** — on-device inference on Apple Silicon (16 repos)
-- **CLI / Tooling** — command-line utilities and workflow glue (15 repos)
+- **Agentic** — multi-agent orchestration / tool-using agents (27 repos)
+- **LangGraph / LangChain** — dominant orchestration framework (26 repos)
+- **Apple MLX** — on-device inference on Apple Silicon (17 repos)
+- **CLI / Tooling** — command-line utilities and workflow glue (19 repos)
 - **Compliance** — regulatory frameworks, controls mapping (13 repos)
 - **OSCAL** — NIST OSCAL data model (SSPs, profiles, controls) (9 repos)
 - **Pentest** — offensive security, red-teaming, vulnerability discovery (9 repos)
-- **NVIDIA DGX Spark** — CUDA / local vLLM ports of the desk fleet (10 repos)
+- **NVIDIA DGX Spark** — CUDA / local vLLM ports of the desk fleet (11 repos)
 - **Neuroscience** — cortical encoding instruments (TRIBE / fMRI) (3 repos)
 - **RAG** — retrieval-augmented generation, vector stores (5 repos)
 - **Converter** — file-format conversion, OCR, doc-to-markdown (3 repos)

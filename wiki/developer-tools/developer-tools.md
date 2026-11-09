@@ -3,14 +3,14 @@ id: developer-tools
 title: Developer Tools
 tags: [python, cli, mcp, llm, openai, langgraph, security, mlx, cuda]
 created: 2026-04-11
-updated: 2026-09-14
+updated: 2026-11-09
 freshness: fresh
 ---
 
 # Developer Tools
 
 ## Summary
-The Developer Tools category spans 5 live repositories: code intelligence (GitNexus Fleet), repository packaging (RepoBundle), file hygiene (Cleanroom), and dual-Spark desk infrastructure ([[dgx-spark-roce-lab]] lab notes + [[twin-dgx-spark-petg-wall-mounts]] PETG CAD). The category has thinned twice. The pyautogen 0.3.1 generation — the two AutoGen generators, OllamaPDF2Markdown, Word-to-Markdown Converter — was archived through 2025; the 2026-08-18 sweep then took Nemotron Parse on DGX Spark and Animated GIF Creator, retiring the format-conversion and media-utility threads outright. What remains treats repositories, files, and the physical/cluster desk as first-class objects: index them, bundle them, clean them, cable them, mount them. Cleanroom is the only one that is *agentic* about a single file rather than batch-processing many.
+The Developer Tools category spans 7 live repositories: code intelligence (GitNexus Fleet), repository packaging (RepoBundle), file hygiene (Cleanroom), dual-Spark desk infrastructure ([[dgx-spark-roce-lab]] lab notes + [[twin-dgx-spark-petg-wall-mounts]] PETG CAD), a native macOS four-pane RDP workspace ([[quadrdp]]), and a dependency-free local repo atlas ([[repos-atlas]]). The category has thinned twice. The pyautogen 0.3.1 generation — the two AutoGen generators, OllamaPDF2Markdown, Word-to-Markdown Converter — was archived through 2025; the 2026-08-18 sweep then took Nemotron Parse on DGX Spark and Animated GIF Creator, retiring the format-conversion and media-utility threads outright. What remains treats repositories, files, and the physical/cluster desk as first-class objects: index them, bundle them, clean them, cable them, mount them. Cleanroom is the only one that is *agentic* about a single file rather than batch-processing many.
 
 ## Key claims
 - GitNexus Fleet indexes repositories into KuzuDB graph databases capturing functions, classes, files, call graphs, imports, and community structure. [^src:gitnexus-fleet]
@@ -25,6 +25,10 @@ The Developer Tools category spans 5 live repositories: code intelligence (GitNe
 
 - dgx-spark-roce-lab records a 2026-09-05 measure→compare→pick on a one-cable dual DGX Spark (N911 QSFP DAC): Netplan `40-cx7.yaml` fabric on `.100`/`.101`, MTU 9000, winning NCCL config and dead ends, plus a scoped sudoers drop-in. [^src:dgx-spark-roce-lab]
 - twin-dgx-spark-petg-wall-mounts is a Rev-1 digital prototype — PETG wall shelves for two Sparks and two Noctua NF-A12x15 fans on a Bambu H2S. Meshes passed geometry/slicing checks; they have not been printed, fitted, or load-rated. Exhaust faces the room so NVIDIA's 400 mm rear clearance uses room depth. [^src:twin-dgx-spark-petg-wall-mounts]
+
+- QuadRDP is a native AppKit + FreeRDP 3 workspace: four inference-server desktops in one 2×2 window, Keychain-backed passwords, Connect all, expand/restore without reconnecting. [^src:quadrdp]
+- repos-atlas surveys a folder of Git repos with Python stdlib only and writes one self-contained HTML atlas (pulse chart, map, attention list); optional local-model briefs plus Focus-next / Let-go panels from a private `goals.md`. [^src:repos-atlas]
+- Survey never mutates inspected repos; the only allowed non-loopback model endpoint is `api.openai.com`, announced with a `CLOUD:` banner before the first call. [^src:repos-atlas]
 
 ## Open questions
 - Could GitNexus Fleet's graph indices feed into the org wiki for automated cross-repo dependency mapping?
@@ -51,3 +55,5 @@ The Developer Tools category spans 5 live repositories: code intelligence (GitNe
 [^src:articles-published]: raw/articles-published.stub.md
 [^src:dgx-spark-roce-lab]: raw/dgx-spark-roce-lab.stub.md
 [^src:twin-dgx-spark-petg-wall-mounts]: raw/twin-dgx-spark-petg-wall-mounts.stub.md
+[^src:quadrdp]: raw/quadrdp.stub.md
+[^src:repos-atlas]: raw/repos-atlas.stub.md

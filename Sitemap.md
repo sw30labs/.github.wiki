@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-09-14
+updated: 2026-11-09
 freshness: fresh
 ---
 
@@ -25,15 +25,15 @@ graph LR
     root --> cat_ai_security
     cat_oscal_compliance["OSCAL & Compliance<br/>10 repos · 1 articles"]
     root --> cat_oscal_compliance
-    cat_agentic_frameworks["Agentic Frameworks<br/>8 repos · 4 articles"]
+    cat_agentic_frameworks["Agentic Frameworks<br/>11 repos · 4 articles"]
     root --> cat_agentic_frameworks
-    cat_local_inference_mlx["Local Inference & MLX<br/>8 repos · 5 articles"]
+    cat_local_inference_mlx["Local Inference & MLX<br/>9 repos · 5 articles"]
     root --> cat_local_inference_mlx
     cat_local_inference_dgx["Local Inference & DGX Spark<br/>3 repos · 0 articles"]
     root --> cat_local_inference_dgx
-    cat_developer_tools["Developer Tools<br/>6 repos · 0 articles"]
+    cat_developer_tools["Developer Tools<br/>8 repos · 0 articles"]
     root --> cat_developer_tools
-    cat_miscellaneous_research["Miscellaneous Research<br/>3 repos · 0 articles"]
+    cat_miscellaneous_research["Miscellaneous Research<br/>4 repos · 0 articles"]
     root --> cat_miscellaneous_research
     idx[/Index/]
     log[/Log/]
@@ -130,7 +130,7 @@ graph LR
 
 ## Agentic Frameworks
 
-Category page: [[agentic-frameworks]] — 8 repos, 4 articles.
+Category page: [[agentic-frameworks]] — 11 repos, 4 articles.
 
 ```mermaid
 graph LR
@@ -139,16 +139,22 @@ graph LR
     p_agentic_frameworks --> r_agent_stack
     r_deepagent_azure_cli("DeepAgent Azure CLI")
     p_agentic_frameworks --> r_deepagent_azure_cli
+    r_image_atlas("image-atlas")
+    p_agentic_frameworks --> r_image_atlas
     r_langgraph_checkpoints_vs_stores("LangGraph Checkpoints vs Stores")
     p_agentic_frameworks --> r_langgraph_checkpoints_vs_stores
     r_loopscope("loopscope")
     p_agentic_frameworks --> r_loopscope
     r_nightshift("Nightshift")
     p_agentic_frameworks --> r_nightshift
+    r_porterforcesai("PorterForcesAI")
+    p_agentic_frameworks --> r_porterforcesai
     r_ralph_dgx("RalphDGX (DeepAgents Code CLI + Ral…")
     p_agentic_frameworks --> r_ralph_dgx
     r_singularity_atlas("The Singularity Atlas")
     p_agentic_frameworks --> r_singularity_atlas
+    r_singularity_atlas_site("Singularity Atlas public site")
+    p_agentic_frameworks --> r_singularity_atlas_site
     r_wiki_vs_rag("Wiki-fed Agents vs. RAG Benchmark")
     p_agentic_frameworks --> r_wiki_vs_rag
     a_72_hour_civilization_agents[/"The 72-Hour Civilization: How Auton…"/]
@@ -163,11 +169,13 @@ graph LR
 
 ## Local Inference & MLX
 
-Category page: [[local-inference-mlx]] — 8 repos, 5 articles.
+Category page: [[local-inference-mlx]] — 9 repos, 5 articles.
 
 ```mermaid
 graph LR
     p_local_inference_mlx["Local Inference & MLX"]
+    r_clef_playground("Clef playground")
+    p_local_inference_mlx --> r_clef_playground
     r_local_mlx_responsesAPI_server("MLX Local Inference Server")
     p_local_inference_mlx --> r_local_mlx_responsesAPI_server
     r_mlx_distillation_explained("MLX Distillation Explained")
@@ -213,7 +221,7 @@ graph LR
 
 ## Developer Tools
 
-Category page: [[developer-tools]] — 6 repos, 0 articles.
+Category page: [[developer-tools]] — 8 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -226,19 +234,25 @@ graph LR
     p_developer_tools --> r_dgx_spark_roce_lab
     r_gitnexus_fleet("GitNexus Fleet")
     p_developer_tools --> r_gitnexus_fleet
+    r_quadrdp("QuadRDP")
+    p_developer_tools --> r_quadrdp
     r_repobundle("RepoBundle")
     p_developer_tools --> r_repobundle
+    r_repos_atlas("repos-atlas")
+    p_developer_tools --> r_repos_atlas
     r_twin_dgx_spark_petg_wall_mounts("twin-dgx-spark-petg-wall-mounts")
     p_developer_tools --> r_twin_dgx_spark_petg_wall_mounts
 ```
 
 ## Miscellaneous Research
 
-Category page: [[miscellaneous-research]] — 3 repos, 0 articles.
+Category page: [[miscellaneous-research]] — 4 repos, 0 articles.
 
 ```mermaid
 graph LR
     p_miscellaneous_research["Miscellaneous Research"]
+    r_basigstoke_view("BASINGSTOKE·VIEW")
+    p_miscellaneous_research --> r_basigstoke_view
     r_cortex_hit_encode("cortex-hit-encode")
     p_miscellaneous_research --> r_cortex_hit_encode
     r_videocortex("videocortex")

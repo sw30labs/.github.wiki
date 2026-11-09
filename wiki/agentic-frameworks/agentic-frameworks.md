@@ -3,14 +3,14 @@ id: agentic-frameworks
 title: Agentic Frameworks
 tags: [python, langgraph, langchain, azure, openai, mlx, audio, cli, stt, tts, rag, benchmark, vllm, cuda, fastapi]
 created: 2026-04-11
-updated: 2026-09-02
+updated: 2026-11-09
 freshness: fresh
 ---
 
 # Agentic Frameworks
 
 ## Summary
-Repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through coding assistants (DeepAgent Azure CLI on Azure/MLX, RalphDGX on DGX Spark/vLLM), a head-to-head benchmark of agentic-RAG against three retrieval baselines (Wiki-vs-RAG), a runnable checkpoints-vs-stores reference, live in-process observability for graphs and Ralph loops (loopscope), and feed-fusion situational awareness over a Neo4j entity graph (The Singularity Atlas). Nightshift adds the overnight Ralph loop: Spark DS4 writer + Mac oMLX critic against a frozen three-item brief, producing a morning `night/YYYY-MM-DD` branch. LangGraph is the sole dominant orchestration framework here. August 2026 archives removed N8n2LangGraph, Venture Pathfinder, and SST-AutoResearch from live inventory. Tool-loop budgets, Karpathy-style autoresearch loops, and hand-rolled loopback command decks recur across the set.
+Repositories demonstrating diverse agentic AI patterns — from a mental model visualization (Agent Stack) through coding assistants (DeepAgent Azure CLI on Azure/MLX, RalphDGX on DGX Spark/vLLM), a head-to-head benchmark of agentic-RAG against three retrieval baselines (Wiki-vs-RAG), a runnable checkpoints-vs-stores reference, live in-process observability for graphs and Ralph loops (loopscope), and feed-fusion situational awareness over a Neo4j entity graph (The Singularity Atlas) with a static public 24h board ([[singularity-atlas-site]]), a Porter Five Forces board toolkit ([[porterforcesai]]), and an early LangGraph image studio stub ([[image-atlas]]). Nightshift adds the overnight Ralph loop: Spark DS4 writer + Mac oMLX critic against a frozen three-item brief, producing a morning `night/YYYY-MM-DD` branch. LangGraph is the sole dominant orchestration framework here. August 2026 archives removed N8n2LangGraph, Venture Pathfinder, and SST-AutoResearch from live inventory. Tool-loop budgets, Karpathy-style autoresearch loops, and hand-rolled loopback command decks recur across the set.
 
 
 ## Key claims
@@ -38,6 +38,11 @@ Repositories demonstrating diverse agentic AI patterns — from a mental model v
 - A convergence radar surfaces entities crossing two or more streams inside 72 hours. The repo credits the idea to worldmonitor's cross-stream correlation and retargets it from country instability to AI-buildout signal. [^src:singularity-atlas]
 - Licence scope is drawn explicitly around third-party content: the Apache-2.0 grant covers repository code only, and `ref/` — a local *Accelerando* copy and the *Innermost Loop* archive — is gitignored and never redistributed. The 2026-08-19 commit stopped publishing *Accelerando* outright. [^src:singularity-atlas]
 
+- PorterForcesAI (0.1 beta) is a local evidence-led Porter Five Forces toolkit: typed LangGraph analysis, bounded Deep Agents research (DuckDuckGo only), a Ralph supervisor with stall/budget stops, deterministic NPV/ROI math the LLM cannot invent, and content-bound approvals over SQLite — loopback FastAPI + decision-room UI. [^src:porterforcesai]
+- singularity-atlas-site is the static public 24h board exported from the live Atlas — dated snapshot folders (2026-10-09 through tip), globe + vectors + brief JSON, no Neo4j and no `ref/` corpus. [^src:singularity-atlas-site]
+- image-atlas is declared as a LangGraph image studio (Qwen-Image on Spark, PE rewriters, LoopScope + Ralph) but the public tip is LICENSE-only; treat as intent until source lands. [^src:image-atlas]
+
+
 
 - Nightshift is a local overnight coding agent: critic (Mac oMLX) freezes exactly three checkable upgrades, writer (Spark DS4) edits only the target repo, and the host's real pytest/script output is the truth signal — morning product is a `night/YYYY-MM-DD` branch plus LoopScope replay, not a chat log. [^src:nightshift]
 - Nightshift refuses to expand the brief after freeze, reverts gold-plating outside approved paths, never force-pushes or commits to main/master, and falls back to JSONL + a tiny stdlib :7788 page when LoopScope is missing. [^src:nightshift]
@@ -55,6 +60,7 @@ Repositories demonstrating diverse agentic AI patterns — from a mental model v
 
 ## Related
 - [[singularity-atlas]] (product page — local live board vs public 24h snapshot)
+- [[singularity-atlas-site]] (static public 24h board companion)
 - [[loopscope]] (product page — live local board for one agent run)
 - [[nightshift]] (overnight Ralph loop; prefers LoopScope as the replay)
 
@@ -96,4 +102,7 @@ Repositories demonstrating diverse agentic AI patterns — from a mental model v
 [^src:loopscope]: raw/loopscope.stub.md
 [^src:nightshift]: raw/nightshift.stub.md
 [^src:singularity-atlas]: raw/singularity-atlas.stub.md
+[^src:singularity-atlas-site]: raw/singularity-atlas-site.stub.md
+[^src:porterforcesai]: raw/porterforcesai.stub.md
+[^src:image-atlas]: raw/image-atlas.stub.md
 [^src:articles-published]: raw/articles-published.stub.md

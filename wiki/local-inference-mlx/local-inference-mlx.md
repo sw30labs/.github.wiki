@@ -3,14 +3,14 @@ id: local-inference-mlx
 title: Local Inference & MLX
 tags: [python, mlx, apple-silicon, local-inference, langgraph, tts, stt, audio, video, ocr, benchmark, fastapi, chromadb, lora, distillation]
 created: 2026-04-11
-updated: 2026-09-02
+updated: 2026-11-09
 freshness: fresh
 ---
 
 # Local Inference & MLX
 
 ## Summary
-Local AI toolkit for Apple Silicon via MLX — inference serving (MLX Local Server), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), video generation (Sulphur 2 Base), speech synthesis (TARS-AI, Supertonic 3 TTS), and speech recognition (MLX-YouTubeScribe). The media-wrapper and benchmark arms thinned across August 2026 archives (image/video/audio generation, audiobook, speculative decoding, QwenBench, STTbench, ACE-Step, LongCat avatar). What survives is the serving-and-measurement core plus the wrappers still in rotation.
+Local AI toolkit for Apple Silicon via MLX — inference serving (MLX Local Server), model distillation (MLX Distillation Explained), vision-language captioning (ScreenLens, Qwen3 VL OCR), video generation (Sulphur 2 Base), speech synthesis (TARS-AI, Supertonic 3 TTS), and speech recognition (MLX-YouTubeScribe). The media-wrapper and benchmark arms thinned across August 2026 archives (image/video/audio generation, audiobook, speculative decoding, QwenBench, STTbench, ACE-Step, LongCat avatar). What survives is the serving-and-measurement core plus the wrappers still in rotation. Clef playground adds a decision-model lane: Cloudflare Clef 27B 8-bit on MLX with a SystemOne-compatible API rather than chat generation.
 
 
 ## Key claims
@@ -28,6 +28,9 @@ Local AI toolkit for Apple Silicon via MLX — inference serving (MLX Local Serv
 
 - Sulphur 2 Base wraps `MLXBits/sulphur-2-distill-mlx-q4` for local video generation via the `dgrauet/ltx-2-mlx` runtime with an optional `sulphur-promptenhancer-mlx-q8`; the last surviving consumer of the `ltx-2-mlx` runtime after LTX 2.3 MLX was archived. [^src:sulphur-2-base]
 - Supertonic 3 MLX runs the `mlx-community/supertonic-3` TTS model via a vendored `supertonic_mlx` graph executor using JSON topology + NPZ weights — a non-standard model format compared to GGUF/safetensors. [^src:supertonic-3-mlx]
+
+- Clef playground runs Cloudflare Clef's decision head locally on Apple Silicon via the community 27B 8-bit MLX conversion, exposing a browser UI and SystemOne-compatible `POST /v1/systemone` on loopback `:8766` for typed `choice` / `noul` / `score` questions — not chat generation. [^src:clef-playground]
+- Model download is revision-pinned in `model-manifest.json` with size verification; inference is offline, single-request, and rejects inputs above 16,384 tokens rather than truncating. [^src:clef-playground]
 
 
 ## Open questions
@@ -60,6 +63,7 @@ Local AI toolkit for Apple Silicon via MLX — inference serving (MLX Local Serv
 [^src:mlx-youtubescribe]: raw/mlx-youtubescribe.stub.md
 [^src:sulphur-2-base]: raw/sulphur-2-base.stub.md
 [^src:supertonic-3-mlx]: raw/supertonic-3-mlx.stub.md
+[^src:clef-playground]: raw/clef-playground.stub.md
 [^src:asics-dethrone-gpus-llm]: raw/asics-dethrone-gpus-llm.stub.md
 [^src:asics-vs-gpus-grid]: raw/asics-vs-gpus-grid.stub.md
 [^src:custom-silicon-gpt-story]: raw/custom-silicon-gpt-story.stub.md
