@@ -3,7 +3,7 @@ id: articles-timeline
 title: Articles Timeline
 description: Chronological index of all published articles
 created: 2026-04-11
-updated: 2026-09-02
+updated: 2026-11-20
 ---
 
 # Articles Timeline
@@ -44,6 +44,7 @@ All articles from the sw30labs knowledge base, organized chronologically.
 
 ## July 2026
 
+- [[oauth-presence-artefacts-vol-3]] (2026-07-28) — `oscal-compliance`
 - [[agent-skills-new-supply-chain]] (2026-07-29) — `ai-security`
 - [[anthropic-managed-agents-sovereign-skills]] (2026-07-29) — `agentic-frameworks`
 - [[cowork-routines-managed-agents]] (2026-07-29) — `agentic-frameworks`

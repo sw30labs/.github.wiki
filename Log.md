@@ -836,3 +836,15 @@ Nic approved adding all seven stub-less live public repos detected by the weekda
 - Articles not re-synced this run (owner asked for the 7 repos only)
 - Never pushed; never touched `sw30labs/.github` landing repo
 
+
+
+## 2026-11-20 — weekday check: article sync (1 new article)
+
+**Change detection (`detect_changes.py`):** 79 org repos via API (`.github` excluded; 25 archived, incl. `tslit` and `tslit-dspy-ar`). 0 new repos; 0 archive-purge candidates (no stub points at an archived repo); 24 `updated_repos` flagged (tip-date bumps only, not refreshed); 0 missing; 34 stale pages (>90d threshold); 0 orphan stubs; 0 unindexed pages; 13 stubs missing stacks (article stubs, informational); taxonomy OK. Compound topology unchanged: oscal-compliance live set and TSLIT survivor `tslit-dspy-dgx` with archived `tslit` / `tslit-dspy-ar` as history. No diagrams redrawn.
+
+**Article sync:** 37 source files vs 36 synced. Added [[oauth-presence-artefacts-vol-3]] (From Article to Artefacts Vol 3, published 2026-07-28, repo commit 2026-09-08) → `oscal-compliance`.
+- New page `wiki/articles/oauth-presence-artefacts-vol-3.md`; timeline entry (July 2026) and `updated:` bumped
+- Articles bullet added to [[oscal-compliance]] (membership and diagrams untouched); Index row added
+- `articles-published` stub: `last_commit_date` 2026-09-08, count 37; Home article count 36→37
+- Cross-linked to [[oauth-agent-identity-presence-gap]] (shorter companion edition) and [[oscal-presence-gate]]
+- Never pushed; never touched `sw30labs/.github`

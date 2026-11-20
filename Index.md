@@ -135,6 +135,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | [[historical-anomaly-open-frontier]] | wiki/articles/historical-anomaly-open-frontier.md | article |
 | [[kimi-k3-best-and-safe-enough]] | wiki/articles/kimi-k3-best-and-safe-enough.md | article |
 | [[oauth-agent-identity-presence-gap]] | wiki/articles/oauth-agent-identity-presence-gap.md | article |
+| [[oauth-presence-artefacts-vol-3]] | wiki/articles/oauth-presence-artefacts-vol-3.md | article |
 | [[ralph-autoresearch-rubrics-difference]] | wiki/articles/ralph-autoresearch-rubrics-difference.md | article |
 | [[regintel-pentest-regulation-agent]] | wiki/articles/regintel-pentest-regulation-agent.md | article |
 | [[skip-the-victory-lap]] | wiki/articles/skip-the-victory-lap.md | article |

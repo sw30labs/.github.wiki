@@ -3,7 +3,7 @@ id: oscal-compliance
 title: OSCAL & Compliance
 tags: [oscal, nist, security, compliance, langgraph, langchain, zero-trust, digital-twin, rag, faiss, vllm, cuda]
 created: 2026-04-11
-updated: 2026-08-28
+updated: 2026-11-20
 freshness: fresh
 -->
 
@@ -70,6 +70,8 @@ The five original labs share LangGraph and target Python 3.10+.
 
 ## Articles
 
+- [[oauth-presence-artefacts-vol-3|From Article to Artefacts Vol 3 — OAuth Can Prove Who Your Agent Works For]] — 2026-07-28.
+  *Long-form edition of the presence-gap argument, with the CISA requirements encoded as an OSCAL catalog and overlay — oscal-presence-gate companion.* [^src:articles-published §oauth-presence-artefacts-vol-3]
 - [[oauth-agent-identity-presence-gap|OAuth Can Prove Who Your Agent Works For. It Cannot Prove Where That Person Is Standing.]] — 2026-07-29.
   *The presence gap in delegated agent traffic — companion article to oscal-presence-gate.* [^src:articles-published §oauth-agent-identity-presence-gap]
 - [[agent-skills-new-supply-chain|Agent Skills Are the New Supply Chain]] — 2026-07-29 (primary: ai-security).

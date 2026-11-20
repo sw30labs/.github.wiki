@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 53 live *(25 archived repos are not tracked)* | **Articles:** 36 | **Last updated:** 2026-11-09
+**Author:** Nicolas Cravino | **Repos:** 53 live *(25 archived repos are not tracked)* | **Articles:** 37 | **Last updated:** 2026-11-20
 
 ---
 
@@ -138,7 +138,7 @@ One-off research instruments that do not sit in security, OSCAL, agents, or loca
 
 ## Published Articles
 
-Long-form companion writing to the repos above — 36 articles spanning
+Long-form companion writing to the repos above — 37 articles spanning
 2023-04 to 2026-08, covering AI security governance, agentic pentesting,
 OSCAL-as-code, custom silicon economics, and zero-trust AI coding.
 

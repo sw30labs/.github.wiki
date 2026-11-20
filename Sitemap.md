@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-11-09
+updated: 2026-11-20
 freshness: fresh
 ---
 
