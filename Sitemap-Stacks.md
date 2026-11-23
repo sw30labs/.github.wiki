@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-11-20
+updated: 2026-11-24
 freshness: fresh
 ---
 
@@ -24,8 +24,8 @@ list of stack IDs.
 | Stack | Repos |
 |-------|-------|
 | Agentic | 27 |
-| LangGraph / LangChain | 26 |
-| CLI / Tooling | 20 |
+| LangGraph / LangChain | 27 |
+| CLI / Tooling | 21 |
 | Apple MLX | 14 |
 | Compliance | 13 |
 | NVIDIA DGX Spark | 13 |
@@ -270,13 +270,15 @@ graph LR
 
 ## LangGraph / LangChain
 
-`langgraph` — 26 repos (8 primary, 18 secondary).
+`langgraph` — 27 repos (9 primary, 18 secondary).
 
 ```mermaid
 graph LR
     s_langgraph(["LangGraph / LangChain"])
     r_agent_stack("The Agent Stack")
     s_langgraph -.-> r_agent_stack
+    r_atlas_workbench("Atlas Workbench")
+    s_langgraph --> r_atlas_workbench
     r_cleanroom("Cleanroom")
     s_langgraph --> r_cleanroom
     r_deepagent_azure_cli("DeepAgent Azure CLI")
@@ -348,11 +350,13 @@ graph LR
 
 ## CLI / Tooling
 
-`cli` — 20 repos (8 primary, 12 secondary).
+`cli` — 21 repos (8 primary, 13 secondary).
 
 ```mermaid
 graph LR
     s_cli(["CLI / Tooling"])
+    r_atlas_workbench("Atlas Workbench")
+    s_cli -.-> r_atlas_workbench
     r_basigstoke_view("BASINGSTOKE·VIEW")
     s_cli --> r_basigstoke_view
     r_cleanroom("Cleanroom")
@@ -394,7 +398,7 @@ graph LR
     r_videocortex_spark("videocortex-spark")
     s_cli --> r_videocortex_spark
     classDef secondary stroke-dasharray: 5 3;
-    class r_cleanroom,r_deepagent_azure_cli,r_dgx_spark_roce_lab,r_loopscope,r_nightshift,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_spark_serve,r_sulphur_2_base,r_supertonic_3_mlx secondary;
+    class r_atlas_workbench,r_cleanroom,r_deepagent_azure_cli,r_dgx_spark_roce_lab,r_loopscope,r_nightshift,r_oscal_presence_gate,r_oscal_skills_guardrails,r_ralph_dgx,r_singularity_atlas,r_spark_serve,r_sulphur_2_base,r_supertonic_3_mlx secondary;
 ```
 
 ## NVIDIA DGX Spark

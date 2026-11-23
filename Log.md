@@ -848,3 +848,10 @@ Nic approved adding all seven stub-less live public repos detected by the weekda
 - `articles-published` stub: `last_commit_date` 2026-09-08, count 37; Home article count 36→37
 - Cross-linked to [[oauth-agent-identity-presence-gap]] (shorter companion edition) and [[oscal-presence-gate]]
 - Never pushed; never touched `sw30labs/.github`
+
+## 2026-11-23 — weekday ingest: atlas-workbench
+
+**Change detection:** 1 new public non-archived repo with no stub (`atlas-workbench`, last commit 2026-11-21); 0 archive-purge candidates; articles-published unchanged (no edits); compound topology unchanged (oscal-compliance live set; TSLIT survivor `tslit-dspy-dgx`, siblings history only). Prior wiki tip `92e74cc`.
+
+**Ingest:** `atlas-workbench` → `miscellaneous-research` (stacks: langgraph, cli). Category chosen from README (operational-risk research instrument; not security, OSCAL, agents or inference), same precedent as cortex-hit-encode. Home 53→54; LangGraph 26→27; CLI 19→20. Index + both sitemaps regenerated. Applied 2026-11-24 on top of the 2026-11-20 article sync (prior tip was `92e74cc` when this entry was written).
+
