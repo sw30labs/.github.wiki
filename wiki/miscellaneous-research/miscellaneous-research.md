@@ -3,14 +3,14 @@ id: miscellaneous-research
 title: Miscellaneous Research
 tags: [python, apple-silicon, cuda, video, cli, neuroscience, fmri]
 created: 2026-08-29
-updated: 2026-11-23
+updated: 2026-11-30
 freshness: fresh
 ---
 
 # Miscellaneous Research
 
 ## Summary
-The drawer for live research instruments that do not belong in security, OSCAL, agents, or local inference. Five repositories: [[videocortex]] (Apple Silicon) and [[videocortex-spark]] (NVIDIA DGX Spark / GB10) — the same TRIBE v2 encoding instrument on two machines — plus [[cortex-hit-encode]], a closed experiment that vendored the encode path to test hit vs matched non-hit separation and falsified the thesis, and [[basigstoke-view]], a one-town spatial intelligence console, and [[atlas-workbench]], an evidence-grounded operational-risk scenario workbench. Drop a clip, see which cortical regions the model's average subject would fire — or open a custom canvas locked on Basingstoke. This is not a holding pen for unfinished tools; it is the place for work that is real and public and just not in the rest of the taxonomy.
+The drawer for live research instruments that do not belong in security, OSCAL, agents, or local inference. Six repositories: [[videocortex]] (Apple Silicon) and [[videocortex-spark]] (NVIDIA DGX Spark / GB10) — the same TRIBE v2 encoding instrument on two machines — plus [[cortex-hit-encode]], a closed experiment that vendored the encode path to test hit vs matched non-hit separation and falsified the thesis, and [[basigstoke-view]], a one-town spatial intelligence console, and [[atlas-workbench]], an evidence-grounded operational-risk scenario workbench, and [[roadmap]], a public idea inbox. Drop a clip, see which cortical regions the model's average subject would fire — or open a custom canvas locked on Basingstoke. This is not a holding pen for unfinished tools; it is the place for work that is real and public and just not in the rest of the taxonomy.
 
 ## Key claims
 - videocortex is the encoding direction: stimulus in, predicted fMRI out, for TRIBE v2's **average subject**. It is not a decoder and it is not a mind-reader. [^src:videocortex]
@@ -35,6 +35,8 @@ The drawer for live research instruments that do not belong in security, OSCAL, 
 - Atlas Workbench turns public research into reviewable operational-risk scenarios; a scenario is a hypothesis, not a prediction. One command (`atlas up`) loads a fictional demo corpus into a local dashboard. [^src:atlas-workbench]
 - Human review is the explicit boundary: every pending record shows why it can or cannot be approved. The deterministic path needs no model; model generation (oMLX or DGX vLLM) is a bounded judge-and-revise loop and optional. [^src:atlas-workbench]
 - Independent personal project: no employer or proprietary data, hypothetical outputs only; all state lives in one directory (`~/.atlas`). [^src:atlas-workbench]
+- Roadmap is a public idea inbox: each idea is a dated entry with context and a status (inbox, exploring, active, parked, done). The insight is the artifact; code only carries it. [^src:roadmap]
+- The first entry (2026-11-30) is git for agents: auto-research agents that commit every few minutes outgrow linear Git history, so the hypothesis is a time-series-style experiment log with diff, metric and hypothesis per run. [^src:roadmap]
 
 ## Open questions
 - Do `export` and `sonify` land back on the Mac tree, or do they stay Spark-only?
@@ -58,3 +60,4 @@ None yet that are about this work.
 [^src:cortex-hit-encode]: raw/cortex-hit-encode.stub.md
 [^src:basigstoke-view]: raw/basigstoke-view.stub.md
 [^src:atlas-workbench]: raw/atlas-workbench.stub.md
+[^src:roadmap]: raw/roadmap.stub.md

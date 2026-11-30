@@ -3,7 +3,7 @@ id: sitemap-stacks
 title: Wiki Sitemap — by Stack
 tags: [meta]
 created: 2026-04-15
-updated: 2026-11-24
+updated: 2026-11-30
 freshness: fresh
 ---
 
@@ -35,7 +35,7 @@ list of stack IDs.
 | Neuroscience | 3 |
 | Converter | 2 |
 | MCP | 2 |
-| _Unclassified_ | 1 |
+| _Unclassified_ | 2 |
 
 ## Apple MLX
 
@@ -457,7 +457,7 @@ graph LR
 
 ## Unclassified
 
-1 repos have no `stacks:` field declared. These are
+2 repos have no `stacks:` field declared. These are
 typically legacy stubs that pre-date the stack taxonomy.
 
 ```mermaid
@@ -465,6 +465,8 @@ graph LR
     u(["Unclassified"])
     x_articles_published("Published Articles Collection")
     u --> x_articles_published
+    x_roadmap("Roadmap (idea inbox)")
+    u --> x_roadmap
 ```
 
 ## Legend

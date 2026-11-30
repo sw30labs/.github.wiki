@@ -3,7 +3,7 @@ id: sitemap
 title: Wiki Sitemap
 tags: [meta]
 created: 2026-04-15
-updated: 2026-11-24
+updated: 2026-11-30
 freshness: fresh
 ---
 
@@ -33,7 +33,7 @@ graph LR
     root --> cat_local_inference_dgx
     cat_developer_tools["Developer Tools<br/>8 repos · 0 articles"]
     root --> cat_developer_tools
-    cat_miscellaneous_research["Miscellaneous Research<br/>5 repos · 0 articles"]
+    cat_miscellaneous_research["Miscellaneous Research<br/>6 repos · 0 articles"]
     root --> cat_miscellaneous_research
     idx[/Index/]
     log[/Log/]
@@ -246,7 +246,7 @@ graph LR
 
 ## Miscellaneous Research
 
-Category page: [[miscellaneous-research]] — 5 repos, 0 articles.
+Category page: [[miscellaneous-research]] — 6 repos, 0 articles.
 
 ```mermaid
 graph LR
@@ -257,6 +257,8 @@ graph LR
     p_miscellaneous_research --> r_basigstoke_view
     r_cortex_hit_encode("cortex-hit-encode")
     p_miscellaneous_research --> r_cortex_hit_encode
+    r_roadmap("Roadmap (idea inbox)")
+    p_miscellaneous_research --> r_roadmap
     r_videocortex("videocortex")
     p_miscellaneous_research --> r_videocortex
     r_videocortex_spark("videocortex-spark")

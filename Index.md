@@ -101,6 +101,7 @@ Central catalog of every wiki page and raw stub. The authority for "what exists.
 | cortex-hit-encode | raw/cortex-hit-encode.stub.md | stub |
 | basigstoke-view | raw/basigstoke-view.stub.md | stub |
 | atlas-workbench | raw/atlas-workbench.stub.md | stub |
+| roadmap | raw/roadmap.stub.md | stub |
 
 ## Published Articles
 

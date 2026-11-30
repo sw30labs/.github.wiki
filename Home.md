@@ -2,7 +2,7 @@
 
 Knowledge base for all sw30labs repositories, organized by domain. Maintained using the [LLM Wiki](https://karpathy.ai/) pattern — a hand-editable markdown knowledge base as a disciplined alternative to RAG.
 
-**Author:** Nicolas Cravino | **Repos:** 54 live *(25 archived repos are not tracked)* | **Articles:** 37 | **Last updated:** 2026-11-23
+**Author:** Nicolas Cravino | **Repos:** 55 live *(25 archived repos are not tracked)* | **Articles:** 37 | **Last updated:** 2026-11-30
 
 ---
 
@@ -123,7 +123,7 @@ CLI utilities, code intelligence, repository/file hygiene, and dual-Spark desk i
 
 ## Miscellaneous Research
 
-One-off research instruments that do not sit in security, OSCAL, agents, or local inference. Encoding instruments around Meta TRIBE v2 (Mac, Spark, and a closed hit-encode experiment), plus a one-town spatial console (basigstoke-view) and an operational-risk scenario workbench (atlas-workbench).
+One-off research instruments that do not sit in security, OSCAL, agents, or local inference. Encoding instruments around Meta TRIBE v2 (Mac, Spark, and a closed hit-encode experiment), plus a one-town spatial console (basigstoke-view) an operational-risk scenario workbench (atlas-workbench), and a public idea inbox (roadmap).
 
 | Repository | Description |
 |---|---|
@@ -132,6 +132,7 @@ One-off research instruments that do not sit in security, OSCAL, agents, or loca
 | [cortex-hit-encode](https://github.com/sw30labs/cortex-hit-encode) | Closed experiment — hit vs matched non-hit encode separation with TRIBE v2 average-subject maps; thesis falsified (H0); reusable `che` instrument survives |
 | [basigstoke-view](https://github.com/sw30labs/basigstoke-view) | BASINGSTOKE·VIEW — local intelligence console for one town (custom canvas, SRTM, live OpenSky/USGS/ISS; zero keys) |
 | [atlas-workbench](https://github.com/sw30labs/atlas-workbench) | Evidence-grounded operational-risk scenario workbench — one command to a local dashboard, human review gate, deterministic scoring, optional local model (oMLX/DGX), fictional demo corpus |
+| [roadmap](https://github.com/sw30labs/roadmap) | Public idea inbox — dated hypotheses from commutes and conversations with a status per idea; the insight is the artifact, code only carries it. First entry: git for agents |
 
 **Category page:** [[miscellaneous-research]]
 
@@ -151,7 +152,7 @@ page under the "Related Articles" heading.
 
 ## Cross-cutting patterns
 
-Across all 54 live repositories, several architectural patterns recur
+Across all 55 live repositories, several architectural patterns recur
 (counts from the `stacks:` frontmatter of repo stubs, see [[Sitemap-Stacks]]):
 
 - **Agentic** — multi-agent orchestration / tool-using agents (27 repos)

@@ -855,3 +855,8 @@ Nic approved adding all seven stub-less live public repos detected by the weekda
 
 **Ingest:** `atlas-workbench` → `miscellaneous-research` (stacks: langgraph, cli). Category chosen from README (operational-risk research instrument; not security, OSCAL, agents or inference), same precedent as cortex-hit-encode. Home 53→54; LangGraph 26→27; CLI 19→20. Index + both sitemaps regenerated. Applied 2026-11-24 on top of the 2026-11-20 article sync (prior tip was `92e74cc` when this entry was written).
 
+## 2026-11-30 — weekday ingest: roadmap
+
+**Change detection:** 1 new public non-archived repo with no stub (`roadmap`, last commit 2026-11-30); 0 archive-purge candidates; articles-published unchanged (37 source files, all synced); compound topology unchanged (oscal-compliance live set; TSLIT survivor `tslit-dspy-dgx`, siblings history only). 26 `updated_repos` flagged (tip-date bumps only, not refreshed).
+
+**Ingest:** `roadmap` -> `miscellaneous-research` (no stacks). Public idea inbox; no other category fits, same drawer precedent as cortex-hit-encode and atlas-workbench. Home 54->55. Index + both sitemaps regenerated.
